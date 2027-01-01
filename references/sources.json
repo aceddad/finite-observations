@@ -9391,5 +9391,54 @@
       "Y75",
       "Y76"
     ]
+  },
+  "L264": {
+    "title": "二元轮数表、局部候选数与多假设下界",
+    "direct": [],
+    "links": [
+      {
+        "section": "相对熵与多个假设",
+        "label": "Scarlett、Cevher，Fano 综述，Lemma 4 的辅助分布界",
+        "url": "https://arxiv.org/pdf/1901.00555#page=13"
+      },
+      {
+        "section": "局部度量熵",
+        "label": "Shrotriya、Neykov，有界凸密度类的估计",
+        "url": "https://arxiv.org/abs/2210.11436"
+      }
+    ],
+    "related": [
+      "Y57",
+      "Y73",
+      "Y75",
+      "Y76"
+    ]
+  },
+  "L265": {
+    "title": "从参数维数到观测轮数的局部打包界",
+    "direct": [],
+    "links": [
+      {
+        "section": "秩方法",
+        "label": "Alon，Perturbed Identity Matrices Have High Rank",
+        "url": "https://web.stanford.edu/class/cs114/readings/JL-Alon.pdf#page=2"
+      },
+      {
+        "section": "多项式核的秩",
+        "label": "Altschuler、Parrilo，Proposition 3.2",
+        "url": "https://arxiv.org/pdf/2106.02755#page=12"
+      },
+      {
+        "section": "多项式像与一般集合的区别",
+        "label": "Zhang、Kileel，Theorem 2.6，Lemma 2.15",
+        "url": "https://arxiv.org/html/2311.05116v4"
+      }
+    ],
+    "related": [
+      "S9",
+      "S16",
+      "Y41",
+      "Y55"
+    ]
   }
 }

@@ -30,6 +30,8 @@
 - **球壳数量。** Tamir Bendory、Dan Edidin、Josh Katz、Shay Kreymer 的 *Orbit recovery for spherical functions* 提供了三阶恢复的参照。先对照球壳数与群作用，再判断能否用于 [Y41](topics/Y41.md) 的单球面实验。[定理 2.2](https://arxiv.org/pdf/2508.02674#page=3) · [原笔记线索](references/refs-081.md#l091)
 - **两个候选与全表。** [三点实验的文献入口](references/refs-081.md#l087) 和 [Gill、Grünwald 的有限粗化模型](https://arxiv.org/pdf/0811.0683#page=4) 分别对应两条历史路线。后者可对读 [Y73](topics/Y73.md) 与 [Y76](topics/Y76.md)，有助于检查提问机制。它没有自动提供 [下一题](NEXT.md) 要求的真实球面构造。[本轮检验资料](references/refs-261.md#l263)列出配对组合、卡方下界和球谐加法的出处。[球面构造](mathematics/pair-to-list.md)再核对观测端的秩和实际采样约束。
 
+[二元轮数与局部密度](references/refs-261.md#l264)列出相对熵下界和局部熵估计的相关文献。[参数维数与局部打包](references/refs-261.md#l265)区分近单位阵的秩、低次多项式核的秩与一般集合的覆盖数。共同的工具不能替代各自的可实现性证明。
+
 ## 4　常数与两轮比较
 
 - **独立乘积的总变差。** Aryeh Kontorovich 的 *On the tensorization of the variational distance* 给出常数级下界与二值约化。引用 [P2](lean/SharpTV/README.md) 时，先注明这些先行结果，再单独指明最佳系数的 Lean 声明。另有 [Long 的固定总间隔研究](https://hexagonmath.org/2611.00708v1)，比较时要看约束按哪种尺度累积。[定理 1](https://arxiv.org/pdf/2409.10368v2#page=2) · [引理 2](https://arxiv.org/pdf/2409.10368v2#page=4) · [其他来源](references/refs-181.md#l189)

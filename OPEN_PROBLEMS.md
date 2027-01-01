@@ -2,7 +2,7 @@
 
 [首页](README.md) · [研究目录](ROADMAP.md) · [贡献指南](CONTRIBUTING.md)
 
-[从两张图到一百张图](NEXT.md) 的不受维数限制版本已得到[对数阶界](mathematics/pair-to-list.md)。下一个切口是限制独立变化方向的数目。下面三项继续保留。
+[从两张图到一百张图](NEXT.md) 已有[对数阶界](mathematics/pair-to-list.md)、[配对轮数表判据](mathematics/pair-profile.md)和[固定维数结论](mathematics/dimension.md)。若要回到按原图距离恢复，下一道检验是固定分辨率。下面三项继续保留。
 
 这里记录的是项目还想弄清的事情。是否已有文献解决，需要逐题查证。仅补一条准确的文献定位或一个反例也有价值。
 

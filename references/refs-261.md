@@ -61,3 +61,35 @@
 - [NIST DLMF，球谐正交公式](https://dlmf.nist.gov/14.30.E8)　dlmf.nist.gov
 
 - [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
+
+## L264
+
+**二元轮数表、局部候选数与多假设下界**
+
+编辑选取的对读　[Y57](../topics/Y57.md) · [Y73](../topics/Y73.md) · [Y75](../topics/Y75.md) · [Y76](../topics/Y76.md)
+
+### 相对熵与多个假设
+
+- [Scarlett、Cevher，Fano 综述，Lemma 4 的辅助分布界](https://arxiv.org/pdf/1901.00555#page=13)　arXiv 1901.00555
+
+### 局部度量熵
+
+- [Shrotriya、Neykov，有界凸密度类的估计](https://arxiv.org/abs/2210.11436)　arXiv 2210.11436
+
+## L265
+
+**从参数维数到观测轮数的局部打包界**
+
+编辑选取的对读　[S9](../topics/S9.md) · [S16](../topics/S16.md) · [Y41](../topics/Y41.md) · [Y55](../topics/Y55.md)
+
+### 秩方法
+
+- [Alon，Perturbed Identity Matrices Have High Rank](https://web.stanford.edu/class/cs114/readings/JL-Alon.pdf#page=2)　web.stanford.edu
+
+### 多项式核的秩
+
+- [Altschuler、Parrilo，Proposition 3.2](https://arxiv.org/pdf/2106.02755#page=12)　arXiv 2106.02755
+
+### 多项式像与一般集合的区别
+
+- [Zhang、Kileel，Theorem 2.6，Lemma 2.15](https://arxiv.org/html/2311.05116v4)　arXiv 2311.05116v4
