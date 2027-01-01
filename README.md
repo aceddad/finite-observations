@@ -1,66 +1,76 @@
 # 有限观测 · Finite Observations
 
-*How accurately can we recover a hidden quantity from limited observations, and what must we retain to reach a given accuracy?*
+[English](README.en.md) · [326 个研究主题](ROADMAP.md) · [论文与先行工作](REFERENCES.md) · [证据与勘误](EVIDENCE.md)
 
-[研究目录](ROADMAP.md) · [灵感手记](IDEAS.md) · [下一题](NEXT.md) · [论文与先行工作](REFERENCES.md) · [证据与勘误](EVIDENCE.md) · [AI 导航](AGENTS.md) · [参与研究](CONTRIBUTING.md)
+**只保留部分观测，能把目标恢复到多准？要达到给定精度，至少需要保留什么？** 下面四项结果随仓库附有证明、代码或复算数据。
 
-**从有限、有噪声或经过压缩的观测里，能把我们关心的量恢复到多准？反过来，要达到指定精度，最少得保留哪些信息、观察多少次？**
+## 独立观测能积累多少辨别力？
 
-这项研究从[文档检索](topics/E12.md)出发。只给原问题和知识库向量，两个候选都可以换进榜单。还没看到答案时，怎样知道哪一个能补上缺失的资料？即使我们能算出每篇文档的分数，仍要解释这些分数能否区分“恰好补齐”和“仍然缺一篇”。
+考虑两种假设。在每种假设下，各次观测相互独立，但可以有不同的分布。记第 $i$ 次观测在两种假设下的总变差距离为 $\delta_i$，所有观测合在一起的总变差距离为 $D$。对任意有限次观测，
 
-## 两种恢复目标
+$$
+D \ge \underbrace{(2\Phi(1)-1)}_{\approx\,0.68268949}
+\min\left\{1,\sqrt{\sum_i\delta_i^2}\right\}.
+$$
 
-**只恢复一个答案。** 只想知道一个数的奇偶，可能用不着认出这个数。
+$\Phi$ 是标准正态分布函数。**这个系数无法统一提高。** 例如，当各次距离的平方和为 1、两种假设等可能时，最佳判断的平均正确率至少为 **84.13%**。即使每次观测只有两种取值，也能构造出任意接近这个下限的例子。
 
-把八个数排成两行四列。问“在左半边吗”“在上排吗”“是偶数吗”，三次就能定位。现在把提问权交给随机仪器，只希望猜对奇偶。仪器每次都会告诉你它问了什么。两次之后，离三分之二的正确率还差多少？
+[定理与证明路线](lean/SharpTV/README.md) · [Lean 4 主定理](lean/SharpTV/SharpTV.lean#L57) · [最优性反例](lean/SharpTV/SharpTV.lean#L42) · [核验记录](lean/SharpTV/VERIFICATION.md)
 
-在 [Y76 的规则](mathematics/Y76.md) 下，答案是 **1/384**。两种仪器可以在任意一对候选上表现完全相同，一旦要同时考虑八个数，它们的价值就分开了。
+## 三个可独立复核的结果
 
-**恢复整个对象。** 想象球面上画着一张明暗图。把未知图和一张能固定方向的已知参考图按三个比例混合，反复抽取三点。每次只记三对内积，既看不到坐标，也不知道各点来自哪一张图。
-
-对单位球面上连续、处处为正且有共同亮度上限的概率密度，[Y55](topics/Y55.md) 给出了一个双向判据。在这个实验中，想让同一套有限样本方案对所有候选图都以至少三分之二的概率达到预定的积分绝对误差，且精度可以任意提高，**当且仅当每档精度都能预先挑出有限张代表图，让每个候选都有足够接近的代表**。精度提高时，允许重选代表并增加样本。
-
-这解释了为什么要先问清目标。[Y52](topics/Y52.md) 关心一个事先选好的连续读数，[Y55](topics/Y55.md) 要交回整张图。[Y50](topics/Y50.md) 还给出了图像差异明显、三点记录却极难区分的情形。这三项在本版提供索引。如何对更多观测方式算出达到给定精度所需的最小代价，仍是项目的研究问题。
-
-## 下一题 · 从两张图到一百张图
-
-假设有人先指明，真图就在两张候选里。把一百张图的所有配对都这样试一遍，记下最难的一对需要多少次观测。现在撤去这条提示，只给同一批三点记录。从一百张里认出真图，要付出多少额外代价？
-
-[完整题面和验收标准](NEXT.md) · [这道题是怎么想到的](IDEAS.md#h25) · [其他可接手的问题](OPEN_PROBLEMS.md) · [给出一个反例或一篇文献](CONTRIBUTING.md)
-
-> **v0.1.2**　研究快照 2746，2026-12-30。六个方向，326 个主题。这里收录了研究索引和四条路线的精选材料。题号同时覆盖定理、实验、历史判断和问题。项目使用 AI 辅助探索、撰写与核验，尚未对全部记录逐条做独立同行评议。
-
-## 四条可以直接检查的路线
-
-| 想弄清的事 | 先读哪里 | 可以检查什么 |
+| 问题 | 在给定条件下的答案 | 证明与复算 |
 |---|---|---|
-| 每两种情况都能分清，合起来也行吗？ | [Y76 · 八个数](mathematics/Y76.md) | [枚举](checks/eight.py)与秩递推在八个候选上给出相同结果。区分自己选问与随机提问。 |
-| 每个环长只准保留一个平均数，会损失多少信息？ | [S9 · 环读数](mathematics/S9.md) | 对指定凸球面多边形观测族与次数至多 $D$ 的空间，$D\ge1$ 时最坏放大倍数恰需前 $(D+1)^2$ 阶。书面证明同时给出上界和下界。 |
-| 每次只获得一点独立信号，联合起来至少能分清多少？ | [P2 · 最佳统一常数](lean/SharpTV/README.md) | 条件独立时，总变差下界中的最佳系数是 $2\Phi(1)-1$。[Lean 主命题](lean/SharpTV/SharpTV.lean)与[复验记录](lean/SharpTV/VERIFICATION.md)均随附。 |
-| 同样首报三种消息，换一条打分曲线能多比较几个数？ | [从 E11 到 R-D20c 的书面推论](mathematics/score-curves.md) | 两人各报唯一第一名，再各答一位。仿射为 8，二次为 9。[整数表](checks/curve.json)可复算。这里的任务是比较整数大小。 |
+| 从球面观测恢复误差放大倍数，最少读到几阶？ | 在凸球面多边形上均匀取样，使用次数至多 $d$ 的球面多项式空间的再生核，每个环长只留一个均值。确定最坏均方根放大倍数恰需前 **$(d+1)^2$ 阶**，$d\ge 1$。二次时为 9 阶。 | [上下界证明](mathematics/S9.md) |
+| 任意两名候选都同样好分，猜奇偶也一样准吗？ | 两台仪器面对任意一对候选都等价。换成八个等可能的三位编号，猜固定一位时，一台一次就有 **3/4** 的正确率，另一台两次也只有 **85/128**。 | [实验定义与推导](mathematics/Y76.md) · [精确枚举](checks/eight.py) |
+| 比较两个整数，弯曲打分路径能多区分多少个号码？ | 两人各自给 $m$ 个选项打分，只报唯一最高分的编号，看到双方首报后再各答一位。$m\ge2$ 时，双方都用仿射打分的容量为 **$3m-1$**，允许二次打分后为 **$4m-3$**。三种首报时从 8 增至 9。 | [证明与构造](mathematics/score-curves.md) · [逐格判决表](checks/curve.json) · [检查脚本](checks/curve_comparison_326.py) |
 
-## 找到下一条有用的前提
+## 先复算一个例子
 
-**浏览器**　下载并解压整份仓库，双击 [index.html](index.html)。页面自带索引，离线可按编号、中文词或主方向过滤。地址结尾加 `#Y41` 可定位单题。展开“查论文和原文出处”，试搜 `openai/math` 或 `Kontorovich`。查找线索可离线完成，打开外部原作需联网。代码托管站的文件预览里可直接读 [Markdown 总目录](ROADMAP.md)。
-
-**Python 3.11+**　以下查询只用标准库，命令从仓库根目录运行。
+在仓库根目录用 Python 3.11 或更高版本运行，无需安装额外依赖。
 
 ~~~sh
-python -IB find.py 环读数
-python -IB find.py Y8 --to S9
-python -IB find.py Y41 --json
-python -IB find.py --refs "三阶矩引理"
-python -IB find.py --ideas 循环群
+python -IB checks/eight.py
 ~~~
 
-第二条打印 `Y8 → Y5 → S9`。从恢复误差回查，需要先看如何把完整观测转为有限标签，再看单个环均值能保留什么。箭头从使用者指向前提。[Y41 的三点联合律](topics/Y41.md)属于另一种观测，不能直接替换 S9 的输入。
+查看前三行。仪器每次从三位编号的八种位置组合中等概率选一种，允许一个位置也不选。它报告选了哪些位，以及选中的位里有奇数个还是偶数个 1。要猜中预先指定的一位，最佳正确率随询问次数变化如下。
 
-**快速复核**　运行 `python -IB check.py` 检查索引、链接、Lean 源码摘要和小型枚举。完整的 Lean 构建命令见 [P2](lean/SharpTV/README.md)。
+~~~text
+Eight worlds, questions 1 success 9/16
+Eight worlds, questions 2 success 85/128
+Eight worlds, questions 3 success 813/1024
+~~~
 
-## 引用和贡献
+两次离 $2/3$ 还差 $1/384$，第三次才过线。[脚本](checks/eight.py) 同时用枚举和秩递推核对结果。运行 `python -IB check.py` 可检查全库链接、数学依赖、指定算例和 Lean 源码哈希。重新编译证明请按 [SharpTV 复验步骤](lean/SharpTV/README.md) 操作。
 
-以题号、版本、文件路径、具体段落或定理名定位。示例为 *Finite Observations*, v0.1.2, P2, `lean/SharpTV/SharpTV.lean`, `SharpTV.bestConstant`。能取得发布提交号时请一并注明。[引用元数据](CITATION.cff)使用项目名。若卡片仅作索引，请将其作为线索，另查原证明。复用前人的结果时，应同时注明[对应原作](REFERENCES.md)及其适用条件。
+## 按问题查找
 
-欢迎补充文献、反例、适用条件及可复算的例子。[贡献指南](CONTRIBUTING.md)包含最小示范。当前版本尚未指定再分发或改编许可。
+[总目录](ROADMAP.md) 收录六个方向的 326 个主题，含定理、实验、反例、历史判断和待解问题。**题卡上的原核验状态与本版随附材料分开标注。** 只有索引的条目可用于追踪线索，引用结论前请回查原证明。
 
-*English entry.* This Chinese-language catalogue maps finite observations to identifiable quantities, ambiguity and error. Start with [SharpTV](lean/SharpTV/SharpTV.lean) for a formal result or run `python -IB find.py "cycle moments"`. A topic's recorded verification status and the files actually distributed with it are separate fields.
+| 研究方向 | 从这里读起 |
+|---|---|
+| 几何与可达性 | [哪些文档能一起进榜？](topics/G1.md) · [月牙的临界胜率](topics/G8.md) |
+| 表示与压缩 | [追加文档后，旧的注意力输出够用吗？](topics/A4.md) · [有限记忆的代价](topics/M2.md) |
+| 对称与反演 | [从留存率认回形状](topics/I2.md) · [三点分布与三次不变量](topics/Y41.md) |
+| 概率与恢复精度 | [分批加总后的信息损失](topics/X12.md) · [三点记录几乎相同的两张图](topics/Y50.md) |
+| 询问与通信 | [随机提问](topics/Y76.md) · [两轮比较的一般协议](topics/R-D20c.md) |
+| 局部与整体 | [什么时候能恢复整张球面图？](topics/Y55.md) · [局部有解，整体无解](topics/R-B1.md) |
+
+**离线浏览**　下载并解压仓库，双击 `index.html`。可按题号、关键词、方向或作者查找。查看外部原文需要联网。
+
+**命令行检索**　第二条命令会沿数学前提从恢复精度追溯到环读数，返回 `Y8 → Y5 → S9`。
+
+~~~sh
+python -IB find.py 三点 --limit 5
+python -IB find.py Y8 --to S9
+python -IB find.py --refs Kontorovich
+python -IB find.py Y41 --json
+~~~
+
+## 引用与协作
+
+引用时请提供[版本和项目名](CITATION.cff)、题号、文件与定理名，例如 `P2 · lean/SharpTV/SharpTV.lean · SharpTV.bestConstant`。若使用前人的结果，请直接引用[原作及相应版本](REFERENCES.md)。
+
+欢迎提交反例、勘误、复算记录或文献定位。项目使用 AI 辅助推导与核验，尚未逐项经过独立同行评议。当前版本未指定再分发或改编许可。
+
+[贡献指南](CONTRIBUTING.md) · [开放问题](OPEN_PROBLEMS.md) · [研究背景与后续方向](RESEARCH.md) · [机器可读索引](INDEX.json)
