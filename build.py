@@ -15,6 +15,11 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def github_inline_math(text):
+    """Protect TeX punctuation from Markdown unescaping in generated cards."""
+    return re.sub(r"\$([^$\x60\n]*\\[{}|][^$\x60\n]*)\$", r"$`\1`$", text)
+
+
 def render(data):
     nodes = data["topics"]
     groups = {g["id"]: g for g in data["groups"]}
@@ -86,7 +91,8 @@ def render(data):
             out.append("## 跨方向对读")
             for b in bridges[c]:
                 other = b["old"] if c==b["new"] else b["new"]
-                out += [f"### {b['title']}", b["type"]+" · "+item(other), b["note"], b["detail"]]
+                out += [f"### {b['title']}", b["type"]+" · "+item(other),
+                        github_inline_math(b["note"]), github_inline_math(b["detail"])]
         out += [f"---\n\n快照 {data['snapshot']} · {data['date']} · [贡献或勘误](../CONTRIBUTING.md)"]
         yield "topics/"+c+".md", "\n\n".join(out)+"\n"
 

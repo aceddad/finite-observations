@@ -8,10 +8,10 @@ How accurately can we recover a quantity from partial observations? What must we
 
 Under each of two hypotheses, suppose the observations are independent. Let $\delta_i$ be the total variation distance between the two laws of observation $i$, normalized to lie in $[0,1]$. Write $D$ for the total variation distance between the joint laws. For any finite number of observations,
 
-$$
+```math
 D \ge \underbrace{(2\Phi(1)-1)}_{\approx\,0.68268949}
-\min\left\{1,\sqrt{\sum_i\delta_i^2}\right\}.
-$$
+\min\left\lbrace 1,\sqrt{\sum_i\delta_i^2}\right\rbrace.
+```
 
 Here $\Phi$ is the standard normal CDF. **The coefficient is optimal.** For example, when the squared distances sum to one, the best equal-prior test has accuracy at least **84.13%**. Finite families of binary observations can approach this limit arbitrarily closely.
 

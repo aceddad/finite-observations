@@ -21,17 +21,33 @@ def run(name, *args):
                                    cwd=ROOT, encoding="utf-8")
 
 
+def math_markup(path, text):
+    """GitHub's Markdown parser can strip TeX escapes before MathJax sees them."""
+    # Keep the display math in fenced blocks and protect fragile inline math
+    # with GitHub's dollar + code span syntax.
+    blocks = re.findall(r"(?ms)^```math\n(.+?)\n```$", text)
+    expect(len(blocks) == text.count("```math"), (path, "unclosed math block"))
+    for fragment in re.findall(r"\$\$([\s\S]+?)\$\$|\$([^`$\n]+)\$", text):
+        expect(not re.search(r"\\[{}|,\\]", "".join(fragment)), (path, "unprotected TeX escape"))
+    return blocks
+
+
 def links():
     docs = [f for f in ROOT.rglob("*.md") if not set(f.relative_to(ROOT).parts)&{".lake",".git"}]
     total = 0
+    display = {}
     for f in docs:
-        for url in re.findall(r"\]\(([^)\n]+)\)", f.read_text(encoding="utf-8")):
+        text = f.read_text(encoding="utf-8")
+        display[f.relative_to(ROOT).as_posix()] = math_markup(f, text)
+        for url in re.findall(r"\]\(([^)\n]+)\)", text):
             if url.startswith("https://"):
                 continue
             path = f.resolve() if url.startswith("#") else (f.parent/unquote(url.split("#")[0])).resolve()
             expect(path.is_relative_to(ROOT) and path.is_file(), (f.name,url))
             total += 1
-    print(len(docs), "Markdown files,", total, "relative links OK")
+    expect(display["README.md"] and display["README.md"] == display["README.en.md"],
+           "the overview formulas must be present and match")
+    print(len(docs), "Markdown files,", total, "relative links,", sum(map(len,display.values())), "math blocks OK")
 
 
 def hashes():
