@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+import runpy
 from collections import deque
 from pathlib import Path
 
@@ -44,6 +45,36 @@ def shortest(nodes, start, end):
     return []
 
 
+def sources(query, limit, as_json):
+    catalog = json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
+    locator = runpy.run_path(str(ROOT/"tools/bibliography.py"))["locator"]
+    query = query.casefold().strip()
+    ids = {k.casefold() for k in load()["topics"]}
+    source_ids = {k.casefold() for k in catalog}
+    rows = []
+    for key, page in catalog.items():
+        tags = page["direct"] + page["related"]
+        for ref in page["links"]:
+            if query in ids:
+                if query not in (t.casefold() for t in tags):
+                    continue
+            elif query in source_ids:
+                if key.casefold()!=query:
+                    continue
+            elif not all(w in " ".join([page["title"], *ref.values()]).casefold() for w in query.split()):
+                continue
+            rows.append(dict(source=key, path=locator(key), title=page["title"],
+                             direct=page["direct"], related=page["related"], **ref))
+    if as_json:
+        print(json.dumps(rows[:limit],ensure_ascii=False,indent=2))
+    else:
+        for r in rows[:limit]:
+            print(r["source"], " · ".join(filter(None, (r["title"], r["section"], r["label"]))))
+            print(r["url"])
+        print(f"共 {len(rows)} 处历史定位，显示 {min(limit,len(rows))} 处。原题引用与编辑对读见来源页。")
+    return 0 if rows else 1
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -52,9 +83,14 @@ def main():
     p.add_argument("--json", action="store_true", help="返回单条或搜索命中的 JSON 数组")
     p.add_argument("--to", help="沿数学前提找最短路径，两个参数均需题号")
     p.add_argument("--limit", type=int, default=12)
+    p.add_argument("--refs", action="store_true", help="按题号、L 编号、出处、标签或 URL 查历史文献线索")
     args = p.parse_args()
     if args.limit < 1:
         p.error("--limit 应大于零")
+    if args.refs:
+        if args.to:
+            p.error("--refs 与 --to 分开使用")
+        return sources(args.query, args.limit, args.json)
     data = load()
     nodes = data["topics"]
     names = {c.casefold(): c for c in nodes}

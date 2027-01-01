@@ -41,6 +41,14 @@ li{margin:.2rem 0 .5rem}li p{font-size:.94rem;color:var(--soft)}
 article .meta{margin-top:.4rem}.end{margin-top:1.5rem}
 @media(max-width:49rem){.layout{display:block}aside{position:static;margin-bottom:1rem}#hits{max-height:13rem;min-height:0}header .wrap{padding-block:.75rem;gap:0}#fast{gap:.15rem .92rem;font-size:.94rem}#fast span{display:none}nav{font-size:.9rem}search{gap:.45rem}h1{font-size:1.5rem}}
 @media(max-height:35rem){aside{position:static}}
+#papers{background:var(--paper);border-block:1px solid var(--rule);margin-bottom:1rem;padding:0 1rem}
+summary{cursor:pointer;padding:.7rem 0;color:var(--teal);font-weight:600;min-height:48px}
+#papers search{padding:0 0 .8rem}#papers input{width:100%}
+#papers li{margin:0;border-top:1px solid var(--rule);padding:.35rem .2rem}
+#papers ul{list-style:none;padding:0;overflow:auto;max-height:44vh;margin:.5rem 0}
+#papers li a{display:block;min-height:48px;overflow-wrap:anywhere;text-decoration:none}
+#papers li small{display:block}#papers li a:hover{text-decoration:underline}
+#moreRefs{margin-bottom:1rem}.refbutton{margin-top:.8rem;color:var(--teal)}
 </style>
 </head>
 <body>
@@ -48,11 +56,21 @@ article .meta{margin-top:.4rem}.end{margin-top:1.5rem}
 <header><div class="wrap">
 <div class="row"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="#b6dad0" stroke-width="1.55"><circle cx="24" cy="17" r="14"/><circle cx="16" cy="30" r="14"/><circle cx="32" cy="30" r="14"/><circle cx="24" cy="26" r="3" fill="#f2c087" stroke="none"/></svg>
 <div><div class="eyebrow" lang="en">FINITE OBSERVATIONS</div><h1>有限观测</h1></div></div>
-<nav aria-label="资料"><a href="README.md">阅读指南</a><a href="OPEN_PROBLEMS.md">待研究问题</a><a href="EVIDENCE.md">证据范围</a></nav>
+<nav aria-label="资料"><a href="README.md">阅读指南</a><a href="NEXT.md">下一题</a><a href="REFERENCES.md">论文导读</a><a href="EVIDENCE.md">证据范围</a></nav>
 </div></header>
 <main class="wrap">
 <nav id="fast" aria-label="推荐路线"><span>从这里开始</span>
 <a href="#Y76">八个数</a><a href="#S9">环读数</a><a href="#P2">最佳统一常数</a><a href="#R-D20c">两轮比较</a></nav>
+<details id="papers">
+<summary>查论文和原文出处　<small>按作者、题号、论文编号或链接检索</small></summary>
+<search>
+<label for="refquery">历史线索 · 同一篇论文可有多处定位。按题号查找会列出相关笔记的全部外链。</label>
+<input id="refquery" type="search" placeholder="如 openai/math、Kontorovich、S9、三阶矩引理" autocomplete="off" spellcheck="false">
+<small id="refstat" role="status"></small>
+</search>
+<ul id="refresults"></ul>
+<button id="moreRefs" type="button" hidden>显示更多</button>
+</details>
 <div class="layout">
 <aside aria-label="研究目录"><search>
 <label for="search">检索题号、内容或证据状态</label>
@@ -65,16 +83,43 @@ article .meta{margin-top:.4rem}.end{margin-top:1.5rem}
 </div>
 </main>
 <script type="application/json" id="data">@@DATA@@</script>
+<script type="application/json" id="sources">@@SOURCES@@</script>
 <script>
 "use strict";
 const $ = id=>document.getElementById(id);
 const db=JSON.parse($("data").textContent), nodes=db.topics, keys=Object.keys(nodes);
 const search=$("search"), group=$("group"), hits=$("hits"), card=$("card");
 const groups=new Map(db.groups.map(g=>[g.id,g.title]));
+const sources=JSON.parse($("sources").textContent);
+const sourceCodes=new Set(Object.values(sources).flatMap(s=>s.direct.concat(s.related)));
 const make=(tag,parent,text,cls)=>{
   const e=document.createElement(tag); e.textContent=text; if(cls)e.className=cls; parent.append(e);return e;
 };
 function link(el,text,href,cls){const a=make("a",el,text,cls);a.setAttribute("href",href);return a}
+let refLimit=12;
+function renderRefs(){
+  const q=$("refquery").value.toLowerCase().trim(), words=q.split(/\s+/);
+  const topic=keys.find(k=>k.toLowerCase()===q), fragment=document.createDocumentFragment();
+  let count=0;
+  for(const [key,s] of Object.entries(sources)){
+    const direct=s.direct.includes(topic);
+    if(topic&&!direct&&!s.related.includes(topic))continue;
+    for(const r of s.links){
+      if(!topic&&key.toLowerCase()!==q&&!words.every(w=>[s.title,r.label,r.section,r.url].join(" ").toLowerCase().includes(w)))continue;
+      if(++count>refLimit)continue;
+      const row=make("li",fragment,""), a=link(row,r.label+" ↗",r.url);
+      a.target="_blank";a.rel="noopener noreferrer";
+      const source=new URL(r.url);
+      const tag=topic?(direct?" · 原题稿":" · 编辑对读"):"";
+      make("small",a,[key+tag,s.title,r.section,source.hostname].filter(Boolean).join("　/　"));
+    }
+  }
+  $("refstat").textContent=count+" 处定位 · 已显示 "+Math.min(count,refLimit)+" 处 · 打开原作需联网";
+  $("refresults").replaceChildren(fragment);$("moreRefs").hidden=count<=refLimit;
+}
+$("papers").ontoggle=()=>{if($("papers").open)renderRefs()};
+$("refquery").oninput=()=>{refLimit=12;renderRefs();$("refresults").scrollTop=0};
+$("moreRefs").onclick=()=>{refLimit+=24;renderRefs()};
 for(const g of db.groups) group.add(new Option(g.title,g.id));
 let current="", matches=[];
 function filter(){
@@ -121,6 +166,13 @@ function show(focus){
   make("div",bar,"原记录　"+v.status);
   if(v.attachment)link(bar,"打开"+v.attachment.label+" ↗",v.attachment.path,"file");
   else make("p",bar,"仅索引 · 此版未附原始证明或实验。","meta");
+  if(sourceCodes.has(current)){
+    const b=make("button",bar,"查 "+current+" 的原文线索","refbutton");b.type="button";
+    b.onclick=()=>{
+      $("refquery").value=current;$("papers").open=true;refLimit=12;renderRefs();
+      $("refresults").scrollTop=0;$("refquery").focus({preventScroll:true});$("papers").scrollIntoView();
+    };
+  }
   const back=Object.fromEntries(keys.filter(k=>Object.hasOwn(nodes[k].requires,current)).map(k=>[k,nodes[k].requires[current]]));
   section("本题用到的数学前提",v.requires);
   section("直接用到本题的研究",back);

@@ -1,0 +1,41 @@
+# 原文定位
+
+[线索目录](README.md) · [引用说明](../REFERENCES.md)
+
+以下是旧稿保留的外部链接。标题沿用当时的笔记，页码和行号按原链接保留。尚未逐条复核版本或可访问性。
+
+## L261
+
+**一份名单有多难被一个普通方向找到？**
+
+原题稿中出现　[G4](../topics/G4.md)
+
+### 所给论文的作用与下一题
+
+- [Wang 等原文 v3](https://arxiv.org/html/2601.20844v3#S4.SS2)　arXiv 2601.20844v3
+
+## L262
+
+**文献辨析：一份名单有见证，与它占多少方向**
+
+- [早期参照版本](https://arxiv.org/html/2601.20844v3)　arXiv 2601.20844v3
+
+- [ICML 2026 论文页](https://proceedings.mlr.press/v306/wang26jx.html)　proceedings.mlr.press
+
+### 所给论文能用到哪里
+
+- [定义 2.8](https://arxiv.org/html/2601.20844v3#S2.SS3)　arXiv 2601.20844v3
+
+- [定理 4.1–4.2](https://arxiv.org/html/2601.20844v3#S4.SS2)　arXiv 2601.20844v3
+
+- [定理 4.3](https://arxiv.org/html/2601.20844v3#S4.SS3)　arXiv 2601.20844v3
+
+### 几何与概率工具的出处
+
+- [McCoy 与 Tropp 的论文](https://arxiv.org/abs/1308.5265)　arXiv 1308.5265
+
+- [Figiel 等，原文附录](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6224-11511_2006_Article_BF02392234.pdf)　archive.ymsc.tsinghua.edu.cn
+
+- [Muller 的原始球面取样论文](https://doi.org/10.1145/377939.377946)　doi.org
+
+- [Gardner 1988](https://doi.org/10.1088/0305-4470/21/1/030)　doi.org

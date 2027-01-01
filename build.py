@@ -38,6 +38,10 @@ def render(data):
         for c in (b["old"], b["new"]):
             bridges[c].append(b)
 
+    references = runpy.run_path(str(ROOT/"tools/bibliography.py"))
+    attached, documents = references["render"](ROOT,nodes)
+    yield from documents.items()
+
     def item(c, folder=""):
         return f"[{c}　{nodes[c]['title']}]({folder}{c}.md)"
 
@@ -50,6 +54,9 @@ def render(data):
         a = v.get("attachment")
         out.append(f"**随附材料**　[{a['label']}](../{a['path']})" if a
                    else "**仅索引**　本版未附这项的原始证明或实验。引用时请注明证据范围。")
+        if c in attached:
+            out += ["## [原文线索](../REFERENCES.md)", "\n".join(attached[c]),
+                    "原稿引用和编辑对读都需回查原作，以下单列数学前提。"]
         for title, items in [("本题用到的数学前提",v["requires"]),("直接用到本题的研究",used[c]),
                              ("背景参考",v["background"])]:
             out += ["## "+title, "\n".join("- "+item(k)+("　"+why if why else "")
@@ -77,7 +84,10 @@ def render(data):
     payload = json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c").replace("&",r"\u0026")
     template = (ROOT/"tools/reader.template.html").read_text(encoding="utf-8")
     require(template.count("@@DATA@@")==1, "reader placeholder")
-    yield "index.html", template.replace("@@DATA@@", payload)
+    refs = json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
+    ref_data = json.dumps(refs,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c").replace("&",r"\u0026")
+    require(template.count("@@SOURCES@@")==1, "sources placeholder")
+    yield "index.html", template.replace("@@DATA@@", payload).replace("@@SOURCES@@",ref_data)
 
 
 def main():

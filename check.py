@@ -66,6 +66,13 @@ def main():
     for q, k in [("月牙","G8"),("三点","Y41"),("环读数","S9"),("SharpTV","P2"),("八个数","Y76")]:
         expect(k in api["matches"](nodes,q), q)
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
+    refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
+    urls={l["url"] for row in refs.values() for l in row["links"]}
+    expect((len(refs),len(urls))==(262,1084), "reference snapshot")
+    for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints")]:
+        result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
+        expect(any(needle in x["url"] for x in result),q)
+    print("Reference locators and lookups OK (offline)")
     print("Catalogue, all IDs and dependency queries OK")
     links()
     hashes()

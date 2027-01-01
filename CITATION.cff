@@ -4,7 +4,7 @@ title: "Finite Observations / 有限观测"
 type: dataset
 authors:
   - name: "Finite Observations"
-version: "0.1.0"
+version: "0.1.1"
 abstract: "A Chinese-language catalogue of finite observation problems, dependencies, evidence scopes and selected proofs."
 keywords:
   - identifiability
