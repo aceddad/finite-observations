@@ -9802,5 +9802,27 @@
       "Y76",
       "M4"
     ]
+  },
+  "L279": {
+    "title": "改变第二问的价值与有限上界",
+    "direct": [],
+    "links": [
+      {
+        "section": "经典通道用两次",
+        "label": "Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节",
+        "url": "https://arxiv.org/pdf/0909.0256#page=7"
+      },
+      {
+        "section": "多传感器的渐近目标",
+        "label": "Wee Peng Tay，The Value of Feedback in Decentralized Detection",
+        "url": "https://arxiv.org/abs/1108.6121"
+      }
+    ],
+    "related": [
+      "Y76",
+      "P4",
+      "P5",
+      "R-D20c"
+    ]
   }
 }

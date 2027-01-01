@@ -1,0 +1,34 @@
+{
+  "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build": "Empty private output directory. Direct Lean invocations, one thread, warnings treated as errors. Pinned shared upstream Mathlib.",
+  "sha256_utf8_lf": {
+    "TwoQueries/Clip.lean": "88b1a793125cb7088a69fc7a24a544d0105bea354d985779062089dab3dd964a",
+    "TwoQueries/Scalar.lean": "be9efb00bf7482cc9cddb59a48cd83eaf8bb96ce2b1b161e57f2f4c4a9a0b404",
+    "TwoQueries/Bounds.lean": "e728e65978ae7e4bd4f88b4e3c0434bacb16c91bd5ed6c50eb4458c3fe73ebd9",
+    "TwoQueries/Model.lean": "897caf0aaa5840d2bee65508132055b6b2e7c3507db9e8316be22881ac9554a8",
+    "TwoQueries/Sharp.lean": "621ee0f4fb43ba33ef67cfe062904b12d763f09ba28fd6deb7bec87e1194e40b",
+    "TwoQueries.lean": "2a922d3fafcdbcbbe136df9a7ffb0c64aa853b871101aaecd0f696ec61ae34fe",
+    "audit/Replay.lean": "cb16e419c4d2727c16943b11c87f69f43ae043f031e5adfd87b5173b2e82adef",
+    "audit/Axioms.lean": "e0b3a46fdb13dfdc2fd24f2b0113eab70f734530735593cdd9e597c9ed62092c",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "124b0ffdc72852a0ab193a29aafd8c1feadd953498f1fd6792b7abdd76cea5d1"
+  },
+  "axioms": [
+    "'TwoQueries.balance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.scalar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.peak_attained' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.best_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.closed_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.two_query_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.probability_gap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.valid_example' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.sharp_example' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.maximal_gain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.maximal_gain_attained' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel_replay": "Kernel replay passed: 6 modules, 35 local declarations. Excluded 29 compiler stages."
+}

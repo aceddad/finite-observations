@@ -359,3 +359,19 @@
 ### 欧氏距离矩阵
 
 - [J. C. Gower，Properties of Euclidean and Non-Euclidean Distance Matrices](https://www.convexoptimization.com/TOOLS/Gower1.pdf)　www.convexoptimization.com
+
+## L279
+
+**改变第二问的价值与有限上界**
+
+原题稿中出现　[FO21](../topics/FO21.md)
+
+编辑选取的对读　[Y76](../topics/Y76.md) · [P4](../topics/P4.md) · [P5](../topics/P5.md) · [R-D20c](../topics/R-D20c.md)
+
+### 经典通道用两次
+
+- [Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节](https://arxiv.org/pdf/0909.0256#page=7)　arXiv 0909.0256
+
+### 多传感器的渐近目标
+
+- [Wee Peng Tay，The Value of Feedback in Decentralized Detection](https://arxiv.org/abs/1108.6121)　arXiv 1108.6121

@@ -37,6 +37,8 @@
 
 - [整数表重建](mathematics/inverse-table.md) 的四次方判据、二元校准、统一模拟和[球面实现](mathematics/inverse-sphere.md) 为书面推导。[分数检查](checks/inverse_table.py) 覆盖四点反例、奇异和多尺度表、分数形式的对比量，无法核验渐近推论。[ObservationBounds](lean/ObservationBounds/README.md) 另用 Lean 核验有限四次方公式、三条反差不等式和四点反例的尖锐常数。含有限树共 11 个审计入口，4 个模块，21 条本地声明通过内核重放。
 
+- [两问收益](mathematics/two-queries.md) 的有限上界、每点达到、最大优势与峰值构造经 [Lean 核验](lean/TwoQueries/README.md)。6 个模块含定义和辅助引理共 35 条本地声明通过内核重放，14 个审计入口。所有取等情形的分类及擦除推论另有书面论证。4 套[有理数网格](checks/two_queries.py) 共 714,825 组，含 283 组非端点取等，不用枚举代替上界证明。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。

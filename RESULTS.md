@@ -184,6 +184,14 @@
 
 [中文例子](mathematics/causal-zh.md) · [精确公式](mathematics/causal-erasure.md) · [有理数核查](checks/causal.py)
 
+### [FO21　看到第一条提示再决定第二问，最多多猜对多少？](topics/FO21.md)
+
+两种真值等可能时，预排最优错误率乘二记为 R。临场选择最多提升 R(1−R)/(2(1+R))，峰值为 (3−2√2)/2。每一处都能由两个二元检查达到。
+
+**有限主定理与取等例 Lean 和内核重放 · 等号分类与模拟应用为书面推导**　第一份信号固定，第二问按所选项目独立采样。若两轮被要求共用同一菜单，给出的取等构造不保证可用。
+
+[中文两扇门](mathematics/two-queries-zh.md) · [英文主定理和取等条件](mathematics/two-queries.md) · [Lean 上界](lean/TwoQueries/TwoQueries/Model.lean) · [Lean 峰值与达到](lean/TwoQueries/TwoQueries/Sharp.lean) · [核验入口](lean/TwoQueries/README.md) · [有理数复算](checks/two_queries.py)
+
 ## 从轮数到几何
 
 ### [FO19　什么时候整张二选一轮数表足以重建实验？](topics/FO19.md)

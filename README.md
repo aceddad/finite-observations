@@ -8,6 +8,7 @@
 
 | 问题 | 主要结果 | 查证入口 |
 |---|---|---|
+| 听完第一条提示再选第二问，比预先选好最多多赢多少？ | 两个真值等可能，第二问给出新的独立观测。最佳平均正确率最多提高 **8.58 个百分点**。整条上界曲线都能达到。 | [两扇门](mathematics/two-queries-zh.md) · [证明](mathematics/two-queries.md) · [Lean 与核验](lean/TwoQueries/README.md) |
 | 只给二选一所需的整数轮数，什么时候能重建整台仪器？ | 固定候选数、各对所需轮数都趋于无穷时，四次方检验给出可以用正态模型替代的充要条件。反过来，在几何条件有余量时，还能逐对实现给定整数。 | [四点例子](mathematics/inverse-zh.md) · [有限部分 Lean](lean/ObservationBounds/README.md) · [待复核的判据](mathematics/inverse-table.md) · [球面实现](mathematics/inverse-sphere.md) |
 | 认回一百张图中的一张，比最难的二选一费多少数据？ | 同一份固定参考，三种比例，每个候选都要至少 2/3 正确。若图能在 $d$ 维仿射空间的开集里变化，最坏轮数比与 $\min(\log M,d)$ 同阶， $M$ 为候选数。 | [对数代价](mathematics/pair-to-list.md) · [维数界](mathematics/dimension.md) |
 | 两套百图表，所有原图距离都恰为 1/2，最难配对恰好需要同样的整数轮数，整表难度会相同吗？ | 两个构造的全表轮数比在大样本极限分别约为 **5.040** 和 **23.711**。单轮信息很弱时，稀有事件仍可能影响最坏界。 | [极限与证明](mathematics/gaussian-100.md) · [区间证书](checks/gaussian_100.py) · [待复核的反例](mathematics/beyond-zh.md) |

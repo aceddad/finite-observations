@@ -56,6 +56,8 @@
 
 [轮数表的逆问题](references/refs-261.md#l278) 使用 Hellinger 变换、Berry–Esseen 界与欧氏距离矩阵。对读 Jacod 的过程收敛工作时应留意假设差异。这里对两个假设的独立重复直接计算三个幂次的重叠量，用[整数门槛](mathematics/inverse-table.md) 将不同难度的配对放到各自的尺度上。
 
+[两轮与多轮反馈的先例](references/refs-261.md#l279) 讨论既有的临场优势以及大规模检测的不同目标。Harrow 等的两轮例子允许重复使用同一个菜单。[本页的有限曲线](mathematics/two-queries.md) 固定第一份信号，允许另设一份补问菜单。上界也限制同菜单的情形，取等构造不直接适用于该附加限制。
+
 ### 切面问题
 
 [Zhang 与 Kileel 的预印本 v4](https://arxiv.org/html/2311.05116v4)给出切面条件和覆盖数问题。这里按固定正精度、固定复杂度、单位球和增长的环境维数解释猜想 2.8。[英文证明](mathematics/affine-slices.md)还列出了允许精度或复杂度改变时会发生什么。关于随机超平面和打包方法参见[该笔记的来源](references/refs-261.md#l266)。正式引用时请标出所读版本，避免把对特定量词的结论扩张到所有读法。

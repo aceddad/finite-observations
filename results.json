@@ -808,6 +808,55 @@
       "ideas": [
         "H44"
       ]
+    },
+    "FO21": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "看到第一条提示再决定第二问，最多多猜对多少？",
+      "note": "两种真值等可能时，预排最优错误率乘二记为 R。临场选择最多提升 R(1−R)/(2(1+R))，峰值为 (3−2√2)/2。每一处都能由两个二元检查达到。",
+      "status": "有限主定理与取等例 Lean 和内核重放 · 等号分类与模拟应用为书面推导",
+      "keywords": [
+        "两问",
+        "改问",
+        "反馈",
+        "第二问",
+        "两扇门",
+        "自适应",
+        "8.58",
+        "Lean",
+        "adaptivity gap",
+        "two queries",
+        "feedback"
+      ],
+      "caution": "第一份信号固定，第二问按所选项目独立采样。若两轮被要求共用同一菜单，给出的取等构造不保证可用。",
+      "requires": {},
+      "background": {
+        "FO18": "空白率给定为三分之一的例子。只有模拟应用需要其两状态公式。",
+        "FO16": "对读轮数不限的比较方法。",
+        "P4": "事前安排。",
+        "P5": "按回答行动。",
+        "Y76": "比较随机报告与自行选问。",
+        "R-D20c": "区分分轮通信和按报告选问。"
+      },
+      "attachment": {
+        "label": "中文两扇门",
+        "path": "mathematics/two-queries-zh.md"
+      },
+      "files": {
+        "英文主定理和取等条件": "mathematics/two-queries.md",
+        "Lean 上界": "lean/TwoQueries/TwoQueries/Model.lean",
+        "Lean 峰值与达到": "lean/TwoQueries/TwoQueries/Sharp.lean",
+        "核验入口": "lean/TwoQueries/README.md",
+        "有理数复算": "checks/two_queries.py"
+      },
+      "sourceIds": [
+        "L279"
+      ],
+      "ideas": [
+        "H43",
+        "H45"
+      ]
     }
   }
 }
