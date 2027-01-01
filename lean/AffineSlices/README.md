@@ -10,6 +10,8 @@ For a set in the unit ball of a finite-dimensional real inner product space, let
 
 The point set need not be closed. For $j=0$ the condition is imposed on the set itself. The formal predicate `Few` bounds the size of each finite collection of representatives no two of which can be joined by a path in that section.
 
+**An alternative theorem.** `AffineSlices.rigid_covering` uses any nonzero law of rigid motions. For each fixed set of $j$ equations with independent normals, assume that almost every motion gives the required section bound for that flat. One common law is used for all flats, but the exceptional set can depend on the flat. This gives the same displayed bound. See [the proof of the reduction](Slice/Motion.lean) and [the written measure-class identification](../../mathematics/affine-slices.md).
+
 ## Check the proof
 
 Lean 4.19.0 and the Mathlib commit in [lakefile.toml](lakefile.toml) are pinned. From this directory, with the corresponding toolchain and dependencies available, run
@@ -30,6 +32,7 @@ The recorded build used the same pinned Lean and Mathlib via direct Lean invocat
 | [Sweep](Slice/Sweep.lean) | Integrating over offsets yields the factor 256. Strictly cut endpoints still straddle after a small perturbation. |
 | [Reach](Slice/Reach.lean) | A continuous path has a first exit to the required distance. |
 | [Packing](Slice/Packing.lean) | Transfer a finite packing to one section, then induct on the remaining number of cuts. |
+| [Motion](Slice/Motion.lean) | A countable dense tree gives the needed nested condition for a common law of rigid motions. |
 | [AffineSlices](AffineSlices.lean) | Turn the packing into a finite internal net and derive the nested condition from simultaneous product-measure conditions. |
 
-The [axiom check](audit/Axioms.lean) reports only `propext`, `Classical.choice` and `Quot.sound` on eight entry points. The [replay](audit/Replay.lean) imports only upstream modules and resubmits local kernel declarations. It excludes compiler-only entries consisting of generated code stages, two recursion implementations and two specializations for finite sums. The replay uses the same Lean kernel. Neither the identification of the invariant affine-flat measure with the appropriate class of equations nor the two sharper bounds in the English note are part of this formalization.
+The [axiom check](audit/Axioms.lean) reports only `propext`, `Classical.choice` and `Quot.sound` on ten entry points. The [replay](audit/Replay.lean) imports only upstream modules and resubmits local kernel declarations. It excludes compiler-only entries consisting of generated code stages, two recursion implementations and two specializations for finite sums. The replay uses the same Lean kernel. Neither the identification of the invariant affine-flat measure with the appropriate class of equations nor the two sharper bounds in the English note are part of this formalization.

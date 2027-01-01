@@ -115,6 +115,26 @@ Each successful pair now spans an open interval of offsets in $[-4,4]$ of length
 
 The Lean proof checks the sign selection, integration, perturbation, first crossing, packing induction, construction of the net and passage from simultaneous row hypotheses to dense nested sections. The [audit instructions](../lean/AffineSlices/README.md) give exact scope and reproducibility details.
 
+### 3.1 A second formal entry point: move one flat at a time
+
+[AffineSlices.rigid_covering](../lean/AffineSlices/AffineSlices.lean) dispenses with independence of the rows and the full-support condition on the law of each row. Instead take **one common nonzero law of rigid motions**. Require that for each fixed flat specified by $j$ equations with independent normals, its image under almost every motion cuts $V$ into at most $K$ path components for $0\le j\le n$, and misses $V$ for $j=n+1$. The exceptional motions may depend on the chosen flat. When $n=N$ there is no independent system of $n+1$ normals.
+
+The invariant-flat hypothesis implies this one by choosing a Haar-uniform orthogonal map $U$ and an independent standard Gaussian translation $a$. For a fixed flat $x_0+P$ with $x_0$ normal to $P$, its image has direction $UP$ and closest point to zero
+
+```math
+Ux_0+\mathrm{proj}_{(UP)^\perp}a .
+```
+
+The direction is uniform. Given $U$, the translated normal coordinate has a positive density everywhere on the perpendicular space. This gives exactly the same null sets as invariant affine-flat measure. This identification of measure classes is written mathematics. Lean allows any nonzero law meeting the fixed-flat hypotheses and does not construct Haar measure on a Grassmannian.
+
+The proof in [Motion.lean](../lean/AffineSlices/Slice/Motion.lean) uses a countably branching tree of deterministic tests, not an uncountable intersection of full-measure sets.
+
+- Represent the equation $w\cdot x=t$ by its augmented row $(w,t)$. Keep the augmented rows linearly independent. If the system has a solution, restricting to that solution identifies the augmented rows as a linear graph over the normals, so the normals are also independent. Inconsistent systems contribute empty slices.
+- At each prefix of length at most $n$, choose a countable dense subset of next rows outside its span. This is possible because the augmented row space has dimension $N+1$. At length $N+1$ every such system is inconsistent.
+- The hypotheses therefore hold at all nodes simultaneously for almost every motion. Under one fixed motion the pushforward of a row is $(Uw,t+\langle Uw,a\rangle)$. This is a continuous surjection of row space, so each set of children remains dense. Induction gives precisely the dense-section condition used by the packing argument.
+
+In particular, this route avoids choosing measurable coordinates on the space of intersections or conditioning on the path components of a random flat. The Euclidean statement that $j$ independent normal equations define codimension $j$, and the standard interpretation of the invariant measure class just described, explain how to read the formal input in the language of Definition 2.1.
+
 ## 4. A second proof using sign patterns
 
 Here is a different estimate. It applies even to a finite packing in $V\cap B(0,1)$ when the section hypotheses hold for an unbounded $V$. Intersections in this argument are always taken in the original $V$. For $n\ge1$ and $0<\varepsilon\le2$ the bound is

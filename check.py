@@ -76,7 +76,7 @@ def slice_sources():
     for file, expected in digests.items():
         h = hashlib.sha256((base/file).read_text(encoding="utf-8").encode()).hexdigest()
         expect(h==expected, "AffineSlices source mismatch: "+file)
-    expect(len(report["axioms"])==8 and all("sorryAx" not in line for line in report["axioms"]),
+    expect(len(report["axioms"])==10 and all("sorryAx" not in line for line in report["axioms"]),
            "AffineSlices audit record")
     print("AffineSlices source and audit hashes OK (no Lean build)")
 

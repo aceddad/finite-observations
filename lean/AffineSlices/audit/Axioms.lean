@@ -8,3 +8,5 @@ import AffineSlices
 #print axioms AffineSlices.net
 #print axioms AffineSlices.net_of_rows
 #print axioms AffineSlices.covering
+#print axioms AffineSlices.regular_of_motion
+#print axioms AffineSlices.rigid_covering

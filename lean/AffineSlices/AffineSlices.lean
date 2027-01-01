@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import Slice.Packing
+import Slice.Motion
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-!
@@ -147,4 +147,25 @@ theorem covering [FiniteDimensional ℝ E] {μ : Measure (E × ℝ)}
     (rows_of_product (P := fun W => W = ∅) he) hd
 
 end Equations
+
+section RigidMotions
+variable {Ω : Type*} [MeasurableSpace Ω]
+
+/-- For any common nonzero law of rigid motions, test each fixed flat
+under that same law. The assumptions do not impose independence of the
+equations or require that a single motion work for every flat at once. -/
+theorem rigid_covering [FiniteDimensional ℝ E] {μ : Measure Ω} [NeZero μ]
+    {g : Ω → Motion E} {K n : ℕ} {V : Set E} (hn : n ≤ Module.finrank ℝ E)
+    (hb : ∀ x ∈ V, ‖x‖ ≤ 1)
+    (hf : ∀ s : Finset (E × ℝ), s.card ≤ n → independent s →
+      ∀ᵐ ω ∂μ, Few K (moved V (g ω) s))
+    (he : ∀ s : Finset (E × ℝ), s.card = n+1 → independent s →
+      ∀ᵐ ω ∂μ, moved V (g ω) s = ∅)
+    {δ : ℝ} (hd : 0 < δ) :
+    ∃ S : Finset E, (↑S : Set E) ⊆ V ∧ Covers S V δ ∧
+      (S.card : ℝ) ≤ K * (1+512*((n:ℝ)+1)/δ)^n :=
+  net (regular_of_motion hn hf he) hb hd
+
+end RigidMotions
+
 end AffineSlices

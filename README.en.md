@@ -16,7 +16,7 @@ How accurately can we recover a quantity from partial observations? What must we
 
 ## Covering bounds from affine sections
 
-A bound for sets in a Euclidean unit ball with at most $K$ path components on generic sections through codimension $n$ (including zero), and empty generic higher-codimension sections, **independent of ambient dimension**. The [written proof](mathematics/affine-slices.md) discusses the fixed-parameter reading of Zhang and Kileel's Conjecture 2.8 in preprint v4. A [Lean theorem](lean/AffineSlices/AffineSlices.lean) gives a larger constant under explicit assumptions on i.i.d. equations. [Proof scope and replay](lean/AffineSlices/README.md)
+A bound for sets in a Euclidean unit ball with at most $K$ path components on generic sections through codimension $n$ (including zero), and empty generic higher-codimension sections, **independent of ambient dimension**. The [written proof](mathematics/affine-slices.md) discusses the fixed-parameter reading of Zhang and Kileel's Conjecture 2.8 in preprint v4. A [Lean theorem](lean/AffineSlices/AffineSlices.lean) gives a larger constant for i.i.d. equations or for rigid images of each fixed flat under a common law of motions. [Proof scope and replay](lean/AffineSlices/README.md)
 
 ## A sharp bound for independent observations
 

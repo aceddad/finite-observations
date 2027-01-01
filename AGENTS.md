@@ -4,7 +4,7 @@
 
 先分清要恢复一个答案、一个连续读数，还是整个对象。写明可见读数、允许的操作、误差和成功概率。固定预算时问最小误差，固定精度时反问必要的观测与预算。按需读一张卡和直接前提，通常无需把整份索引或网页载入上下文。
 
-切面问题先读[中文导读](mathematics/slices-zh.md)。[英文证明](mathematics/affine-slices.md)给出固定参数下的界，引用 Lean 时应区分[独立方程版](lean/AffineSlices/README.md)和仿射平面上的不变测度。后续研究在原快照外记录。
+切面问题先读[中文导读](mathematics/slices-zh.md)。[英文证明](mathematics/affine-slices.md)给出固定参数下的界，引用 Lean 时应区分[独立方程与刚体运动版](lean/AffineSlices/README.md)和仿射平面上的不变测度。后续研究在原快照外记录。
 
 ## 最短查询
 

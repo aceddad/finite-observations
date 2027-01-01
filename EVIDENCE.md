@@ -11,7 +11,7 @@
 - [配对轮数表](mathematics/pair-profile.md) 附[精确有限检查](checks/pair_profile.py)。在球面模型中比较完整编号的预算。离散反例展示去掉统一约束的后果，不作为球面下界。
 - [候选图的自由维数](mathematics/dimension.md) 附[有限矩阵及符号码检查](checks/dimension.py)。上界逐表成立，下界是任意允许开参数球中的最坏表。两篇均为书面推导。
 
-- [切面控制覆盖数](mathematics/affine-slices.md) 的随机方程版本已用 [Lean 核验](lean/AffineSlices/README.md)。五个模块，含定义和辅助结果在内共 59 条本地声明通过内核重放。仿射 Grassmann 空间的不变测度转换和更强的常数沿用书面证明。
+- [切面控制覆盖数](mathematics/affine-slices.md) 的随机方程和刚体运动两个版本已用 [Lean 核验](lean/AffineSlices/README.md)。六个模块，含定义和辅助结果在内共 98 条本地声明通过内核重放。仿射 Grassmann 空间的不变测度转换和更强的常数沿用书面证明。
 
 - [固定距离](mathematics/fixed-separation.md) 的书面证明区分了观测分布变化与真实图像变化。运行 `python -IB checks/fixed_separation.py --hundred` 可验证单格中 100 个坐标的符号闭路与全部配对。它没有采集渐近见证所需的整批球面数据。
 

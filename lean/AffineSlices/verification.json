@@ -7,11 +7,12 @@
     "Slice/Sweep.lean": "61d1ae28cab64524972258ad3221a74ae819c82f72f586a04db716f2654b22f0",
     "Slice/Reach.lean": "4b69b8f2622d863396382c393a2e29fa1b7a7025b50512d23856d2568efec0f5",
     "Slice/Packing.lean": "caa09fb38f7e7fc4226981c1973f3ff528acd1d19a7e58bcf3f5c8b56ac2a95a",
-    "AffineSlices.lean": "8db29562d793f30321fb07c21abf5228bfb1376c1394222d599573b4801a5bf0",
-    "audit/Replay.lean": "86828001d0eef8b782aa76363a84862b3e6d0795e78ff36e7487a4e090111f93",
-    "audit/Axioms.lean": "b03a773333d10dac66dab02209ba916ae1b38334367680aef7a2f38ce4573d33",
+    "Slice/Motion.lean": "29ea042adb16a513a67da85a7fea8fca61b7edddf58ac65a05fef0cba04cd0da",
+    "AffineSlices.lean": "c1d300ce4d9c3676ae291d97b45f788cc57ff4b08eacdad6945124d71ce8e039",
+    "audit/Replay.lean": "0f9236de3a32ccbcb9d155dbc6ee71e43576c3f85437953b18acfcdcb55dbcef",
+    "audit/Axioms.lean": "f0967090bad8f46066e993711c565c9be13d7df54335fcc14938771d950f9e79",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
-    "lakefile.toml": "e88157b7b651164b4db203827f97a601d7bdb92d7fb84b1b44b07e0820d6519d"
+    "lakefile.toml": "a574d7924a34f39d9247878e37f667a827b288a4ce01b90874aa696370579310"
   },
   "axioms": [
     "'AffineSlices.many_good' depends on axioms: [propext, Classical.choice, Quot.sound]",
@@ -21,7 +22,9 @@
     "'AffineSlices.packing' depends on axioms: [propext, Classical.choice, Quot.sound]",
     "'AffineSlices.net' depends on axioms: [propext, Classical.choice, Quot.sound]",
     "'AffineSlices.net_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
-    "'AffineSlices.covering' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    "'AffineSlices.covering' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.regular_of_motion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.rigid_covering' depends on axioms: [propext, Classical.choice, Quot.sound]"
   ],
-  "kernel_replay": "Kernel replay passed: 5 modules, 59 local declarations. Excluded 28 compiler stages."
+  "kernel_replay": "Kernel replay passed: 6 modules, 98 local declarations. Excluded 34 compiler stages."
 }
