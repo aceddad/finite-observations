@@ -9640,5 +9640,38 @@
       "Y57",
       "Y70"
     ]
+  },
+  "L273": {
+    "title": "固定各层能量后仍留下的难例与样本门槛",
+    "direct": [],
+    "links": [
+      {
+        "section": "高斯矩形",
+        "label": "Šidák，Rectangular Confidence Regions for the Means of Multivariate Normal Distributions",
+        "url": "https://doi.org/10.1080/01621459.1967.10482935"
+      },
+      {
+        "section": "条件方差界",
+        "label": "Barthe、Klartag，Spectral gaps, symmetries and log-concave perturbations",
+        "url": "https://arxiv.org/pdf/1907.01823#page=17"
+      },
+      {
+        "section": "高斯相关",
+        "label": "Royen 证明的介绍",
+        "url": "https://arxiv.org/abs/1512.08776"
+      },
+      {
+        "section": "多假设下界",
+        "label": "Scarlett、Cevher 的 Fano 综述",
+        "url": "https://arxiv.org/pdf/1901.00555#page=13"
+      }
+    ],
+    "related": [
+      "Y41",
+      "Y48",
+      "Y49",
+      "Y52",
+      "Y55"
+    ]
   }
 }

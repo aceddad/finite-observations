@@ -219,3 +219,25 @@
 ### 条件数背景
 
 - [Liu 与 Moitra，Algorithms from Invariants](https://arxiv.org/pdf/2106.02680#page=5)　arXiv 2106.02680
+
+## L273
+
+**固定各层能量后仍留下的难例与样本门槛**
+
+编辑选取的对读　[Y41](../topics/Y41.md) · [Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md) · [Y55](../topics/Y55.md)
+
+### 高斯矩形
+
+- [Šidák，Rectangular Confidence Regions for the Means of Multivariate Normal Distributions](https://doi.org/10.1080/01621459.1967.10482935)　doi.org
+
+### 条件方差界
+
+- [Barthe、Klartag，Spectral gaps, symmetries and log-concave perturbations](https://arxiv.org/pdf/1907.01823#page=17)　arXiv 1907.01823
+
+### 高斯相关
+
+- [Royen 证明的介绍](https://arxiv.org/abs/1512.08776)　arXiv 1512.08776
+
+### 多假设下界
+
+- [Scarlett、Cevher 的 Fano 综述](https://arxiv.org/pdf/1901.00555#page=13)　arXiv 1901.00555

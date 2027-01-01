@@ -20,7 +20,7 @@ For fixed $D$, how many nonconstant degrees of one known reference suffice to re
 
 [Statement and proof](mathematics/reference-layers.md) · [Exact witness](checks/anchor10.json) · [Cartesian check](checks/anchor_cartesian.py)
 
-**Noise amplification.** For densities between 1/2 and 3/2 and references at most $a$ from uniform in sup norm, the optimal worst-case total squared risk is $\Theta(D^5/(na^4))$ for $n\ge D^8/a^8$. The upper bound uses $O(D)$ reference degrees. [Statistical proof](mathematics/reference-noise.md) · [Bounded construction](mathematics/bounded-design.md) · [Exact numerical certificates at degree 10](checks/anchor_trace.py)
+**Noise amplification.** For unknown densities in $[1/2,3/2]$ and references at most $0<a\le1/2$ from uniform in sup norm with nonconstant degrees above $D$, the optimized worst-case squared risk is $\Theta(\min(1,D^5/(na^4)))$. With unrestricted spectral support, matching bounds hold for $n\ge D^5/a^6$. [Energy budget](mathematics/reference-noise.md) · [Bounded construction](mathematics/bounded-design.md) · [Sharper lower bound](mathematics/equal-shell-packing.md) · [Exact checks at degree 10](checks/anchor_trace.py)
 
 ## Covering bounds from affine sections
 

@@ -101,7 +101,7 @@ def main():
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
     refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     urls={l["url"] for row in refs.values() for l in row["links"]}
-    expect((len(refs),len(urls))==(272,1108), "reference snapshot")
+    expect((len(refs),len(urls))==(273,1111), "reference snapshot")
     for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints")]:
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
@@ -121,7 +121,7 @@ def main():
     hashes()
     slice_sources()
     for name in ("pair_list", "pair_profile", "dimension", "fixed_separation", "gaussian_100", "rare_caps", "beyond_gaussian",
-                 "anchor_layers", "anchor_cartesian", "anchor_trace"):
+                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing"):
         print(run("checks/"+name+".py").strip())
     result = run("checks/eight.py")
     expect(all(x in result for x in ("9/16","85/128","813/1024","d=1,...,40")), "Y76")

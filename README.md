@@ -22,7 +22,7 @@
 
 [一般公式与条件](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [参考系数表](checks/anchor10.json) · [用分数解一个例子](checks/anchor_cartesian.py)
 
-**噪声代价。** 对亮度有界的未知图，参考相对均匀的起伏至多为 $a$。在 $n\ge D^8/a^8$ 时，恢复前 $D$ 层的最优最坏总均方误差为 $\Theta(D^5/(na^4))$。这个上界允许使用更多参考层。另有两份具体的九层参考可直接做[有理数复核](checks/anchor_trace.py)。[中文导读](mathematics/noise-zh.md) · [统计证明](mathematics/reference-noise.md) · [有界构造](mathematics/bounded-design.md)
+**噪声代价。** 若未知密度在 $[1/2,3/2]$，参考偏离均匀值至多 $0<a\le1/2$ 且只占目标以上的频率，恢复前 $D$ 层的最优最坏总均方误差为 $\Theta(\min(1,D^5/(na^4)))$。允许参考任意选频时，已知 $n\ge D^5/a^6$ 足够取得同阶界。[中文导读](mathematics/noise-zh.md) · [能量与统计界](mathematics/reference-noise.md) · [全样本量证明](mathematics/equal-shell-packing.md) · [两份九层设计的精确比较](checks/anchor_trace.py)
 
 ## 由切面控制高维覆盖数
 

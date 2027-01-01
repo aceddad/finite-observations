@@ -4,6 +4,8 @@
 
 **Question.** A full-rank design permits consistent recovery. How much error can it amplify, even when the system is full rank? We study the joint squared error in all the recovered coefficients, rather than the error in a single coefficient.
 
+**Update.** [The equal-energy packing](equal-shell-packing.md) improves the sufficient threshold here to $D^5/a^6$. With the reference above the target band it establishes a matching, truncated risk for every sample size. The shorter sign-cube proof below gives a weaker result on its own.
+
 ## 1. A rate and a finite comparison
 
 Use normalized area on the unit sphere. The unknown density $f$ lies in $[1/2,3/2]$. The fixed, known reference is $\rho=1+r$, continuous with mean 1 and $\lVert r\rVert_\infty\le a$, where $0<a\le1/2$. Each of $n$ independent rounds gives three independent triples at reference proportions $1/4,1/2,3/4$, observing only their within-triple Gram matrices. Write $f_l=\Pi_l f$ for projection onto real spherical harmonics of degree $l$. Let
