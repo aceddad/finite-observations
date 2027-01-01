@@ -6,6 +6,8 @@
 
 ## 最短查询
 
+想找回早先的直觉和反例，先读 [灵感手记](IDEAS.md)，或运行 `python -IB find.py --ideas 折纸`。H 编号是探索记录，不是定理或数学依赖。想接着研究时，先按题号复查当前结论。新灵感在 `ideas.json` 里追加未用的 H 编号，保留起意者、最初设想、后来证据、可检验的追问和题号。只知道想法时可在记录中注明待核。后续修正保留最初猜想及其失效条件。运行 `python -IB build.py` 更新手记、题卡和离线页。
+
 - 有编号就读 `topics/<编号>.md`，或运行 `python -IB find.py Y41 --json`。
 - 查前人工作可运行 `python -IB find.py --refs S9 --limit 4` 或 `python -IB find.py --refs 2409.10368 --json`。L 编号是笔记来源，不能代替论文引用。用 `references/sources.json` 维护线索，重跑 `build.py` 更新来源页和卡片。
 - 没有编号时运行 `python -IB find.py 三点 --limit 5`。空格分词取交集。英文关键词仅覆盖精选入口。可用 `--limit 326` 扩展本版结果。

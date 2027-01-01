@@ -84,9 +84,33 @@ def main():
     p.add_argument("--to", help="沿数学前提找最短路径，两个参数均需题号")
     p.add_argument("--limit", type=int, default=12)
     p.add_argument("--refs", action="store_true", help="按题号、L 编号、出处、标签或 URL 查历史文献线索")
+    p.add_argument("--ideas", action="store_true", help="按题号、H 编号或关键词回查灵感")
     args = p.parse_args()
     if args.limit < 1:
         p.error("--limit 应大于零")
+    if args.ideas:
+        if args.refs or args.to:
+            p.error("--ideas 单独使用")
+        ideas = json.loads((ROOT/"ideas.json").read_text(encoding="utf-8"))
+        q = args.query.strip().casefold()
+        codes = {k.casefold() for k in load()["topics"]}
+        rows = []
+        for h,v in ideas.items():
+            text = " ".join([h,v["origin"],v["title"],v["idea"],v["record"],v["next"],*v["topics"]]).casefold()
+            if q in codes:
+                if q not in {k.casefold() for k in v["topics"]}:
+                    continue
+            elif not all(w in text for w in q.split()):
+                continue
+            rows.append(dict(id=h,path="IDEAS.md#"+h.lower(),**v))
+        if args.json:
+            print(json.dumps(rows[:args.limit],ensure_ascii=False,indent=2))
+        else:
+            for r in rows[:args.limit]:
+                print(r["id"], r["title"], "·", r["origin"], "·", " ".join(r["topics"]))
+                print(r["idea"],r["record"],r["next"],sep="\n")
+            print(f"共 {len(rows)} 条灵感。")
+        return 0 if rows else 1
     if args.refs:
         if args.to:
             p.error("--refs 与 --to 分开使用")

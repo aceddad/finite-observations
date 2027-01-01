@@ -2,7 +2,7 @@
 
 *How accurately can we recover a hidden quantity from limited observations, and what must we retain to reach a given accuracy?*
 
-[研究目录](ROADMAP.md) · [下一题](NEXT.md) · [论文与先行工作](REFERENCES.md) · [证据与勘误](EVIDENCE.md) · [AI 导航](AGENTS.md) · [参与研究](CONTRIBUTING.md)
+[研究目录](ROADMAP.md) · [灵感手记](IDEAS.md) · [下一题](NEXT.md) · [论文与先行工作](REFERENCES.md) · [证据与勘误](EVIDENCE.md) · [AI 导航](AGENTS.md) · [参与研究](CONTRIBUTING.md)
 
 **从有限、有噪声或经过压缩的观测里，能把我们关心的量恢复到多准？反过来，要达到指定精度，最少得保留哪些信息、观察多少次？**
 
@@ -26,9 +26,9 @@
 
 假设有人先指明，真图就在两张候选里。把一百张图的所有配对都这样试一遍，记下最难的一对需要多少次观测。现在撤去这条提示，只给同一批三点记录。从一百张里认出真图，要付出多少额外代价？
 
-[完整题面和验收标准](NEXT.md) · [其他可接手的问题](OPEN_PROBLEMS.md) · [给出一个反例或一篇文献](CONTRIBUTING.md)
+[完整题面和验收标准](NEXT.md) · [这道题是怎么想到的](IDEAS.md#h25) · [其他可接手的问题](OPEN_PROBLEMS.md) · [给出一个反例或一篇文献](CONTRIBUTING.md)
 
-> **v0.1.1**　研究快照 2746，2026-12-30。六个方向，326 个主题。这里收录了研究索引和四条路线的精选材料。题号同时覆盖定理、实验、历史判断和问题。项目使用 AI 辅助探索、撰写与核验，尚未对全部记录逐条做独立同行评议。
+> **v0.1.2**　研究快照 2746，2026-12-30。六个方向，326 个主题。这里收录了研究索引和四条路线的精选材料。题号同时覆盖定理、实验、历史判断和问题。项目使用 AI 辅助探索、撰写与核验，尚未对全部记录逐条做独立同行评议。
 
 ## 四条可以直接检查的路线
 
@@ -50,6 +50,7 @@ python -IB find.py 环读数
 python -IB find.py Y8 --to S9
 python -IB find.py Y41 --json
 python -IB find.py --refs "三阶矩引理"
+python -IB find.py --ideas 循环群
 ~~~
 
 第二条打印 `Y8 → Y5 → S9`。从恢复误差回查，需要先看如何把完整观测转为有限标签，再看单个环均值能保留什么。箭头从使用者指向前提。[Y41 的三点联合律](topics/Y41.md)属于另一种观测，不能直接替换 S9 的输入。
@@ -58,7 +59,7 @@ python -IB find.py --refs "三阶矩引理"
 
 ## 引用和贡献
 
-以题号、版本、文件路径、具体段落或定理名定位。示例为 *Finite Observations*, v0.1.1, P2, `lean/SharpTV/SharpTV.lean`, `SharpTV.bestConstant`。能取得发布提交号时请一并注明。[引用元数据](CITATION.cff)使用项目名。若卡片仅作索引，请将其作为线索，另查原证明。复用前人的结果时，应同时注明[对应原作](REFERENCES.md)及其适用条件。
+以题号、版本、文件路径、具体段落或定理名定位。示例为 *Finite Observations*, v0.1.2, P2, `lean/SharpTV/SharpTV.lean`, `SharpTV.bestConstant`。能取得发布提交号时请一并注明。[引用元数据](CITATION.cff)使用项目名。若卡片仅作索引，请将其作为线索，另查原证明。复用前人的结果时，应同时注明[对应原作](REFERENCES.md)及其适用条件。
 
 欢迎补充文献、反例、适用条件及可复算的例子。[贡献指南](CONTRIBUTING.md)包含最小示范。当前版本尚未指定再分发或改编许可。
 

@@ -49,6 +49,11 @@ summary{cursor:pointer;padding:.7rem 0;color:var(--teal);font-weight:600;min-hei
 #papers li a{display:block;min-height:48px;overflow-wrap:anywhere;text-decoration:none}
 #papers li small{display:block}#papers li a:hover{text-decoration:underline}
 #moreRefs{margin-bottom:1rem}.refbutton{margin-top:.8rem;color:var(--teal)}
+#ideas{background:var(--paper);border-bottom:1px solid var(--rule);margin:-.8rem 0 1rem;padding:0 1rem}
+#ideas search{padding:0 0 .5rem}#iq{width:100%}#ilist{max-height:54vh;overflow:auto;overflow-wrap:anywhere}
+#ilist section{padding:1rem 0;border-top:1px solid var(--rule)}
+#ilist h3{border:0;padding:0;margin:0 0 .5rem;color:var(--teal)}
+#ilist p{margin:.4rem 0}#ilist a{display:inline-flex;align-items:center;min-height:48px;min-width:48px;margin-right:.35rem}
 </style>
 </head>
 <body>
@@ -71,6 +76,15 @@ summary{cursor:pointer;padding:.7rem 0;color:var(--teal);font-weight:600;min-hei
 <ul id="refresults"></ul>
 <button id="moreRefs" type="button" hidden>显示更多</button>
 </details>
+<details id="ideas">
+<summary>灵感手记　<small>从最初的直觉到下一次可以试什么</small></summary>
+<search>
+<label for="iq">查灵感、提出者或题号。点击题号可回到研究卡片。</label>
+<input type="search" id="iq" placeholder="如 折纸、循环群、Codex、Y55" autocomplete="off">
+<small role="status" id="icount"></small>
+</search>
+<div id="ilist" tabindex="0" aria-label="灵感与备选问题"></div>
+</details>
 <div class="layout">
 <aside aria-label="研究目录"><search>
 <label for="search">检索题号、内容或证据状态</label>
@@ -84,6 +98,7 @@ summary{cursor:pointer;padding:.7rem 0;color:var(--teal);font-weight:600;min-hei
 </main>
 <script type="application/json" id="data">@@DATA@@</script>
 <script type="application/json" id="sources">@@SOURCES@@</script>
+<script type="application/json" id="ideaData">@@IDEAS@@</script>
 <script>
 "use strict";
 const $ = id=>document.getElementById(id);
@@ -122,6 +137,26 @@ $("refquery").oninput=()=>{refLimit=12;renderRefs();$("refresults").scrollTop=0}
 $("moreRefs").onclick=()=>{refLimit+=24;renderRefs()};
 for(const g of db.groups) group.add(new Option(g.title,g.id));
 let current="", matches=[];
+const ideas=JSON.parse($("ideaData").textContent);
+function renderIdeas(){
+  const q=$("iq").value.trim().toLowerCase(), words=q.split(/\s+/);
+  const code=keys.find(k=>k.toLowerCase()===q);
+  const fragment=document.createDocumentFragment();
+  for(const [h,v] of Object.entries(ideas)){
+    const hay=[h,v.title,v.origin,v.idea,v.record,v.next,...v.topics].join(" ").toLowerCase();
+    if(code?!v.topics.includes(code):!words.every(w=>hay.includes(w)))continue;
+    const box=make("section",fragment,"");
+    make("h3",box,h+"　"+v.title+" · "+v.origin);
+    make("p",box,v.idea);make("p",box,"后来发现　"+v.record);
+    make("p",box,"如果再走一步　"+v.next,"notice");
+    for(const k of v.topics)link(box,k,"#"+k).title=nodes[k].title;
+  }
+  $("icount").textContent=fragment.childElementCount+" 条 · 灵感关联与数学前提分开记录";
+  $("ilist").replaceChildren(fragment);$("ilist").scrollTop=0;
+}
+$("ideas").ontoggle=()=>{if($("ideas").open)renderIdeas()};
+$("iq").oninput=renderIdeas;
+$("ilist").onclick=e=>{if(e.target.closest("a"))$("ideas").open=false};
 function filter(){
   const q=search.value.trim().toLowerCase(), words=q.split(/\s+/);
   const exact=keys.find(k=>k.toLowerCase()===q);

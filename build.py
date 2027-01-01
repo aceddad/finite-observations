@@ -42,6 +42,25 @@ def render(data):
     attached, documents = references["render"](ROOT,nodes)
     yield from documents.items()
 
+    ideas = json.loads((ROOT/"ideas.json").read_text(encoding="utf-8"))
+    related = {c:[] for c in nodes}
+    intro = ["# 灵感手记 · 当初为什么往这里找？",
+             "[首页](README.md) · [下一题](NEXT.md) · [文献与先行工作](REFERENCES.md) · [结构化记录](ideas.json)",
+             "按当时的探索笔记和后续讨论回顾。保留最初的图像、改变判断的证据和下次可问的问题。发起人指提出项目的研究伙伴，共同表示起意和检验由双方接续。归属描述这次探索的过程，不能用来判定数学优先权。",
+             "H 编号按收录顺序长期保留。每条的最后一问都是研究备选，未查新，也未自动启动。核验范围请以对应题卡和原始证明为准。这里只记灵感关联，不增加数学前提。",
+             "可从 [折纸](#h09)、[循环群](#h17)、[数组](#h18)、[八个格子](#h19) 或 [下一题的来路](#h25) 开始。"]
+    entries = []
+    for h,v in ideas.items():
+        require(re.fullmatch(r"H[0-9]{2,}",h) and v["topics"] and set(v["topics"]) <= nodes.keys(),h)
+        require(all(v[f].strip() for f in ("title","origin","idea","record","next")), h)
+        intro.append(f"- [{h}　{v['title']}](#{h.lower()}) · {v['origin']}")
+        refs = " · ".join(f"[{c}](topics/{c}.md)" for c in v["topics"])
+        entries.extend(["## "+h, f"**{v['title']}**　·　{v['origin']}", v["idea"],
+                        "**后来发现**　"+v["record"], "**如果再走一步**　"+v["next"],refs])
+        for c in v["topics"]:
+            related[c].append(f"[{h}　{v['title']}](../IDEAS.md#{h.lower()})")
+    yield "IDEAS.md","\n\n".join(intro[:5]+["\n".join(intro[5:])]+entries)+"\n"
+
     def item(c, folder=""):
         return f"[{c}　{nodes[c]['title']}]({folder}{c}.md)"
 
@@ -57,6 +76,8 @@ def render(data):
         if c in attached:
             out += ["## [原文线索](../REFERENCES.md)", "\n".join(attached[c]),
                     "原稿引用和编辑对读都需回查原作，以下单列数学前提。"]
+        if related[c]:
+            out += ["## 灵感与后续问题", " · ".join(related[c])]
         for title, items in [("本题用到的数学前提",v["requires"]),("直接用到本题的研究",used[c]),
                              ("背景参考",v["background"])]:
             out += ["## "+title, "\n".join("- "+item(k)+("　"+why if why else "")
@@ -83,6 +104,8 @@ def render(data):
     yield "ROADMAP.md", "\n\n".join(road)+"\n"
     payload = json.dumps(data,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c").replace("&",r"\u0026")
     template = (ROOT/"tools/reader.template.html").read_text(encoding="utf-8")
+    require(template.count("@@IDEAS@@")==1, "idea placeholder")
+    template = template.replace("@@IDEAS@@",json.dumps(ideas,ensure_ascii=False).replace("<",r"\u003c").replace("&",r"\u0026"))
     require(template.count("@@DATA@@")==1, "reader placeholder")
     refs = json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     ref_data = json.dumps(refs,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c").replace("&",r"\u0026")

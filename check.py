@@ -28,7 +28,7 @@ def links():
         for url in re.findall(r"\]\(([^)\n]+)\)", f.read_text(encoding="utf-8")):
             if url.startswith("https://"):
                 continue
-            path = (f.parent/unquote(url.split("#")[0])).resolve()
+            path = f.resolve() if url.startswith("#") else (f.parent/unquote(url.split("#")[0])).resolve()
             expect(path.is_relative_to(ROOT) and path.is_file(), (f.name,url))
             total += 1
     print(len(docs), "Markdown files,", total, "relative links OK")
@@ -73,6 +73,16 @@ def main():
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
     print("Reference locators and lookups OK (offline)")
+    ideas=json.loads((ROOT/"ideas.json").read_text(encoding="utf-8"))
+    for q,h in [("折纸","H09"),("循环群","H17"),("Y55","H25")]:
+        records=json.loads(run("find.py","--ideas",q,"--json"))
+        expect(any(r["id"]==h for r in records),q)
+    headings = set(re.findall(r"^## (H\d+)$", (ROOT/"IDEAS.md").read_text(encoding="utf-8"), re.M))
+    expect(headings == set(ideas), "idea headings")
+    for f in [ROOT/"README.md",ROOT/"NEXT.md",ROOT/"IDEAS.md",*(ROOT/"topics").glob("*.md")]:
+        for h in re.findall(r"\]\((?:[^)]*IDEAS\.md)?#(h\d+)\)",f.read_text(encoding="utf-8")):
+            expect(h.upper() in ideas,(f.name,h))
+    print(len(ideas), "idea records, mentions and lookups OK")
     print("Catalogue, all IDs and dependency queries OK")
     links()
     hashes()
