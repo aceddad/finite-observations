@@ -2,7 +2,7 @@
 
 [首页](README.md) · [研究目录](ROADMAP.md) · [贡献指南](CONTRIBUTING.md)
 
-[从两张图到一百张图](NEXT.md) 已有[对数阶界](mathematics/pair-to-list.md)、[轮数表判据](mathematics/pair-profile.md)、[固定维数结论](mathematics/dimension.md)和[固定原图间距的构造](mathematics/fixed-separation.md)。下一问是把最难配对的轮数也固定为同一个整数。下面三项继续保留。
+[从两张图到一百张图](NEXT.md) 已有[对数阶界](mathematics/pair-to-list.md)、[轮数表判据](mathematics/pair-profile.md)、[固定维数结论](mathematics/dimension.md)、[固定原图距离](mathematics/fixed-separation.md)和[最难轮数相同的两套表](mathematics/gaussian-100.md)。下一步检查稀有读数的影响，下面三项继续保留。
 
 这里记录的是项目还想弄清的事情。是否已有文献解决，需要逐题查证。仅补一条准确的文献定位或一个反例也有价值。
 

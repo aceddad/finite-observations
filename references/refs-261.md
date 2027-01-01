@@ -135,3 +135,17 @@
 ### 归一化
 
 - [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
+
+## L268
+
+**同一最难预算下的直线与正单纯形**
+
+编辑选取的对读　[M4](../topics/M4.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md)
+
+### 静态高斯比较
+
+- [Corradini、Strokorb，Theorem 4.7，Hüsler–Reiss 的排序](https://arxiv.org/pdf/2209.02039#page=16)　arXiv 2209.02039
+
+### 最大值与收缩
+
+- [Mourtada，Theorem 4.1，Wills 泛函的比较](https://arxiv.org/pdf/2303.07279#page=18)　arXiv 2303.07279
