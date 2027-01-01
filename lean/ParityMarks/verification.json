@@ -1,0 +1,19 @@
+{
+  "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build": "Empty private output directory. Direct Lean invocations, one thread, warnings treated as errors. Pinned shared upstream Mathlib.",
+  "sha256_utf8_lf": {
+    "ParityMarks.lean": "e45a4506738a9673088001fedfc0c19b6c8d79df73e8b7ef4f4df894fe0488ea",
+    "audit/Replay.lean": "71ea9f98fff26b5c8421f14f228393a2cd6001b08f2667ae38f944b97b24279d",
+    "audit/Axioms.lean": "65948a8e079039d657bdef215b5b596eef2770c982f46e2a121aaebc4fbcb2d5",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "e9aaa0c61838e75092671d04862e12b022b82b29879275285ff0f0ec0b9a3c60"
+  },
+  "axioms": [
+    "'ParityMarks.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ParityMarks.proper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ParityMarks.alternating_max' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ParityMarks.positive_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel_replay": "Kernel replay passed: 1 modules, 24 local declarations. Excluded 50 compiler stages."
+}

@@ -9673,5 +9673,27 @@
       "Y52",
       "Y55"
     ]
+  },
+  "L274": {
+    "title": "小角距区间怎样成为带标记的统计实验",
+    "direct": [],
+    "links": [
+      {
+        "section": "球面协方差",
+        "label": "Gneiting，Strictly and non-strictly positive definite functions on spheres",
+        "url": "https://arxiv.org/pdf/1111.7077#page=6"
+      },
+      {
+        "section": "稀有事件极限",
+        "label": "Le Cam，An approximation theorem for the Poisson binomial distribution",
+        "url": "https://msp.org/pjm/1960/10-4/pjm-v10-n4-p11-p.pdf#page=1"
+      }
+    ],
+    "related": [
+      "Y50",
+      "Y57",
+      "Y73",
+      "Y76"
+    ]
   }
 }

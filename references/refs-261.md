@@ -263,3 +263,19 @@
 ### 多假设下界
 
 - [Scarlett、Cevher 的 Fano 综述](https://arxiv.org/pdf/1901.00555#page=13)　arXiv 1901.00555
+
+## L274
+
+**小角距区间怎样成为带标记的统计实验**
+
+原题稿中出现　[FO13](../topics/FO13.md) · [FO14](../topics/FO14.md)
+
+编辑选取的对读　[Y50](../topics/Y50.md) · [Y57](../topics/Y57.md) · [Y73](../topics/Y73.md) · [Y76](../topics/Y76.md)
+
+### 球面协方差
+
+- [Gneiting，Strictly and non-strictly positive definite functions on spheres](https://arxiv.org/pdf/1111.7077#page=6)　arXiv 1111.7077
+
+### 稀有事件极限
+
+- [Le Cam，An approximation theorem for the Poisson binomial distribution](https://msp.org/pjm/1960/10-4/pjm-v10-n4-p11-p.pdf#page=1)　msp.org

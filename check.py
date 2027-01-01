@@ -67,18 +67,18 @@ def hashes():
     print("SharpTV: 23 source modules + replay checksum OK (no Lean build)")
 
 
-def slice_sources():
-    base = ROOT/"lean/AffineSlices"
+def audited_sources(name, count):
+    base = ROOT/"lean"/name
     report = json.loads((base/"verification.json").read_text(encoding="utf-8"))
     digests = report["sha256_utf8_lf"]
     local = {p.relative_to(base).as_posix() for p in base.rglob("*.lean") if ".lake" not in p.parts}
-    expect(local == {k for k in digests if k.endswith(".lean")}, "AffineSlices file set")
+    expect(local == {k for k in digests if k.endswith(".lean")}, name+" file set")
     for file, expected in digests.items():
         h = hashlib.sha256((base/file).read_text(encoding="utf-8").encode()).hexdigest()
-        expect(h==expected, "AffineSlices source mismatch: "+file)
-    expect(len(report["axioms"])==10 and all("sorryAx" not in line for line in report["axioms"]),
-           "AffineSlices audit record")
-    print("AffineSlices source and audit hashes OK (no Lean build)")
+        expect(h==expected, name+" source mismatch: "+file)
+    expect(len(report["axioms"])==count and all("sorryAx" not in line for line in report["axioms"]),
+           name+" audit record")
+    print(name, "source and audit hashes OK (no Lean build)")
 
 
 def main():
@@ -96,7 +96,8 @@ def main():
     expect(len(api["reverse"](nodes,"S9"))==12, "reverse references")
     all_nodes = api["load"]()["topics"]
     new = set(all_nodes)-set(nodes)
-    expect(len(new)>=12 and all(k.startswith("FO") for k in new),"supplement")
+    expect(len(new)>=14 and all(k.startswith("FO") for k in new),"supplement")
+    expect(api["shortest"](all_nodes,"FO14","FO13")==["FO14","FO13"],"marks")
     expect(api["shortest"](all_nodes,"FO12","FO11")==["FO12","FO11"],"new dependencies")
     expect(api["shortest"](all_nodes,"FO09","FO08")==["FO09","FO08"],"skew proof")
     expect(not api["shortest"](all_nodes,"FO04","FO03"),"cross-reading is not a prerequisite")
@@ -115,7 +116,7 @@ def main():
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
     refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     urls={l["url"] for row in refs.values() for l in row["links"]}
-    expect((len(refs),len(urls))==(273,1111), "reference snapshot")
+    expect((len(refs),len(urls))==(274,1113), "reference snapshot")
     for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints"),("FO10","2106.02680")]:
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
@@ -134,9 +135,10 @@ def main():
     print(len(nodes),"archived topics +",len(new),"later topics and dependency queries OK")
     links()
     hashes()
-    slice_sources()
+    audited_sources("AffineSlices",10)
+    audited_sources("ParityMarks",4)
     for name in ("pair_list", "pair_profile", "dimension", "fixed_separation", "gaussian_100", "rare_caps", "beyond_gaussian",
-                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing"):
+                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets"):
         print(run("checks/"+name+".py").strip())
     result = run("checks/eight.py")
     expect(all(x in result for x in ("9/16","85/128","813/1024","d=1,...,40")), "Y76")

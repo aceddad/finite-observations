@@ -98,6 +98,24 @@
 
 直接前提　[FO01](topics/FO01.md) · [FO06](topics/FO06.md) · [FO07](topics/FO07.md) · [FO08](topics/FO08.md)
 
+### [FO13　小角距窗口能否写入不同的统计消息？](topics/FO13.md)
+
+用径向协方差的频谱余量放入分离的小窗，再从随机场中选定连续图。在轮数与尺度同阶的区间内，将三点记录近似分成独立的平滑部分和稀有标记。
+
+**书面论证 · 待独立复核**　固定有限标签和窗口。需要核对两种模拟方向与三点密度平均的余项，不能只看两点边缘。
+
+[英文实现证明](mathematics/annular-signals.md) · [中文导读](mathematics/proper-zh.md)
+
+### [FO14　拿掉任意一个候选，差异就藏起来了](topics/FO14.md)
+
+在同一台球面仪器上，每对的最低轮数完全相同。每个真子实验都能双向模拟到误差趋零，仍可出现严格不同的全表轮数极限。
+
+**有限奇偶恒等式 Lean 与内核重放 · 球面部分待独立复核**　有限尺度下不声称真子实验精确等价。证明没有给出随候选数增长的一致正差距。
+
+[中文四行例子](mathematics/proper-zh.md) · [完整英文论证](mathematics/proper-subsets.md) · [有限 Lean 证明](lean/ParityMarks/ParityMarks.lean) · [重放范围](lean/ParityMarks/README.md) · [精确检查](checks/proper_subsets.py)
+
+直接前提　[FO13](topics/FO13.md) · [FO01](topics/FO01.md) · [FO06](topics/FO06.md) · [FO07](topics/FO07.md) · [FO09](topics/FO09.md)
+
 ## 参考图与噪声
 
 ### [FO10　稳定读回前 D 层，参考图最少用几层？](topics/FO10.md)

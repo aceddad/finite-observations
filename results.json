@@ -457,6 +457,90 @@
       "ideas": [
         "H39"
       ]
+    },
+    "FO13": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "稀有证据",
+      "title": "小角距窗口能否写入不同的统计消息？",
+      "note": "用径向协方差的频谱余量放入分离的小窗，再从随机场中选定连续图。在轮数与尺度同阶的区间内，将三点记录近似分成独立的平滑部分和稀有标记。",
+      "status": "书面论证 · 待独立复核",
+      "keywords": [
+        "角距",
+        "球冠",
+        "泊松",
+        "Poisson",
+        "Markov kernels",
+        "Le Cam",
+        "稀有"
+      ],
+      "caution": "固定有限标签和窗口。需要核对两种模拟方向与三点密度平均的余项，不能只看两点边缘。",
+      "requires": {},
+      "background": {
+        "FO07": "旋转平均对高频分量的影响。",
+        "FO08": "从偶然接近的点对中寻找稀有信号。",
+        "Y57": "记录端的旋转平均密度。"
+      },
+      "attachment": {
+        "label": "英文实现证明",
+        "path": "mathematics/annular-signals.md"
+      },
+      "files": {
+        "中文导读": "mathematics/proper-zh.md"
+      },
+      "sourceIds": [
+        "L274"
+      ],
+      "ideas": [
+        "H35",
+        "H40"
+      ]
+    },
+    "FO14": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "稀有证据",
+      "title": "拿掉任意一个候选，差异就藏起来了",
+      "note": "在同一台球面仪器上，每对的最低轮数完全相同。每个真子实验都能双向模拟到误差趋零，仍可出现严格不同的全表轮数极限。",
+      "status": "有限奇偶恒等式 Lean 与内核重放 · 球面部分待独立复核",
+      "keywords": [
+        "奇偶",
+        "真子集",
+        "清单",
+        "proper subsets",
+        "Le Cam",
+        "Lean",
+        "泊松"
+      ],
+      "caution": "有限尺度下不声称真子实验精确等价。证明没有给出随候选数增长的一致正差距。",
+      "requires": {
+        "FO13": "将窗口里的有限清单接入实际三点实验。",
+        "FO01": "构造正交的一阶可见方向。",
+        "FO06": "严格二元门槛及高斯极限。",
+        "FO07": "固定原图距离的连续调整。",
+        "FO09": "采用独立边长调节的共同零点步骤，不使用其三阶余项结论。"
+      },
+      "background": {
+        "Y73": "删去一名后消去交错项。",
+        "Y74": "重复观察后还能留下多少差距。",
+        "FO02": "比较所有真子集和只比较配对的区别。"
+      },
+      "attachment": {
+        "label": "中文四行例子",
+        "path": "mathematics/proper-zh.md"
+      },
+      "files": {
+        "完整英文论证": "mathematics/proper-subsets.md",
+        "有限 Lean 证明": "lean/ParityMarks/ParityMarks.lean",
+        "重放范围": "lean/ParityMarks/README.md",
+        "精确检查": "checks/proper_subsets.py"
+      },
+      "sourceIds": [
+        "L274"
+      ],
+      "ideas": [
+        "H40"
+      ]
     }
   }
 }
