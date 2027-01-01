@@ -14,6 +14,8 @@ How accurately can we recover a quantity from partial observations? What must we
 
 **Research argument for review.** Even if every pair has the same exact binary sample size at one success threshold, shared rare signals can produce a strict excess over the weak-signal Gaussian bound. The [proof and audit questions](mathematics/beyond-gaussian.md) give a qualitative gap, without a numerical estimate of its size.
 
+**Top-list accuracy.** Agreement on every binary restriction allows an **81 percentage point** gap in top-one success among 100 candidates, even though mean ranks agree. Our [profile theorem](mathematics/top-r.md) describes the joint differences at all list lengths under a common prior through a moment problem on the integers. It recovers the known top-one envelope and gives an [exact solver](checks/top_r.py) for each list length.
+
 **From binary tests to all proper subproblems.** The [angular-window construction](mathematics/annular-signals.md) and [proper-subset argument](mathematics/proper-subsets.md) describe two families on the same device that become equivalent on every proper restriction, uniformly in the repetition count, but have different asymptotic full-identification budgets. This is a written argument for review. Only the [finite parity identities](lean/ParityMarks/README.md) are checked in Lean.
 
 ## Optimal number of occupied reference layers

@@ -8,7 +8,7 @@
 
 ## 本轮成果编号
 
-[FO01–FO12](RESULTS.md) 单列于 `results.json`，与原 `INDEX.json` 在打开地图和执行查询时合并。`python -IB find.py FO09 --to FO05` 只走实际证明前提。`python -IB find.py Y48` 还能显示哪些后续研究把旧题当作背景。`--refs` 和 `--ideas` 也可直接用 FO 题号。
+[FO 系列](RESULTS.md) 单列于 `results.json`，与原 `INDEX.json` 在打开地图和执行查询时合并。`python -IB find.py FO09 --to FO05` 只走实际证明前提。`python -IB find.py Y48` 还能显示哪些后续研究把旧题当作背景。`--refs` 和 `--ideas` 也可直接用 FO 题号。
 
 继续登记时保留原题号。后续材料使用未占用的 FO 号，列明日期、主张、检验范围、正文、脚本和具体依赖。`sourceIds` 与 `ideas` 对应 L 和 H 编号。运行 `python -IB build.py` 后再用 `python -IB check.py` 验证。不要把新结论写成原快照已核验的条目。
 
@@ -18,7 +18,7 @@
 
 - 有编号就读 `topics/<编号>.md`，或运行 `python -IB find.py Y41 --json`。
 - 查前人工作可运行 `python -IB find.py --refs S9 --limit 4` 或 `python -IB find.py --refs 2409.10368 --json`。L 编号是笔记来源，不能代替论文引用。用 `references/sources.json` 维护线索，重跑 `build.py` 更新来源页和卡片。
-- 没有编号时运行 `python -IB find.py 三点 --limit 5`。空格分词取交集。英文关键词仅覆盖精选入口。可用 `--limit 326` 扩展本版结果。
+- 没有编号时运行 `python -IB find.py 三点 --limit 5`。空格分词取交集。英文关键词仅覆盖精选入口。可用 `--limit 500` 扩大返回条数。
 - 找依赖链用 `python -IB find.py Y8 --to S9`。无路径只表示当前快照未登记，不能推出两个题目互不相关。
 - 题面里说“几次”时，先判定指抽样点数、环长、矩的次数还是交互轮数。
 

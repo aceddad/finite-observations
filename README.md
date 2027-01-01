@@ -10,6 +10,7 @@
 |---|---|---|
 | 认回一百张图中的一张，比最难的二选一费多少数据？ | 同一份固定参考，三种比例，每个候选都要至少 2/3 正确。若图能在 $d$ 维仿射空间的开集里变化，最坏轮数比与 $\min(\log M,d)$ 同阶， $M$ 为候选数。 | [对数代价](mathematics/pair-to-list.md) · [维数界](mathematics/dimension.md) |
 | 两套百图表，所有原图距离都恰为 1/2，最难配对恰好需要同样的整数轮数，整表难度会相同吗？ | 两个构造的全表轮数比在大样本极限分别约为 **5.040** 和 **23.711**。单轮信息很弱时，稀有事件仍可能影响最坏界。 | [极限与证明](mathematics/gaussian-100.md) · [区间证书](checks/gaussian_100.py) · [待复核的反例](mathematics/beyond-zh.md) |
+| 两套仪器在每个二选一上都能互相模拟，交前几名会怎样？ | 百人例子里首名命中率相差 **81 个百分点**，平均名次却完全相同。交前十名时另一方领先。一般情形可以精确求出差距上限。 | [中文例子](mathematics/top-r-zh.md) · [完整证明](mathematics/top-r.md) · [有理数求解器](checks/top_r.py) |
 | 拿掉任意一个候选，两套实验都接近等价，全体放回去呢？ | 三个候选就能出现差距。有限奇偶清单恒等式已过 Lean。球面实现与全表轮数差是待复核的极限论证。 | [先看四行小表](mathematics/proper-zh.md) · [英文推导](mathematics/proper-subsets.md) · [Lean](lean/ParityMarks/README.md) |
 | 能否以很少的已知频率，稳定读回前十层球谐？ | 任意未知分布、三个预定参考比例，要求 $n$ 轮后的最坏均方误差为 $O(1/n)$。**9 层**足够且必要，11–19 层能达到。 | [一般公式](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [精确证书](checks/anchor10.json) |
 | 满秩以后还差多少精度？ | 两套九层参考的能量几乎相同，指定估计器的放大指标却相差约 **40.398 倍**。实际均方误差的保证单独计算。 | [指标和误差](mathematics/noise-zh.md) · [新参考](checks/balanced10.json) · [复算](checks/anchor_trace.py) |

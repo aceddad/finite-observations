@@ -279,3 +279,19 @@
 ### 稀有事件极限
 
 - [Le Cam，An approximation theorem for the Poisson binomial distribution](https://msp.org/pjm/1960/10-4/pjm-v10-n4-p11-p.pdf#page=1)　msp.org
+
+## L275
+
+**两两等价与前几名的完整命中曲线**
+
+原题稿中出现　[FO15](../topics/FO15.md)
+
+编辑选取的对读　[Y73](../topics/Y73.md) · [Y77](../topics/Y77.md) · [Y78](../topics/Y78.md) · [M4](../topics/M4.md)
+
+### 已知首名界
+
+- [Iosif Pinelis，Exact upper and lower bounds on the misclassification probability，定理 3 与命题 4](https://arxiv.org/pdf/1712.00812#page=3)　arXiv 1712.00812
+
+### 矩与一致逼近
+
+- [Wu 与 Yang，Chebyshev polynomials, moment matching, and optimal estimation of the unseen，附录的对偶问题](https://arxiv.org/pdf/1504.01227#page=21)　arXiv 1504.01227

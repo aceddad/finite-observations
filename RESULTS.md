@@ -145,3 +145,13 @@
 [研究正文](mathematics/equal-shell-packing.md) · [中文导读](mathematics/noise-zh.md) · [复核脚本](checks/shell_packing.py)
 
 直接前提　[FO11](topics/FO11.md) · [FO10](topics/FO10.md)
+
+## 名单与精度
+
+### [FO15　两两等价，交前几名时谁会领先？](topics/FO15.md)
+
+任意观测的前几名命中曲线可以同时化为一个整数分布。子实验等价给出矩约束，所有允许的差距都能由随机清单达到。只差最后一人时，优势随名额奇偶交替。
+
+**书面证明与有理数求解器 · 首名特例有先行结果**　整条曲线用同一先验。各名额单独最坏的差距一般无法同时达到。百人例子只含一个真值。
+
+[中文例子](mathematics/top-r-zh.md) · [英文证明](mathematics/top-r.md) · [精确求解器](checks/top_r.py)

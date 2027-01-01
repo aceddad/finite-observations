@@ -9695,5 +9695,27 @@
       "Y73",
       "Y76"
     ]
+  },
+  "L275": {
+    "title": "两两等价与前几名的完整命中曲线",
+    "direct": [],
+    "links": [
+      {
+        "section": "已知首名界",
+        "label": "Iosif Pinelis，Exact upper and lower bounds on the misclassification probability，定理 3 与命题 4",
+        "url": "https://arxiv.org/pdf/1712.00812#page=3"
+      },
+      {
+        "section": "矩与一致逼近",
+        "label": "Wu 与 Yang，Chebyshev polynomials, moment matching, and optimal estimation of the unseen，附录的对偶问题",
+        "url": "https://arxiv.org/pdf/1504.01227#page=21"
+      }
+    ],
+    "related": [
+      "Y73",
+      "Y77",
+      "Y78",
+      "M4"
+    ]
   }
 }
