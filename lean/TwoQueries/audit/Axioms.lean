@@ -17,3 +17,11 @@ import TwoQueries
 #print axioms TwoQueries.per_query_residual
 #print axioms TwoQueries.deficit_bound
 #print axioms TwoQueries.menu_stability
+#print axioms TwoQueries.binary_prior_bound
+#print axioms TwoQueries.witness_parameters
+#print axioms TwoQueries.witness_scores
+#print axioms TwoQueries.uniform_envelope
+#print axioms TwoQueries.Three.valid
+#print axioms TwoQueries.Three.fixed
+#print axioms TwoQueries.Three.contingent
+#print axioms TwoQueries.Three.separation

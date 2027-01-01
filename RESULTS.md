@@ -202,6 +202,14 @@
 
 直接前提　[FO21](topics/FO21.md)
 
+### [FO23　先验不等时，第三种提示有什么用？](topics/FO23.md)
+
+两类第一回答的最优增益由三个数的倒数之和决定。第三类回答和第三项二元检查能让增益严格多出 9/28820。两类第一回答时，按最差真值考核仍有同一条对称上界。
+
+**代数上界、取等参数和反例 Lean 与重放 · 分组与逐名推论为书面推导**　这里错误率按先验加权，等先验时为 FO21 的 R 的一半。反例超过依赖先验的较紧界，没有超过 8.58 个百分点。
+
+[11 张纸条](mathematics/two-prior-zh.md) · [完整英文证明](mathematics/two-prior.md) · [Lean 两类上界](lean/TwoQueries/TwoQueries/Prior.lean) · [Lean 三类反例](lean/TwoQueries/TwoQueries/Three.lean) · [核验范围](lean/TwoQueries/README.md) · [精确枚举](checks/two_prior.py)
+
 ## 从轮数到几何
 
 ### [FO19　什么时候整张二选一轮数表足以重建实验？](topics/FO19.md)

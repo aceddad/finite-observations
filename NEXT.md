@@ -85,9 +85,11 @@
 
 ## 只留一次临场改问的机会
 
-[两扇门](mathematics/two-queries-zh.md) 的最佳提升是 $(3-2\sqrt 2)/2$，且整条曲线都有[Lean 证明](lean/TwoQueries/README.md)。[谁能把优势用满](mathematics/two-queries.md) 和擦除模拟应用为书面推导。第一条提示固定，允许第二轮有自己的菜单。把真值先验改为不均匀，或者要求两轮反复使用同一份菜单，上界与取等条件会如何改变？
+[两扇门](mathematics/two-queries-zh.md) 的最佳提升是 $(3-2\sqrt 2)/2$，且整条曲线都有[Lean 证明](lean/TwoQueries/README.md)。[谁能把优势用满](mathematics/two-queries.md) 和擦除模拟应用为书面推导。第一条提示固定，允许第二轮有自己的菜单。若要求两轮反复使用同一份菜单，上界与取等条件会如何改变？
 
-[接近取等时的反推](mathematics/two-stability-zh.md) 给出线性稳定性。关键有限不等式已过 Lean。下一步先分清固定菜单中存在两项合适检查和每项检查都接近一种格式。后一条不成立，已有反例。
+[接近取等时的反推](mathematics/two-stability-zh.md) 给出线性稳定性。关键有限不等式已过 Lean。只需存在两项合适的检查，菜单里其他项目可以很不一样。
+
+[不等先验](mathematics/two-prior-zh.md) 的两类提示公式与三类提示反例已过 Lean。能不能在任意先验、任意有限种第一回答下，仍把最大提升统一限制在 8.58 个百分点以内？三类例子只越过了更紧的先验公式。
 
 ## 下一个问题
 

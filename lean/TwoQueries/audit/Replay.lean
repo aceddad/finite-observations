@@ -49,8 +49,8 @@ def main : IO Unit := do
   for (name, _) in decls do
     if !verified.contains name then
       throw <| IO.userError s!"Missing local declaration after replay: {name}"
-  for s in ["balance","scalar_bound","aggregate","peak_bound","peak_attained","frontier","best_test","closed_frontier","two_query_bound","probability_gap","valid_example","sharp_example","maximal_gain","maximal_gain_attained","per_query_residual","deficit_bound","menu_stability"] do
-    let name := Name.str root s
+  for s in ["balance","scalar_bound","aggregate","peak_bound","peak_attained","frontier","best_test","closed_frontier","two_query_bound","probability_gap","valid_example","sharp_example","maximal_gain","maximal_gain_attained","per_query_residual","deficit_bound","menu_stability","binary_prior_bound","witness_parameters","witness_scores","uniform_envelope","Three.valid","Three.fixed","Three.contingent","Three.separation"] do
+    let name := (s.splitOn ".").foldl Name.str root
     if base.contains name || !verified.contains name then
       throw <| IO.userError s!"Missing or pre-existing declaration: {name}"
   IO.println s!"Kernel replay passed: {mods} modules, {decls.size} local declarations. Excluded {compiled} compiler stages."

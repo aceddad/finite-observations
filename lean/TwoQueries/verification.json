@@ -9,9 +9,11 @@
     "TwoQueries/Model.lean": "897caf0aaa5840d2bee65508132055b6b2e7c3507db9e8316be22881ac9554a8",
     "TwoQueries/Sharp.lean": "621ee0f4fb43ba33ef67cfe062904b12d763f09ba28fd6deb7bec87e1194e40b",
     "TwoQueries/Stability.lean": "efe55bd41af280d7dcfee966c6310fd8b3efa9f63e9aef21d0c284f4e8e607f7",
-    "TwoQueries.lean": "070f503fe84534c0bf5996d893e463f75d284a57297b020713c5e4c967695cb6",
-    "audit/Replay.lean": "21db5ffe27b1f4653d1d1a4c4f8246ae72cfa05db6e818ade63c753bbc7ec2c5",
-    "audit/Axioms.lean": "fb09dd558cd78d9c0b9a105e9d475b541af73aef569aef5e549747ad52f93a57",
+    "TwoQueries/Prior.lean": "4582e44bdc65881ce0f01f5f16738c556a16a49cf561cb81fdde8b51808abcb3",
+    "TwoQueries/Three.lean": "744bd11d45c93cab88a5b4f7357fd86e767d1ce184a0ea459fda31f16df7c04f",
+    "TwoQueries.lean": "35a8141bc32e04cc04f8cc33a0705e07ed166131636fa5fa423727fbac9079a1",
+    "audit/Replay.lean": "ece7e2bc732b80b2768be408df2791e82bf5d3825cedac2858a061a646473a6d",
+    "audit/Axioms.lean": "2321e6912ded7cdc78065f827137d147ff4f175cd324a521a8197a60e786dadb",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
     "lakefile.toml": "124b0ffdc72852a0ab193a29aafd8c1feadd953498f1fd6792b7abdd76cea5d1"
   },
@@ -32,7 +34,15 @@
     "'TwoQueries.maximal_gain_attained' depends on axioms: [propext, Classical.choice, Quot.sound]",
     "'TwoQueries.per_query_residual' depends on axioms: [propext, Classical.choice, Quot.sound]",
     "'TwoQueries.deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
-    "'TwoQueries.menu_stability' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    "'TwoQueries.menu_stability' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.binary_prior_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.witness_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.witness_scores' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.uniform_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.Three.valid' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.Three.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.Three.contingent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'TwoQueries.Three.separation' depends on axioms: [propext, Classical.choice, Quot.sound]"
   ],
-  "kernel_replay": "Kernel replay passed: 7 modules, 45 local declarations. Excluded 29 compiler stages."
+  "kernel_replay": "Kernel replay passed: 9 modules, 78 local declarations. Excluded 31 compiler stages."
 }

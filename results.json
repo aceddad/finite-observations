@@ -902,6 +902,51 @@
         "H45",
         "H46"
       ]
+    },
+    "FO23": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "先验不等时，第三种提示有什么用？",
+      "note": "两类第一回答的最优增益由三个数的倒数之和决定。第三类回答和第三项二元检查能让增益严格多出 9/28820。两类第一回答时，按最差真值考核仍有同一条对称上界。",
+      "status": "代数上界、取等参数和反例 Lean 与重放 · 分组与逐名推论为书面推导",
+      "keywords": [
+        "不等先验",
+        "第三种提示",
+        "第三问",
+        "二元",
+        "有效判断",
+        "最大提升",
+        "Lean",
+        "unequal priors",
+        "minimax",
+        "two questions"
+      ],
+      "caution": "这里错误率按先验加权，等先验时为 FO21 的 R 的一半。反例超过依赖先验的较紧界，没有超过 8.58 个百分点。",
+      "requires": {},
+      "background": {
+        "FO21": "对比任意第一回答和等先验。两类第一回答公式重新证明，不以等先验结果为前提。",
+        "FO18": "纸条作为有限样本空间。",
+        "P4": "预先安排问题。",
+        "P5": "临场选择的额外价值。"
+      },
+      "attachment": {
+        "label": "11 张纸条",
+        "path": "mathematics/two-prior-zh.md"
+      },
+      "files": {
+        "完整英文证明": "mathematics/two-prior.md",
+        "Lean 两类上界": "lean/TwoQueries/TwoQueries/Prior.lean",
+        "Lean 三类反例": "lean/TwoQueries/TwoQueries/Three.lean",
+        "核验范围": "lean/TwoQueries/README.md",
+        "精确枚举": "checks/two_prior.py"
+      },
+      "sourceIds": [
+        "L279"
+      ],
+      "ideas": [
+        "H47"
+      ]
     }
   }
 }

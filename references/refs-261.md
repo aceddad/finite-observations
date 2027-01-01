@@ -364,7 +364,7 @@
 
 **改变第二问的价值与有限上界**
 
-原题稿中出现　[FO21](../topics/FO21.md) · [FO22](../topics/FO22.md)
+原题稿中出现　[FO21](../topics/FO21.md) · [FO22](../topics/FO22.md) · [FO23](../topics/FO23.md)
 
 编辑选取的对读　[Y76](../topics/Y76.md) · [P4](../topics/P4.md) · [P5](../topics/P5.md) · [R-D20c](../topics/R-D20c.md)
 
