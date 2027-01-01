@@ -199,3 +199,23 @@
 ### 归一化
 
 - [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
+
+## L272
+
+**参考的噪声代价、能量预算及有界设计**
+
+编辑选取的对读　[Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y70](../topics/Y70.md)
+
+### 归一化
+
+- [NIST DLMF 三个 Legendre 多项式的积分](https://dlmf.nist.gov/34.3.E21)　dlmf.nist.gov
+
+- [NIST DLMF 角动量第三分量为零的公式](https://dlmf.nist.gov/34.3.E5)　dlmf.nist.gov
+
+### 球面滤波
+
+- [Wang 与 Sloan，On filtered polynomial approximation on the sphere](https://arxiv.org/abs/1509.03792)　arXiv 1509.03792
+
+### 条件数背景
+
+- [Liu 与 Moitra，Algorithms from Invariants](https://arxiv.org/pdf/2106.02680#page=5)　arXiv 2106.02680

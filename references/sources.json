@@ -9606,5 +9606,39 @@
       "Y49",
       "Y52"
     ]
+  },
+  "L272": {
+    "title": "参考的噪声代价、能量预算及有界设计",
+    "direct": [],
+    "links": [
+      {
+        "section": "归一化",
+        "label": "NIST DLMF 三个 Legendre 多项式的积分",
+        "url": "https://dlmf.nist.gov/34.3.E21"
+      },
+      {
+        "section": "归一化",
+        "label": "NIST DLMF 角动量第三分量为零的公式",
+        "url": "https://dlmf.nist.gov/34.3.E5"
+      },
+      {
+        "section": "球面滤波",
+        "label": "Wang 与 Sloan，On filtered polynomial approximation on the sphere",
+        "url": "https://arxiv.org/abs/1509.03792"
+      },
+      {
+        "section": "条件数背景",
+        "label": "Liu 与 Moitra，Algorithms from Invariants",
+        "url": "https://arxiv.org/pdf/2106.02680#page=5"
+      }
+    ],
+    "related": [
+      "Y48",
+      "Y49",
+      "Y52",
+      "Y55",
+      "Y57",
+      "Y70"
+    ]
   }
 }

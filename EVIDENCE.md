@@ -23,6 +23,8 @@
 
 - [参考层数定理](mathematics/reference-layers.md) 是书面证明。有限行列式和坐标积分由[证书](checks/anchor10.json)与[实坐标检验](checks/anchor_cartesian.py)复算。Y48 早先的 Lean 核验未覆盖新的必要性、一般位置或最小层数公式。
 
+- [噪声代价](mathematics/reference-noise.md) 的两份具体表由精确有理数残差包围逆矩阵代价。全阶统计界和[随机有界构造](mathematics/bounded-design.md) 是书面推导。估计器的均方误差和逆矩阵的迹分别报告。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。

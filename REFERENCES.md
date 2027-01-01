@@ -42,6 +42,8 @@
 
 [稳定参考层的先行工作](references/refs-261.md#l271) 包括 Liu 与 Moitra 的频率递推、Bendory 等的球面轨道恢复。本文重新检查了由高频参考读低频目标、多个配对共用同一层时的独立性，以及重叠频率为何会破坏统一误差速度。原文的假设与[当前三比例问题](mathematics/reference-layers.md)分别记录。
 
+[能量与噪声代价](references/refs-261.md#l272) 单独记录三线性归一化、球面滤波和条件数的来源。[有界设计](mathematics/bounded-design.md) 使用的滤波范数和截断后的同时控制另附推导。
+
 ### 切面问题
 
 [Zhang 与 Kileel 的预印本 v4](https://arxiv.org/html/2311.05116v4)给出切面条件和覆盖数问题。这里按固定正精度、固定复杂度、单位球和增长的环境维数解释猜想 2.8。[英文证明](mathematics/affine-slices.md)还列出了允许精度或复杂度改变时会发生什么。关于随机超平面和打包方法参见[该笔记的来源](references/refs-261.md#l266)。正式引用时请标出所读版本，避免把对特定量词的结论扩张到所有读法。

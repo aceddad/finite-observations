@@ -22,6 +22,8 @@
 
 [一般公式与条件](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [参考系数表](checks/anchor10.json) · [用分数解一个例子](checks/anchor_cartesian.py)
 
+**噪声代价。** 对亮度有界的未知图，参考相对均匀的起伏至多为 $a$。在 $n\ge D^8/a^8$ 时，恢复前 $D$ 层的最优最坏总均方误差为 $\Theta(D^5/(na^4))$。这个上界允许使用更多参考层。另有两份具体的九层参考可直接做[有理数复核](checks/anchor_trace.py)。[中文导读](mathematics/noise-zh.md) · [统计证明](mathematics/reference-noise.md) · [有界构造](mathematics/bounded-design.md)
+
 ## 由切面控制高维覆盖数
 
 如果一个集合在欧氏单位球中，几乎所有余维不超过 $n$ 的仿射切面至多留下 $K$ 个路径连通分支，更高余维的切面几乎都落空，需要多少个半径为 $\varepsilon$ 的球才能把它覆盖？我们给出了**与环境维数无关**的上界。书面证明讨论 Zhang 与 Kileel 预印本中猜想 2.8 在固定参数下的读法。Lean 核验了独立仿射方程和固定平面随机刚体运动两种表述，常数较宽。

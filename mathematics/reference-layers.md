@@ -224,6 +224,8 @@ python -IB checks/anchor_cartesian.py
 
 The first script re-creates the degree-10 witness, checks its residues and verifies selected other layer designs. The second reconstructs a reference directly in Cartesian coordinates for $D=1$. It integrates real polynomials using exact rational sphere moments and decodes the first moment $(1/3,1/2,1/6)$ of a three-atom unknown with high-frequency content. These are population calculations. Neither script gives a useful uniform numerical condition number as $D$ grows.
 
+**Follow-up.** See [noise amplification](reference-noise.md) for a separate bounded-input risk theorem, the trace price of this witness and a better conditioned design on the same nine layers.
+
 ## 8. Position relative to earlier work
 
 The idea of using two available harmonic factors to read a third linearly has precedents. Liu and Moitra discuss frequency marching and stability in [Algorithms from Invariants](https://arxiv.org/pdf/2106.02680#page=5). Bendory, Edidin, Katz and Kreymer analyze rank in [Orbit recovery for spherical functions](https://arxiv.org/pdf/2508.02674#page=7). Compare the [standard harmonic normalization](https://dlmf.nist.gov/14.30.E9) and [three-harmonic couplings](https://dlmf.nist.gov/34.3).
