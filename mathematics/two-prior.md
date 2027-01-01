@@ -109,7 +109,7 @@ G_*-F_*\le\frac{r(1-2r)}{1+2r}.
 
 This is sharp at every $0\le r\le1/2$. Use the [symmetric construction](two-queries.md) with $R=2r$ and randomize uniformly over simultaneous exchange of the two labels, including the selected check and final rule. This equalizes the two conditional performances without changing the average. No worst-state score can exceed its equal-prior optimum, proving equality. In particular the sharp maximum gain is again $(3-2\sqrt2)/2$.
 
-This minimax consequence uses the two-report hypothesis. A fixed deterministic choice of second question without an initial lottery is another benchmark. We have not inferred the bound for arbitrary first alphabets and arbitrary priors from the [equal-prior proof](two-queries.md).
+This minimax consequence uses the two-report hypothesis. A fixed deterministic choice of second question without an initial lottery is another benchmark. For arbitrary first alphabets and arbitrary priors see the separate [uniform lottery argument](query-lottery.md). It gives the same absolute constant without extending the tighter prior-dependent curve.
 
 ## 5. What is being compared
 

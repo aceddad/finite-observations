@@ -6,3 +6,4 @@ import TwoQueries.Sharp
 import TwoQueries.Stability
 import TwoQueries.Prior
 import TwoQueries.Three
+import TwoQueries.Lottery

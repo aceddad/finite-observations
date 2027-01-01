@@ -58,6 +58,8 @@
 
 [两轮与多轮反馈的先例](references/refs-261.md#l279) 讨论既有的临场优势以及大规模检测的不同目标。Harrow 等的两轮例子允许重复使用同一个菜单。[本页的有限曲线](mathematics/two-queries.md) 固定第一份信号，允许另设一份补问菜单。上界也限制同菜单的情形，取等构造不直接适用于该附加限制。
 
+[二状态实验的几何](references/refs-261.md#l280) 可与 Bertschinger、Rauh 对二元 Blackwell 序的讨论对读。[两项抽签的证明](mathematics/query-lottery.md) 直接使用所有判断方式给出的平面凸包。原文的序结构不直接给出本项目的统一损失常数和支持项数。
+
 ### 切面问题
 
 [Zhang 与 Kileel 的预印本 v4](https://arxiv.org/html/2311.05116v4)给出切面条件和覆盖数问题。这里按固定正精度、固定复杂度、单位球和增长的环境维数解释猜想 2.8。[英文证明](mathematics/affine-slices.md)还列出了允许精度或复杂度改变时会发生什么。关于随机超平面和打包方法参见[该笔记的来源](references/refs-261.md#l266)。正式引用时请标出所读版本，避免把对特定量词的结论扩张到所有读法。

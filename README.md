@@ -19,6 +19,8 @@
 | 满秩以后还差多少精度？ | 两套九层参考的能量几乎相同，指定估计器的放大指标却相差约 **40.398 倍**。实际均方误差的保证单独计算。 | [指标和误差](mathematics/noise-zh.md) · [新参考](checks/balanced10.json) · [复算](checks/anchor_trace.py) |
 | 切面能否限制一个物体在高维空间中的复杂度？ | 在单位球内，逐层控制几乎所有仿射切面的路径连通分支数，覆盖数就有**与环境维数无关的界**。 | [中文导读](mathematics/slices-zh.md) · [英文证明](mathematics/affine-slices.md) · [Lean 与核验范围](lean/AffineSlices/README.md) |
 
+**可以直接试用**　从菜单里抽一项检查，能不能适应所有先验和提示？[两项抽签的中文例子](mathematics/query-lottery-zh.md) 给出输入格式。运行 `python -IB checks/query_lottery.py --example`，程序会选出两项并核对整个先验区间。一般构造为书面证明，代数估计已过 Lean。
+
 [全部后续成果](RESULTS.md) 列出书面论证、有限检查、Lean 核验和未决边界。[候选表的原始问题](NEXT.md) 保留观测协议。
 
 ## 独立观测能积累多少辨别力？

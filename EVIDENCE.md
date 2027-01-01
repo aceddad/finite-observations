@@ -37,11 +37,13 @@
 
 - [整数表重建](mathematics/inverse-table.md) 的四次方判据、二元校准、统一模拟和[球面实现](mathematics/inverse-sphere.md) 为书面推导。[分数检查](checks/inverse_table.py) 覆盖四点反例、奇异和多尺度表、分数形式的对比量，无法核验渐近推论。[ObservationBounds](lean/ObservationBounds/README.md) 另用 Lean 核验有限四次方公式、三条反差不等式和四点反例的尖锐常数。含有限树共 11 个审计入口，4 个模块，21 条本地声明通过内核重放。
 
-- [两问收益](mathematics/two-queries.md) 的有限上界、每点达到、最大优势与峰值构造经 [Lean 核验](lean/TwoQueries/README.md)。加上[近取等残差](lean/TwoQueries/TwoQueries/Stability.lean)后，再计入下方的非均匀先验与三类反例，共 9 个模块、78 条本地声明通过内核重放，25 个审计入口。声明数包含定义与辅助引理。所有取等情形的分类及擦除推论另有书面论证。4 套[有理数网格](checks/two_queries.py) 共 714,825 组，含 283 组非端点取等，不用枚举代替上界证明。
+- [两问收益](mathematics/two-queries.md) 的有限上界、每点达到、最大优势与峰值构造经 [Lean 核验](lean/TwoQueries/README.md)。计入后面的稳定性、非均匀先验、三类反例与抽签的代数界后，共 10 个模块、96 条本地声明通过内核重放，32 个审计入口。声明数包含定义与辅助引理。所有取等情形的分类及擦除推论另有书面论证。4 套[有理数网格](checks/two_queries.py) 共 714,825 组，含 283 组非端点取等，不用枚举代替上界证明。
 
-- [近取等稳定性](mathematics/two-stability.md) 的公式 (1) 由 `TwoQueries.menu_stability` 核验。上面的 78 条声明已经计入这一模块。第一份报告的归一化、选择两项检查、双向模拟和线性阶仍为书面证明。[复算](checks/two_stability.py) 包含 320 份菜单、16 个扰动算例和两处反例。
+- [近取等稳定性](mathematics/two-stability.md) 的公式 (1) 由 `TwoQueries.menu_stability` 核验。上面的 96 条声明已经计入这一模块。第一份报告的归一化、选择两项检查、双向模拟和线性阶仍为书面证明。[复算](checks/two_stability.py) 包含 320 份菜单、16 个扰动算例和两处反例。
 
 - [不等先验](mathematics/two-prior.md) 的两类提示上界、取等参数、统一上界与三类反例的严格差值计入同一组 [Lean 核验](lean/TwoQueries/README.md)。判断规则合并与最小最大推论是书面论证。另用分数[枚举全部 27 种临场计划](checks/two_prior.py)，以及 43,560 个两项二元检查的算例。
+
+- [预先抽签的几何证明](mathematics/query-lottery.md) 里，不截断、单侧截断、两侧截断的代数界由 [Lean](lean/TwoQueries/TwoQueries/Lottery.lean) 核验。选点、几何归约和统计应用仍需书面核对。[精确程序](checks/query_lottery.py) 在 910 份有限菜单上检查了每个可能换决策的概率位置和两端。
 
 ## 分清两个问题
 

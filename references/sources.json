@@ -9824,5 +9824,26 @@
       "P5",
       "R-D20c"
     ]
+  },
+  "L280": {
+    "title": "两状态实验的平面几何和预先选择",
+    "direct": [],
+    "links": [
+      {
+        "section": "二元实验的凸几何",
+        "label": "Bertschinger 与 Rauh，The Blackwell relation defines no lattice，第 4 节命题 15–16",
+        "url": "https://arxiv.org/pdf/1401.3146#page=7"
+      },
+      {
+        "section": "同菜单的两轮例子",
+        "label": "Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节",
+        "url": "https://arxiv.org/pdf/0909.0256#page=7"
+      }
+    ],
+    "related": [
+      "P4",
+      "P5",
+      "Y76"
+    ]
   }
 }

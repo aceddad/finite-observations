@@ -20,6 +20,8 @@ At fixed total error $R$ of the best preannounced query the exact smallest possi
 
 - [Prior](TwoQueries/Prior.lean) gives the sharp prior-dependent product inequality for two first replies, its attaining parameters and the equal-prior envelope. [Three](TwoQueries/Three.lean) verifies the rational counterexample for three first replies. In these two modules the first weights include the priors, so `risk` is the average error probability. The extension by grouping decisions and the minimax implication are discussed in the [prior note](../../mathematics/two-prior.md).
 
+- [Lottery](TwoQueries/Lottery.lean) verifies the scalar bounds for three geometric cases in the [prior-independent lottery](../../mathematics/query-lottery.md). The passage from the experiments to a polygon, the selection of two vertices and the full statistical guarantee are written arguments.
+
 The identification of a minimum of two masses with optimal binary decision error, and the passage from randomized policies to mixtures of deterministic plans, are explained in the written note. The Lean results work directly with the finite overlap sums. The classification of **all** equality cases and the application to [online simulation](../../mathematics/causal-erasure.md) are separate written arguments.
 
 ## Rebuild
@@ -34,4 +36,4 @@ lake env lean audit/Axioms.lean
 lake env lean --run audit/Replay.lean
 ~~~
 
-The recorded run used Lean 4.19.0 directly against the pinned shared Mathlib with an empty output directory and warnings treated as errors. [Twenty-five named results](audit/Axioms.lean) use only `propext`, `Classical.choice` and `Quot.sound`. [Kernel replay](audit/Replay.lean) rechecked 78 local declarations in nine modules, including definitions and helpers. Compiler stages and four named summation specializations are excluded. The root repository check verifies source hashes against the saved report and does not rerun Lean.
+The recorded run used Lean 4.19.0 directly against the pinned shared Mathlib with an empty output directory and warnings treated as errors. [Thirty-two named results](audit/Axioms.lean) use only `propext`, `Classical.choice` and `Quot.sound`. [Kernel replay](audit/Replay.lean) rechecked 96 local declarations in ten modules, including definitions and helpers. Compiler stages, four named summation specializations and one named natural-number cast specialization are excluded. The root repository check verifies source hashes against the saved report and does not rerun Lean.

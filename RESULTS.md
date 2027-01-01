@@ -210,6 +210,16 @@
 
 [11 张纸条](mathematics/two-prior-zh.md) · [完整英文证明](mathematics/two-prior.md) · [Lean 两类上界](lean/TwoQueries/TwoQueries/Prior.lean) · [Lean 三类反例](lean/TwoQueries/TwoQueries/Three.lean) · [核验范围](lean/TwoQueries/README.md) · [精确枚举](checks/two_prior.py)
 
+### [FO24　先验还没给，能预先选两项检查应付所有提示吗？](topics/FO24.md)
+
+二状态、有限菜单。只看第二轮菜单就能挑两项和固定概率，每次做一项。相对看完提示再选的最优方案，所有先验下损失都不超过约 8.58 个百分点。常数与通用抽签所需的最坏项数都是锐的。
+
+**三种情况的代数估计 Lean 与重放 · 总体几何论证待复核**　固定的是检查项目的抽签。最后的判断允许使用后验。统一的绝对界不把两类提示的先验公式推到任意回答数。
+
+[中文例子与输入格式](mathematics/query-lottery-zh.md) · [完整英文证明](mathematics/query-lottery.md) · [任意分数菜单](checks/query_lottery.py) · [Lean 代数估计](lean/TwoQueries/TwoQueries/Lottery.lean) · [核验范围](lean/TwoQueries/README.md)
+
+直接前提　[FO21](topics/FO21.md)
+
 ## 从轮数到几何
 
 ### [FO19　什么时候整张二选一轮数表足以重建实验？](topics/FO19.md)

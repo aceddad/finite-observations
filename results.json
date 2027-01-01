@@ -947,6 +947,55 @@
       "ideas": [
         "H47"
       ]
+    },
+    "FO24": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "先验还没给，能预先选两项检查应付所有提示吗？",
+      "note": "二状态、有限菜单。只看第二轮菜单就能挑两项和固定概率，每次做一项。相对看完提示再选的最优方案，所有先验下损失都不超过约 8.58 个百分点。常数与通用抽签所需的最坏项数都是锐的。",
+      "status": "三种情况的代数估计 Lean 与重放 · 总体几何论证待复核",
+      "keywords": [
+        "两条线",
+        "折线",
+        "凸包",
+        "抽签",
+        "后验",
+        "全先验",
+        "二状态",
+        "Lean",
+        "lottery",
+        "uniform regret",
+        "decision geometry"
+      ],
+      "caution": "固定的是检查项目的抽签。最后的判断允许使用后验。统一的绝对界不把两类提示的先验公式推到任意回答数。",
+      "requires": {
+        "FO21": "用等先验时两项检查的例子证明统一损失不能减少，单项也不能统一实现。"
+      },
+      "background": {
+        "FO23": "不等先验的较紧界及三类反例。",
+        "P4": "预先安排。",
+        "P5": "按历史选问。",
+        "Y76": "不同问题选择方式的差别。"
+      },
+      "attachment": {
+        "label": "中文例子与输入格式",
+        "path": "mathematics/query-lottery-zh.md"
+      },
+      "files": {
+        "完整英文证明": "mathematics/query-lottery.md",
+        "任意分数菜单": "checks/query_lottery.py",
+        "Lean 代数估计": "lean/TwoQueries/TwoQueries/Lottery.lean",
+        "核验范围": "lean/TwoQueries/README.md"
+      },
+      "sourceIds": [
+        "L280"
+      ],
+      "ideas": [
+        "H45",
+        "H47",
+        "H48"
+      ]
     }
   }
 }

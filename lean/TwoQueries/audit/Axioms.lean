@@ -25,3 +25,10 @@ import TwoQueries
 #print axioms TwoQueries.Three.fixed
 #print axioms TwoQueries.Three.contingent
 #print axioms TwoQueries.Three.separation
+#print axioms TwoQueries.inner_product_bound
+#print axioms TwoQueries.seventh_nonneg
+#print axioms TwoQueries.envelope_cost
+#print axioms TwoQueries.cubic_max
+#print axioms TwoQueries.harmonic_tangent
+#print axioms TwoQueries.single_clip
+#print axioms TwoQueries.double_clip

@@ -375,3 +375,19 @@
 ### 多传感器的渐近目标
 
 - [Wee Peng Tay，The Value of Feedback in Decentralized Detection](https://arxiv.org/abs/1108.6121)　arXiv 1108.6121
+
+## L280
+
+**两状态实验的平面几何和预先选择**
+
+原题稿中出现　[FO24](../topics/FO24.md)
+
+编辑选取的对读　[P4](../topics/P4.md) · [P5](../topics/P5.md) · [Y76](../topics/Y76.md)
+
+### 二元实验的凸几何
+
+- [Bertschinger 与 Rauh，The Blackwell relation defines no lattice，第 4 节命题 15–16](https://arxiv.org/pdf/1401.3146#page=7)　arXiv 1401.3146
+
+### 同菜单的两轮例子
+
+- [Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节](https://arxiv.org/pdf/0909.0256#page=7)　arXiv 0909.0256
