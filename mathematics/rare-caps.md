@@ -156,6 +156,8 @@ c_3\beta^6\le\liminf_m m\mathbb E_Q W^3
 
 这给出可以控制方向的偏斜。单凭它还推不出哪种多候选决策最难，需要在同样的二选一门槛下重新比较。
 
+**后续。** [第三阶项怎样进入全表正确率](beyond-zh.md)另用一组平滑方向校准各对的判别难度。仅靠本页的不正态性不足以得到那个结论。
+
 ## 依据与复核
 
 取随机正负号是存在性证明。正交平均只用 [Y57](../topics/Y57.md) 的观测模型，集中步骤可对照 McDiarmid 的[有界差分方法](https://www.cambridge.org/core/books/abs/surveys-in-combinatorics-1989/on-the-method-of-bounded-differences/AABA597B562BDA7D89C6077E302694FB)。与 [Y68](../topics/Y68.md) 的比较要保留它的弱步条件。[检查程序](../checks/rare_caps.py) 复核面积积分、事件常数和符号二阶矩恒等式。不将这些有限检查当作渐近证明。

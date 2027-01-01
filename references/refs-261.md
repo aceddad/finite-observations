@@ -163,3 +163,17 @@
 ### 球谐层
 
 - [NIST DLMF，加法定理](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
+
+## L270
+
+**相同配对预算下的共享稀有信号**
+
+编辑选取的对读　[M4](../topics/M4.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md) · [Y76](../topics/Y76.md)
+
+### 逐项替换
+
+- [Chatterjee，A generalization of the Lindeberg principle](https://arxiv.org/abs/math/0508519)　arXiv 0508519
+
+### 正态比较背景
+
+- [Corradini、Strokorb，Theorem 4.7](https://arxiv.org/pdf/2209.02039#page=16)　arXiv 2209.02039

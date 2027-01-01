@@ -9548,5 +9548,27 @@
       "Y57",
       "Y68"
     ]
+  },
+  "L270": {
+    "title": "相同配对预算下的共享稀有信号",
+    "direct": [],
+    "links": [
+      {
+        "section": "逐项替换",
+        "label": "Chatterjee，A generalization of the Lindeberg principle",
+        "url": "https://arxiv.org/abs/math/0508519"
+      },
+      {
+        "section": "正态比较背景",
+        "label": "Corradini、Strokorb，Theorem 4.7",
+        "url": "https://arxiv.org/pdf/2209.02039#page=16"
+      }
+    ],
+    "related": [
+      "M4",
+      "Y57",
+      "Y68",
+      "Y76"
+    ]
   }
 }
