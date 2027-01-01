@@ -1,34 +1,20 @@
 # 有限观测 · Finite Observations
 
-[English](README.en.md) · [326 个研究主题](ROADMAP.md) · [论文与先行工作](REFERENCES.md) · [证据与勘误](EVIDENCE.md)
+[English](README.en.md) · [后续研究](RESULTS.md) · [原 326 题](ROADMAP.md) · [文献](REFERENCES.md) · [证据与勘误](EVIDENCE.md)
 
 **只保留部分观测，能把目标恢复到多准？要达到给定精度，至少需要保留什么？**
 
-**新结果 · 一百张候选图比两张难多少？** 已知候选表，固定同一份参考，每轮在三个比例下各读一组三点内积。撤去“真图在给定两张中”的提示，最坏轮数比是 $\Theta(\log M)$。若允许图集在 $d$ 维仿射空间里含有相对开集，则最坏比为 **$\Theta(\min(\log M,d))$**。这里 $M$ 是候选数， $d$ 指图能独立变化的方向数。两项均要求逐候选成功率至少为 $2/3$。
+## 从一个问题开始
 
-[百图构造与对数界](mathematics/pair-to-list.md) · [给定候选表怎样估算](mathematics/pair-profile.md) · [维数上限与下界](mathematics/dimension.md) · [问题定义与进度](NEXT.md)
+| 问题 | 主要结果 | 查证入口 |
+|---|---|---|
+| 认回一百张图中的一张，比最难的二选一费多少数据？ | 同一份固定参考，三种比例，每个候选都要至少 2/3 正确。若图能在 $d$ 维仿射空间的开集里变化，最坏轮数比与 $\min(\log M,d)$ 同阶， $M$ 为候选数。 | [对数代价](mathematics/pair-to-list.md) · [维数界](mathematics/dimension.md) |
+| 两套百图表，所有原图距离都恰为 1/2，最难配对恰好需要同样的整数轮数，整表难度会相同吗？ | 两个构造的全表轮数比在大样本极限分别约为 **5.040** 和 **23.711**。单轮信息很弱时，稀有事件仍可能影响最坏界。 | [极限与证明](mathematics/gaussian-100.md) · [区间证书](checks/gaussian_100.py) · [待复核的反例](mathematics/beyond-zh.md) |
+| 能否以很少的已知频率，稳定读回前十层球谐？ | 任意未知分布、三个预定参考比例，要求 $n$ 轮后的最坏均方误差为 $O(1/n)$。**9 层**足够且必要，11–19 层能达到。 | [一般公式](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [精确证书](checks/anchor10.json) |
+| 满秩以后还差多少精度？ | 两套九层参考的能量几乎相同，指定估计器的放大指标却相差约 **40.398 倍**。实际均方误差的保证单独计算。 | [指标和误差](mathematics/noise-zh.md) · [新参考](checks/balanced10.json) · [复算](checks/anchor_trace.py) |
+| 切面能否限制一个物体在高维空间中的复杂度？ | 在单位球内，逐层控制几乎所有仿射切面的路径连通分支数，覆盖数就有**与环境维数无关的界**。 | [中文导读](mathematics/slices-zh.md) · [英文证明](mathematics/affine-slices.md) · [Lean 与核验范围](lean/AffineSlices/README.md) |
 
-**原图间距固定，也能这么难吗？** 可以。构造中 100 张图的 4,950 对积分绝对距离都恰为 1/2，全表所需轮数仍可超过最难配对的 2.18 倍。结论允许明暗变化越来越快。[连续条纹构造与证明](mathematics/fixed-separation.md) · [闭路核对](checks/fixed_separation.py)
-
-**同为 100 张图，最难一对同为 $k$ 轮。** 对每个充分大的整数 $k$，有两套原图两两相距 1/2 的表。全表轮数除以 $k$，当 $k$ 增长时分别趋向约 **5.040** 和 **23.711**。两套表的观测端分别接近等间距直线和正单纯形。[逐候选证明与弱信号锐界](mathematics/gaussian-100.md) · [可复算的数值区间](checks/gaussian_100.py)
-
-[稀有球冠构造](mathematics/rare-caps.md) 说明单轮信息趋零时仍可能发生非正态极限。[分层能量界](mathematics/visible-energy.md) 解释哪些高频变化很难被内积记录看见。
-
-**进一步的书面论证，待独立复核。** 每一对的最低轮数都相同，仍可能有一套表超过弱信号下的正态锐界。这里证明的是严格差距，未给出实际效应大小。[中文导读](mathematics/beyond-zh.md) · [英文证明与审查重点](mathematics/beyond-gaussian.md)
-
-## 恢复前十层球谐，最少要亮起几层参考？
-
-在固定的三比例实验中，即使未知分布含任意高频，要求前十层系数的最坏均方误差达到 $O(1/n)$，也只需 **9 层**参考。第 11–19 层能达到，8 层不够。这里 $n$ 是轮数，常数依赖选定的参考。层数与样本数分别计算。
-
-[一般公式与条件](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [参考系数表](checks/anchor10.json) · [用分数解一个例子](checks/anchor_cartesian.py)
-
-**噪声代价。** 若未知密度在 $[1/2,3/2]$，参考偏离均匀值至多 $0<a\le1/2$ 且只占目标以上的频率，恢复前 $D$ 层的最优最坏总均方误差为 $\Theta(\min(1,D^5/(na^4)))$。允许参考任意选频时，已知 $n\ge D^5/a^6$ 足够取得同阶界。[中文导读](mathematics/noise-zh.md) · [能量与统计界](mathematics/reference-noise.md) · [全样本量证明](mathematics/equal-shell-packing.md) · [两份九层设计的精确比较](checks/anchor_trace.py)
-
-## 由切面控制高维覆盖数
-
-如果一个集合在欧氏单位球中，几乎所有余维不超过 $n$ 的仿射切面至多留下 $K$ 个路径连通分支，更高余维的切面几乎都落空，需要多少个半径为 $\varepsilon$ 的球才能把它覆盖？我们给出了**与环境维数无关**的上界。书面证明讨论 Zhang 与 Kileel 预印本中猜想 2.8 在固定参数下的读法。Lean 核验了独立仿射方程和固定平面随机刚体运动两种表述，常数较宽。
-
-[中文导读](mathematics/slices-zh.md) · [英文证明与量词](mathematics/affine-slices.md) · [Lean 定理](lean/AffineSlices/AffineSlices.lean) · [复验范围](lean/AffineSlices/README.md)
+[全部后续成果](RESULTS.md) 列出书面论证、有限检查、Lean 核验和未决边界。[候选表的原始问题](NEXT.md) 保留观测协议。
 
 ## 独立观测能积累多少辨别力？
 
@@ -89,6 +75,7 @@ Eight worlds, questions 3 success 813/1024
 ~~~sh
 python -IB find.py 三点 --limit 5
 python -IB find.py Y8 --to S9
+python -IB find.py FO12 --to FO10
 python -IB find.py --refs Kontorovich
 python -IB find.py Y41 --json
 ~~~

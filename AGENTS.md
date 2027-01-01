@@ -1,10 +1,16 @@
 # 给接手研究的 AI
 
-[从两张图到一百张图](NEXT.md) 的最坏增长阶已有[书面证明](mathematics/pair-to-list.md)，不属于 326 项原快照。先看最新研究进度，避免重做。按题号定位原文，查 [先行工作与来源](REFERENCES.md)。区分同目录资料、相似方法和数学前提。
+[原题与新进度](NEXT.md) 记录了有限表、等距图、稀有事件和参考设计。先看 [本轮成果](RESULTS.md)，再查[先行工作与来源](REFERENCES.md)。按实际使用区分数学前提、借鉴的方法和研究动机。
 
 先分清要恢复一个答案、一个连续读数，还是整个对象。写明可见读数、允许的操作、误差和成功概率。固定预算时问最小误差，固定精度时反问必要的观测与预算。按需读一张卡和直接前提，通常无需把整份索引或网页载入上下文。
 
 切面问题先读[中文导读](mathematics/slices-zh.md)。[英文证明](mathematics/affine-slices.md)给出固定参数下的界，引用 Lean 时应区分[独立方程与刚体运动版](lean/AffineSlices/README.md)和仿射平面上的不变测度。后续研究在原快照外记录。
+
+## 本轮成果编号
+
+[FO01–FO12](RESULTS.md) 单列于 `results.json`，与原 `INDEX.json` 在打开地图和执行查询时合并。`python -IB find.py FO09 --to FO05` 只走实际证明前提。`python -IB find.py Y48` 还能显示哪些后续研究把旧题当作背景。`--refs` 和 `--ideas` 也可直接用 FO 题号。
+
+继续登记时保留原题号。后续材料使用未占用的 FO 号，列明日期、主张、检验范围、正文、脚本和具体依赖。`sourceIds` 与 `ideas` 对应 L 和 H 编号。运行 `python -IB build.py` 后再用 `python -IB check.py` 验证。不要把新结论写成原快照已核验的条目。
 
 ## 最短查询
 

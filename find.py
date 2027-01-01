@@ -9,8 +9,36 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 
 
-def load():
-    return json.loads((ROOT / "INDEX.json").read_text(encoding="utf-8"))
+def read_data(name):
+    return json.loads((ROOT/name).read_text(encoding="utf-8"))
+
+
+def load(archive_only=False):
+    data = read_data("INDEX.json")
+    if archive_only:
+        return data
+    supplement = read_data("results.json")
+    group = supplement["group"]
+    if (supplement["schema"] != 1 or group["id"] != "FO"
+            or any(k in data["topics"] or v["group"] != "FO" for k,v in supplement["topics"].items())):
+        raise ValueError("invalid supplement or ID collision")
+    data["groups"].append(group)
+    data["topics"] = {**supplement["topics"], **data["topics"]}
+    return data
+
+
+def annotate(nodes):
+    """Link only the combined view. No changes to the archived source files."""
+    bibliography = read_data("references/sources.json")
+    ideas = read_data("ideas.json")
+    for code,v in nodes.items():
+        for ref in v.get("sourceIds", []):
+            if code not in bibliography[ref]["direct"]:
+                bibliography[ref]["direct"].append(code)
+        for h in v.get("ideas", []):
+            if code not in ideas[h]["topics"]:
+                ideas[h]["topics"].append(code)
+    return bibliography,ideas
 
 
 def matches(nodes, query):
@@ -31,6 +59,12 @@ def reverse(nodes, code):
     return {c: v["requires"][code] for c, v in nodes.items() if code in v["requires"]}
 
 
+def continuations(nodes, code):
+    """Backlinks labelled as context only, excluded from prerequisite paths."""
+    return {key:t["background"][code] for key,t in nodes.items()
+            if t["group"]=="FO" and code in t["background"]}
+
+
 def shortest(nodes, start, end):
     queue = deque([[start]])
     seen = {start}
@@ -46,10 +80,11 @@ def shortest(nodes, start, end):
 
 
 def sources(query, limit, as_json):
-    catalog = json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
+    nodes = load()["topics"]
+    catalog, _ = annotate(nodes)
     locator = runpy.run_path(str(ROOT/"tools/bibliography.py"))["locator"]
     query = query.casefold().strip()
-    ids = {k.casefold() for k in load()["topics"]}
+    ids = {k.casefold() for k in nodes}
     source_ids = {k.casefold() for k in catalog}
     rows = []
     for key, page in catalog.items():
@@ -91,9 +126,10 @@ def main():
     if args.ideas:
         if args.refs or args.to:
             p.error("--ideas 单独使用")
-        ideas = json.loads((ROOT/"ideas.json").read_text(encoding="utf-8"))
+        nodes = load()["topics"]
+        _, ideas = annotate(nodes)
         q = args.query.strip().casefold()
-        codes = {k.casefold() for k in load()["topics"]}
+        codes = {k.casefold() for k in nodes}
         rows = []
         for h,v in ideas.items():
             text = " ".join([h,v["origin"],v["title"],v["idea"],v["record"],v["next"],*v["topics"]]).casefold()
@@ -132,7 +168,8 @@ def main():
         v = nodes[c]
         card = "topics/" + c + ".md"
         if args.json:
-            rows.append(dict(code=c, card=card, snapshot=data["snapshot"], **v, used_by=reverse(nodes, c)))
+            rows.append(dict(code=c, card=card, snapshot=None if v["group"]=="FO" else data["snapshot"], **v, used_by=reverse(nodes, c),
+                             context_for=continuations(nodes,c)))
             continue
         print(f"{c}  {v['title']}  ·  {v['status']}  ·  {card}")
         if key or len(hits) == 1:
@@ -141,9 +178,13 @@ def main():
                 print("注意　" + v["caution"])
             a = v.get("attachment")
             print("本版　" + (a["label"]+"  "+a["path"] if a else "仅索引，未附原证明"))
+            for label, path in v.get("files",{}).items():
+                print(label+"　"+path)
             print("数学前提　" + (" ".join(v["requires"]) or "未登记"))
             print("直接用于　" + (" ".join(reverse(nodes, c)) or "未登记"))
             print("背景参考　" + (" ".join(v["background"]) or "未登记"))
+            if related := continuations(nodes,c):
+                print("后续对读　" + " ".join(related))
     if args.json:
         print(json.dumps(rows, ensure_ascii=False, indent=2))
     elif len(hits) != 1:

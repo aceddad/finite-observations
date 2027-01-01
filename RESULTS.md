@@ -1,0 +1,129 @@
+# 后续研究 · 从问题到证据
+
+[首页](README.md) · [原 326 题](ROADMAP.md) · [数据](results.json) · [未决问题](NEXT.md)
+
+从题号进入卡片，可以继续查数学前提、原文和复核程序。原始工作簿快照 2746 独立保存。以下条目单独编号，书面论证和 Lean 核验分开标明。
+
+## 全表识别
+
+### [FO01　一百张图比最难的两张多看多少次？](topics/FO01.md)
+
+固定同一份参考和三种混合比例，最坏全表轮数比按候选数的对数增长。百图构造给出严格大于 2.18 的有限下界。
+
+**书面推导与有理数检查**　这个界比较最坏候选表。开题时举的 30 轮没有固定下来。
+
+[研究正文](mathematics/pair-to-list.md) · [复核脚本](checks/pair_list.py)
+
+### [FO02　一整张二选一轮数表能预测什么？](topics/FO02.md)
+
+将每行按从难到易排序，第 k 个位置的轮数乘 log k，取最大即可在绝对常数倍内估计全表预算。两个全支撑离散实验展示了该结论的边界。
+
+**书面推导与精确枚举**　k 计入中心本身。离散反例没有球面实验的统一似然比约束。
+
+[研究正文](mathematics/pair-profile.md) · [复核脚本](checks/pair_profile.py)
+
+直接前提　[FO01](topics/FO01.md)
+
+### [FO03　固定自由维数后，对数代价何时停止增长？](topics/FO03.md)
+
+对在 d 维仿射空间里含有相对开集的图族，最坏轮数比由 d 与 log M 的较小者控制，且有同阶下界。
+
+**书面推导与有限矩阵检查**　维数指自由参数。下界在开集内取最坏表，允许候选间距趋零。
+
+[研究正文](mathematics/dimension.md) · [复核脚本](checks/dimension.py)
+
+直接前提　[FO01](topics/FO01.md)
+
+## 切面与覆盖
+
+### [FO04　切面条件能否消去环境维数？](topics/FO04.md)
+
+在欧氏单位球里，逐层限制一般仿射切面的路径连通分支，覆盖数有不含环境维数的界。另有符号计数证明。
+
+**Lean 两种入口与内核重放，另有书面加强**　Lean 核验了独立仿射方程和随机刚体运动版，使用较宽常数。原论文测度转换及锐化是书面步骤。
+
+[中文导读](mathematics/slices-zh.md) · [English proof](mathematics/affine-slices.md) · [Lean 刚体运动与方程版](lean/AffineSlices/AffineSlices.lean) · [核验与重放](lean/AffineSlices/README.md)
+
+## 固定距离和正态实验
+
+### [FO05　所有原图距离都相同，整表还会很难吗？](topics/FO05.md)
+
+把奇偶符号表变成一条连续闭路，逐格保留亮度均值。每对积分绝对距离固定为 1/2 后，最坏轮数比仍按对数增长。
+
+**书面推导与闭路精确复算**　可以使用越来越细的格子。未固定共同带宽和统一平滑度。
+
+[研究正文](mathematics/fixed-separation.md) · [复核脚本](checks/fixed_separation.py)
+
+直接前提　[FO01](topics/FO01.md)
+
+### [FO06　同为百图，同一最难预算，5.040 与 23.711 从哪里来？](topics/FO06.md)
+
+原图等距、最难配对同为 k 轮。方向排成直线和正单纯形时，整表轮数除以 k 的极限不同。弱信号条件下正单纯形给出锐界。
+
+**书面推导与正态积分区间证书**　两套构造没有匹配所有配对的轮数。数字是先固定 M 后增加轮数的极限。
+
+[研究正文](mathematics/gaussian-100.md) · [复核脚本](checks/gaussian_100.py)
+
+直接前提　[FO01](topics/FO01.md) · [FO03](topics/FO03.md) · [FO05](topics/FO05.md)
+
+### [FO07　不同球谐层的能量如何影响可见性？](topics/FO07.md)
+
+每层平方能量除以该层维数，再取最大，给出共同旋转平均的算子范数平方。二维分格允许原图具有不同轴。
+
+**书面推导**　由原图到记录的上界不能直接当成逆向稳定性界。
+
+[研究正文](mathematics/visible-energy.md)
+
+直接前提　[FO05](topics/FO05.md)
+
+## 稀有证据
+
+### [FO08　单轮信息趋零时，一次读数仍能很强吗？](topics/FO08.md)
+
+微小球冠能让两点偶然很接近的事件保留非消失的信息，达到二元门槛时对数似然和可以没有高斯极限子列。
+
+**书面推导与有限矩检查**　随机符号用于证明候选存在。正态近似失效本身不改变常数。
+
+[研究正文](mathematics/rare-caps.md) · [复核脚本](checks/rare_caps.py)
+
+直接前提　[FO01](topics/FO01.md)
+
+### [FO09　所有配对轮数完全相同，还能超过正态基准吗？](topics/FO09.md)
+
+对固定 M 至少为 3，书面论证用一整组共享的稀有信号和同时校准，提出严格超过弱信号正态基准的表。
+
+**待独立复核 · 书面论证与局部代数检查**　优先复核英文稿第 4–7 节。只匹配同一个正确率门槛，未给实用差距大小或全域最佳常数。
+
+[中文导读](mathematics/beyond-zh.md) · [英文证明](mathematics/beyond-gaussian.md) · [复核脚本](checks/beyond_gaussian.py)
+
+直接前提　[FO01](topics/FO01.md) · [FO06](topics/FO06.md) · [FO07](topics/FO07.md) · [FO08](topics/FO08.md)
+
+## 参考图与噪声
+
+### [FO10　稳定读回前 D 层，参考图最少用几层？](topics/FO10.md)
+
+三种比例、任意未知概率、总均方误差要求达到 C/n。前十层的最优答案是九层，第 11 到 19 层能同时达到层数和最高频率下界。
+
+**书面推导、精确秩证书和实坐标复算**　数的是非零频率层，未固定实数个数和误差常数。
+
+[中文导读](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [第十阶证书](checks/anchor10.json) · [独立坐标核对](checks/anchor_cartesian.py) · [复核脚本](checks/anchor_layers.py)
+
+### [FO11　最少层数与最小噪声代价能否分开计算？](topics/FO11.md)
+
+分配参考总能量得到噪声下界。前十层的两套九层参考在同样多配对下，逆矩阵迹指标相差 40.398 倍左右。
+
+**书面分析与有理数残差证书**　40.398 是指定估计器的放大指标比。对所有输入的均方误差保证采用更保守的界。
+
+[中文导读](mathematics/noise-zh.md) · [英文统计证明](mathematics/reference-noise.md) · [有界滤波构造](mathematics/bounded-design.md) · [九层新参考](checks/balanced10.json) · [可选搜索程序](tools/search_reference.py) · [复核脚本](checks/anchor_trace.py)
+
+直接前提　[FO10](topics/FO10.md)
+
+### [FO12　用相同的层能量，能藏下多少张不同的图？](topics/FO12.md)
+
+未知亮度在 1/2 到 3/2 之间，参考最大偏离 a 至多 1/2。参考非零频率全高于 D 时，全轮数范围的优化风险与 1 和 D⁵/(na⁴) 的较小者同阶。
+
+**书面推导与有限积分检查**　下界还能处理部分重叠频率。无选频限制时中间区间仍可能有缺口。
+
+[研究正文](mathematics/equal-shell-packing.md) · [中文导读](mathematics/noise-zh.md) · [复核脚本](checks/shell_packing.py)
+
+直接前提　[FO11](topics/FO11.md) · [FO10](topics/FO10.md)

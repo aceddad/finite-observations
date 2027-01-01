@@ -84,7 +84,7 @@ def slice_sources():
 def main():
     print(run("build.py","--check").strip())
     api = runpy.run_path(str(ROOT/"find.py"))
-    data = api["load"]()
+    data = api["load"](archive_only=True)
     nodes = data["topics"]
     counts = [len(nodes),len(data["groups"]),len(data["bridges"])]
     for field in ["requires","background"]:
@@ -94,20 +94,34 @@ def main():
     expect(api["shortest"](nodes,"Y8","S9")==["Y8","Y5","S9"], "Y8 chain")
     expect("S5" in nodes["S9"]["background"] and not api["shortest"](nodes,"S9","S5"), "background leak")
     expect(len(api["reverse"](nodes,"S9"))==12, "reverse references")
-    for k in nodes:
-        expect(api["matches"](nodes,k.lower())==[k],k)
+    all_nodes = api["load"]()["topics"]
+    new = set(all_nodes)-set(nodes)
+    expect(len(new)>=12 and all(k.startswith("FO") for k in new),"supplement")
+    expect(api["shortest"](all_nodes,"FO12","FO11")==["FO12","FO11"],"new dependencies")
+    expect(api["shortest"](all_nodes,"FO09","FO08")==["FO09","FO08"],"skew proof")
+    expect(not api["shortest"](all_nodes,"FO04","FO03"),"cross-reading is not a prerequisite")
+    expect("FO10" in api["continuations"](all_nodes,"Y48"), "context backlink")
+    expect(not api["shortest"](all_nodes,"FO10","Y48"), "source inspiration leakage")
+    html = (ROOT/"index.html").read_text(encoding="utf-8")
+    embedded = {k:json.loads(v) for k,v in re.findall(
+        r'<script type="application/json" id="([^"]+)">(.*?)</script>', html, re.S)}
+    expect(embedded["data"]["topics"]==all_nodes, "offline nodes")
+    combined_refs, combined_ideas = api["annotate"](all_nodes)
+    expect(embedded["sources"]==combined_refs and embedded["ideaData"]==combined_ideas, "offline cross-links")
+    for k in all_nodes:
+        expect(api["matches"](all_nodes,k.lower())==[k],k)
     for q, k in [("月牙","G8"),("三点","Y41"),("环读数","S9"),("SharpTV","P2"),("八个数","Y76")]:
         expect(k in api["matches"](nodes,q), q)
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
     refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     urls={l["url"] for row in refs.values() for l in row["links"]}
     expect((len(refs),len(urls))==(273,1111), "reference snapshot")
-    for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints")]:
+    for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints"),("FO10","2106.02680")]:
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
     print("Reference locators and lookups OK (offline)")
     ideas=json.loads((ROOT/"ideas.json").read_text(encoding="utf-8"))
-    for q,h in [("折纸","H09"),("循环群","H17"),("Y55","H25")]:
+    for q,h in [("折纸","H09"),("循环群","H17"),("Y55","H25"),("FO04","H32")]:
         records=json.loads(run("find.py","--ideas",q,"--json"))
         expect(any(r["id"]==h for r in records),q)
     headings = set(re.findall(r"^## (H\d+)$", (ROOT/"IDEAS.md").read_text(encoding="utf-8"), re.M))
@@ -116,7 +130,8 @@ def main():
         for h in re.findall(r"\]\((?:[^)]*IDEAS\.md)?#(h\d+)\)",f.read_text(encoding="utf-8")):
             expect(h.upper() in ideas,(f.name,h))
     print(len(ideas), "idea records, mentions and lookups OK")
-    print("Catalogue, all IDs and dependency queries OK")
+    expect(json.loads(run("find.py","FO10","--json"))[0]["snapshot"] is None,"supplement provenance")
+    print(len(nodes),"archived topics +",len(new),"later topics and dependency queries OK")
     links()
     hashes()
     slice_sources()

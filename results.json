@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "group": {
+    "id": "FO",
+    "title": "后续研究",
+    "question": "在已归档的 326 项之后，哪些问题有了新的证明或反例？",
+    "description": "按题号查证据与依赖。原始快照保留在 INDEX.json。"
+  },
+  "topics": {
+    "FO01": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "全表识别",
+      "title": "一百张图比最难的两张多看多少次？",
+      "note": "固定同一份参考和三种混合比例，最坏全表轮数比按候选数的对数增长。百图构造给出严格大于 2.18 的有限下界。",
+      "status": "书面推导与有理数检查",
+      "keywords": [
+        "pairwise testing",
+        "logarithmic gap",
+        "三点",
+        "百图",
+        "最难一对"
+      ],
+      "caution": "这个界比较最坏候选表。开题时举的 30 轮没有固定下来。",
+      "requires": {},
+      "background": {
+        "Y46": "固定参考提供原坐标中的可辨认性。",
+        "Y54": "有限代表表的来源，近似误差另需处理。",
+        "Y57": "观测端的两图距离。",
+        "Y76": "任意一对相同与全体相同之间的区别。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/pair-to-list.md"
+      },
+      "files": {
+        "复核脚本": "checks/pair_list.py"
+      },
+      "sourceIds": [
+        "L263"
+      ],
+      "ideas": [
+        "H25"
+      ]
+    },
+    "FO02": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "全表识别",
+      "title": "一整张二选一轮数表能预测什么？",
+      "note": "将每行按从难到易排序，第 k 个位置的轮数乘 log k，取最大即可在绝对常数倍内估计全表预算。两个全支撑离散实验展示了该结论的边界。",
+      "status": "书面推导与精确枚举",
+      "keywords": [
+        "binary budget",
+        "local entropy",
+        "全支撑",
+        "轮数表"
+      ],
+      "caution": "k 计入中心本身。离散反例没有球面实验的统一似然比约束。",
+      "requires": {
+        "FO01": "二元错误与亲和度的比较，以及共用样本的多选上界。"
+      },
+      "background": {
+        "Y75": "区分先验平均和逐候选保证。",
+        "Y76": "离散仪器的两两等价。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/pair-profile.md"
+      },
+      "files": {
+        "复核脚本": "checks/pair_profile.py"
+      },
+      "sourceIds": [
+        "L264"
+      ],
+      "ideas": [
+        "H30"
+      ]
+    },
+    "FO03": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "全表识别",
+      "title": "固定自由维数后，对数代价何时停止增长？",
+      "note": "对在 d 维仿射空间里含有相对开集的图族，最坏轮数比由 d 与 log M 的较小者控制，且有同阶下界。",
+      "status": "书面推导与有限矩阵检查",
+      "keywords": [
+        "dimension",
+        "rank",
+        "bandwidth",
+        "带宽",
+        "参数维数"
+      ],
+      "caution": "维数指自由参数。下界在开集内取最坏表，允许候选间距趋零。",
+      "requires": {
+        "FO01": "亲和度界与卡方型多选下界。"
+      },
+      "background": {
+        "S3": "增加自由方向与补零不同。",
+        "S9": "相同的多项式空间在不同观测中的作用。",
+        "Y55": "有限预算的定性问题。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/dimension.md"
+      },
+      "files": {
+        "复核脚本": "checks/dimension.py"
+      },
+      "sourceIds": [
+        "L265"
+      ],
+      "ideas": [
+        "H31"
+      ]
+    },
+    "FO04": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "切面与覆盖",
+      "title": "切面条件能否消去环境维数？",
+      "note": "在欧氏单位球里，逐层限制一般仿射切面的路径连通分支，覆盖数有不含环境维数的界。另有符号计数证明。",
+      "status": "Lean 两种入口与内核重放，另有书面加强",
+      "keywords": [
+        "affine slices",
+        "covering numbers",
+        "Zhang",
+        "Kileel",
+        "切面",
+        "刚体运动",
+        "猜想 2.8",
+        "Lean"
+      ],
+      "caution": "Lean 核验了独立仿射方程和随机刚体运动版，使用较宽常数。原论文测度转换及锐化是书面步骤。",
+      "requires": {},
+      "background": {
+        "S19": "切片估计引出的几何问题。",
+        "FO03": "寻找控制覆盖数的其他充分条件。",
+        "Y55": "从有限覆盖回到统一恢复需要额外的统计假设。"
+      },
+      "attachment": {
+        "label": "中文导读",
+        "path": "mathematics/slices-zh.md"
+      },
+      "files": {
+        "English proof": "mathematics/affine-slices.md",
+        "Lean 刚体运动与方程版": "lean/AffineSlices/AffineSlices.lean",
+        "核验与重放": "lean/AffineSlices/README.md"
+      },
+      "sourceIds": [
+        "L266"
+      ],
+      "ideas": [
+        "H11",
+        "H31",
+        "H32"
+      ]
+    },
+    "FO05": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "固定距离和正态实验",
+      "title": "所有原图距离都相同，整表还会很难吗？",
+      "note": "把奇偶符号表变成一条连续闭路，逐格保留亮度均值。每对积分绝对距离固定为 1/2 后，最坏轮数比仍按对数增长。",
+      "status": "书面推导与闭路精确复算",
+      "keywords": [
+        "fixed distance",
+        "Walsh",
+        "明暗条纹",
+        "等距图",
+        "球面"
+      ],
+      "caution": "可以使用越来越细的格子。未固定共同带宽和统一平滑度。",
+      "requires": {
+        "FO01": "从基础图的得分方向出发，并传递轮数界。"
+      },
+      "background": {
+        "Y56": "共同变化上限与单独控制亮度。",
+        "Y76": "模二字符提供符号表的正交性。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/fixed-separation.md"
+      },
+      "files": {
+        "复核脚本": "checks/fixed_separation.py"
+      },
+      "sourceIds": [
+        "L267"
+      ],
+      "ideas": [
+        "H33"
+      ]
+    },
+    "FO06": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "固定距离和正态实验",
+      "title": "同为百图，同一最难预算，5.040 与 23.711 从哪里来？",
+      "note": "原图等距、最难配对同为 k 轮。方向排成直线和正单纯形时，整表轮数除以 k 的极限不同。弱信号条件下正单纯形给出锐界。",
+      "status": "书面推导与正态积分区间证书",
+      "keywords": [
+        "simplex",
+        "Gaussian",
+        "23.711",
+        "5.040",
+        "高斯",
+        "正态"
+      ],
+      "caution": "两套构造没有匹配所有配对的轮数。数字是先固定 M 后增加轮数的极限。",
+      "requires": {
+        "FO01": "实际可见得分的正交化。",
+        "FO03": "正则点和有限维族。",
+        "FO05": "固定距离与停留时间的连续性。"
+      },
+      "background": {
+        "M4": "静态高斯比较和多候选问题。",
+        "Y68": "二元弱证据下的样本数。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/gaussian-100.md"
+      },
+      "files": {
+        "复核脚本": "checks/gaussian_100.py"
+      },
+      "sourceIds": [
+        "L268"
+      ],
+      "ideas": [
+        "H34"
+      ]
+    },
+    "FO07": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "固定距离和正态实验",
+      "title": "不同球谐层的能量如何影响可见性？",
+      "note": "每层平方能量除以该层维数，再取最大，给出共同旋转平均的算子范数平方。二维分格允许原图具有不同轴。",
+      "status": "书面推导",
+      "keywords": [
+        "spectral energy",
+        "cell refinement",
+        "球谐",
+        "投影",
+        "网格"
+      ],
+      "caution": "由原图到记录的上界不能直接当成逆向稳定性界。",
+      "requires": {
+        "FO05": "用同一条闭路实现分格均值和固定图距。"
+      },
+      "background": {
+        "Y50": "细条纹引起极近记录。",
+        "Y57": "联合记录空间上的旋转平均。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/visible-energy.md"
+      },
+      "files": {},
+      "sourceIds": [
+        "L269"
+      ],
+      "ideas": [
+        "H33"
+      ]
+    },
+    "FO08": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "稀有证据",
+      "title": "单轮信息趋零时，一次读数仍能很强吗？",
+      "note": "微小球冠能让两点偶然很接近的事件保留非消失的信息，达到二元门槛时对数似然和可以没有高斯极限子列。",
+      "status": "书面推导与有限矩检查",
+      "keywords": [
+        "rare events",
+        "Lindeberg",
+        "稀有",
+        "球冠",
+        "非正态"
+      ],
+      "caution": "随机符号用于证明候选存在。正态近似失效本身不改变常数。",
+      "requires": {
+        "FO01": "由单轮亲和度换成二选一轮数。"
+      },
+      "background": {
+        "FO06": "检验弱信号条件的必要性。",
+        "Y68": "固定重复的弱信号基准。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/rare-caps.md"
+      },
+      "files": {
+        "复核脚本": "checks/rare_caps.py"
+      },
+      "sourceIds": [
+        "L269"
+      ],
+      "ideas": [
+        "H35"
+      ]
+    },
+    "FO09": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "稀有证据",
+      "title": "所有配对轮数完全相同，还能超过正态基准吗？",
+      "note": "对固定 M 至少为 3，书面论证用一整组共享的稀有信号和同时校准，提出严格超过弱信号正态基准的表。",
+      "status": "待独立复核 · 书面论证与局部代数检查",
+      "keywords": [
+        "rare jumps",
+        "skewness",
+        "Brouwer",
+        "三阶",
+        "偏斜",
+        "配对校准"
+      ],
+      "caution": "优先复核英文稿第 4–7 节。只匹配同一个正确率门槛，未给实用差距大小或全域最佳常数。",
+      "requires": {
+        "FO01": "提供有限维的可见正交得分。",
+        "FO06": "正态基准、严格二元门槛与最优成功率。",
+        "FO07": "改造非共轴图并保留观测实验。",
+        "FO08": "带符号稀有变化的二至四阶矩界。"
+      },
+      "background": {
+        "FO02": "量级可恢复不保证最佳常数相同。"
+      },
+      "attachment": {
+        "label": "中文导读",
+        "path": "mathematics/beyond-zh.md"
+      },
+      "files": {
+        "英文证明": "mathematics/beyond-gaussian.md",
+        "复核脚本": "checks/beyond_gaussian.py"
+      },
+      "sourceIds": [
+        "L270"
+      ],
+      "ideas": [
+        "H36"
+      ]
+    },
+    "FO10": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "参考图与噪声",
+      "title": "稳定读回前 D 层，参考图最少用几层？",
+      "note": "三种比例、任意未知概率、总均方误差要求达到 C/n。前十层的最优答案是九层，第 11 到 19 层能同时达到层数和最高频率下界。",
+      "status": "书面推导、精确秩证书和实坐标复算",
+      "keywords": [
+        "frequency marching",
+        "reference",
+        "九层",
+        "参考图",
+        "插值",
+        "满秩"
+      ],
+      "caution": "数的是非零频率层，未固定实数个数和误差常数。",
+      "requires": {},
+      "background": {
+        "Y43": "三个比例插值分离未知量。",
+        "Y48": "原题的有限参考复杂度。",
+        "Y49": "弱参考的代价。"
+      },
+      "attachment": {
+        "label": "中文导读",
+        "path": "mathematics/anchor-zh.md"
+      },
+      "files": {
+        "英文证明": "mathematics/reference-layers.md",
+        "第十阶证书": "checks/anchor10.json",
+        "独立坐标核对": "checks/anchor_cartesian.py",
+        "复核脚本": "checks/anchor_layers.py"
+      },
+      "sourceIds": [
+        "L271"
+      ],
+      "ideas": [
+        "H37"
+      ]
+    },
+    "FO11": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "参考图与噪声",
+      "title": "最少层数与最小噪声代价能否分开计算？",
+      "note": "分配参考总能量得到噪声下界。前十层的两套九层参考在同样多配对下，逆矩阵迹指标相差 40.398 倍左右。",
+      "status": "书面分析与有理数残差证书",
+      "keywords": [
+        "conditioning",
+        "inverse trace",
+        "噪声",
+        "参考图",
+        "40.398",
+        "能量预算"
+      ],
+      "caution": "40.398 是指定估计器的放大指标比。对所有输入的均方误差保证采用更保守的界。",
+      "requires": {
+        "FO10": "不变三线性读数与三比例插值。"
+      },
+      "background": {
+        "Y52": "固定精度下的抽样保证。"
+      },
+      "attachment": {
+        "label": "中文导读",
+        "path": "mathematics/noise-zh.md"
+      },
+      "files": {
+        "英文统计证明": "mathematics/reference-noise.md",
+        "有界滤波构造": "mathematics/bounded-design.md",
+        "九层新参考": "checks/balanced10.json",
+        "可选搜索程序": "tools/search_reference.py",
+        "复核脚本": "checks/anchor_trace.py"
+      },
+      "sourceIds": [
+        "L272"
+      ],
+      "ideas": [
+        "H38"
+      ]
+    },
+    "FO12": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "参考图与噪声",
+      "title": "用相同的层能量，能藏下多少张不同的图？",
+      "note": "未知亮度在 1/2 到 3/2 之间，参考最大偏离 a 至多 1/2。参考非零频率全高于 D 时，全轮数范围的优化风险与 1 和 D⁵/(na⁴) 的较小者同阶。",
+      "status": "书面推导与有限积分检查",
+      "keywords": [
+        "packing",
+        "sample complexity",
+        "等能量",
+        "均方误差",
+        "噪声"
+      ],
+      "caution": "下界还能处理部分重叠频率。无选频限制时中间区间仍可能有缺口。",
+      "requires": {
+        "FO11": "能量预算、受控估计器和有界滤波构造。",
+        "FO10": "有限参考若与目标重叠，统一参数速度会失效。"
+      },
+      "background": {
+        "Y48": "目标是有限系数向量。"
+      },
+      "attachment": {
+        "label": "研究正文",
+        "path": "mathematics/equal-shell-packing.md"
+      },
+      "files": {
+        "中文导读": "mathematics/noise-zh.md",
+        "复核脚本": "checks/shell_packing.py"
+      },
+      "sourceIds": [
+        "L273"
+      ],
+      "ideas": [
+        "H39"
+      ]
+    }
+  }
+}

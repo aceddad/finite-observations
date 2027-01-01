@@ -44,6 +44,8 @@
 
 **最难二选一与全表识别的轮数差**
 
+原题稿中出现　[FO01](../topics/FO01.md)
+
 编辑选取的对读　[Y46](../topics/Y46.md) · [Y54](../topics/Y54.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y75](../topics/Y75.md) · [Y76](../topics/Y76.md)
 
 ### 同一批记录上的配对检验
@@ -66,6 +68,8 @@
 
 **二元轮数表、局部候选数与多假设下界**
 
+原题稿中出现　[FO02](../topics/FO02.md)
+
 编辑选取的对读　[Y57](../topics/Y57.md) · [Y73](../topics/Y73.md) · [Y75](../topics/Y75.md) · [Y76](../topics/Y76.md)
 
 ### 相对熵与多个假设
@@ -79,6 +83,8 @@
 ## L265
 
 **从参数维数到观测轮数的局部打包界**
+
+原题稿中出现　[FO03](../topics/FO03.md)
 
 编辑选取的对读　[S9](../topics/S9.md) · [S16](../topics/S16.md) · [Y41](../topics/Y41.md) · [Y55](../topics/Y55.md)
 
@@ -97,6 +103,8 @@
 ## L266
 
 **仿射切面与单位球内的覆盖数**
+
+原题稿中出现　[FO04](../topics/FO04.md)
 
 编辑选取的对读　[S3](../topics/S3.md) · [S19](../topics/S19.md) · [Y55](../topics/Y55.md)
 
@@ -122,6 +130,8 @@
 
 **等距候选、明暗条纹与连续闭路**
 
+原题稿中出现　[FO05](../topics/FO05.md)
+
 编辑选取的对读　[Y50](../topics/Y50.md) · [Y55](../topics/Y55.md) · [Y56](../topics/Y56.md) · [Y61](../topics/Y61.md) · [Y76](../topics/Y76.md)
 
 ### 卷积乘子
@@ -140,6 +150,8 @@
 
 **同一最难预算下的直线与正单纯形**
 
+原题稿中出现　[FO06](../topics/FO06.md)
+
 编辑选取的对读　[M4](../topics/M4.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md)
 
 ### 静态高斯比较
@@ -153,6 +165,8 @@
 ## L269
 
 **微小球冠的稀有信号与分层能量**
+
+原题稿中出现　[FO07](../topics/FO07.md) · [FO08](../topics/FO08.md)
 
 编辑选取的对读　[Y50](../topics/Y50.md) · [Y56](../topics/Y56.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md)
 
@@ -168,6 +182,8 @@
 
 **相同配对预算下的共享稀有信号**
 
+原题稿中出现　[FO09](../topics/FO09.md)
+
 编辑选取的对读　[M4](../topics/M4.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md) · [Y76](../topics/Y76.md)
 
 ### 逐项替换
@@ -181,6 +197,8 @@
 ## L271
 
 **稳定读回前 D 层，最少要占用多少个参考频率**
+
+原题稿中出现　[FO10](../topics/FO10.md)
 
 编辑选取的对读　[Y41](../topics/Y41.md) · [Y43](../topics/Y43.md) · [Y44](../topics/Y44.md) · [Y46](../topics/Y46.md) · [Y47](../topics/Y47.md) · [Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md)
 
@@ -204,6 +222,8 @@
 
 **参考的噪声代价、能量预算及有界设计**
 
+原题稿中出现　[FO11](../topics/FO11.md)
+
 编辑选取的对读　[Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y70](../topics/Y70.md)
 
 ### 归一化
@@ -223,6 +243,8 @@
 ## L273
 
 **固定各层能量后仍留下的难例与样本门槛**
+
+原题稿中出现　[FO12](../topics/FO12.md)
 
 编辑选取的对读　[Y41](../topics/Y41.md) · [Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md) · [Y55](../topics/Y55.md)
 

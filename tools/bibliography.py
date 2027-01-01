@@ -1,5 +1,4 @@
 """Render historical source locators separately from the mathematical DAG."""
-import json
 import re
 from urllib.parse import urlsplit
 
@@ -17,8 +16,7 @@ def plain(s):
     return s.replace("[","［").replace("]","］").replace("<","＜").replace(">","＞").replace("`","′").replace("\n"," ")
 
 
-def render(root, nodes):
-    src = json.loads((root/"references/sources.json").read_text(encoding="utf-8"))
+def render(src, nodes):
     docs = {}
     attached = {}
     contents = ["# 历史文献线索目录", "[如何读这些链接](../REFERENCES.md) · [机器可读版](sources.json)",

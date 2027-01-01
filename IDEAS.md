@@ -178,7 +178,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　先选有限参数模型，列出切面中实际可读的量，试找所有选定切面读数相同而目标不同的一对对象。
 
-[S19](topics/S19.md) · [S1](topics/S1.md)
+[S19](topics/S19.md) · [S1](topics/S1.md) · [FO04](topics/FO04.md)
 
 ## H12
 
@@ -346,7 +346,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　把最难一对所需的整数轮数也固定，能否使全表代价显著不同？
 
-[Y54](topics/Y54.md) · [Y55](topics/Y55.md) · [Y57](topics/Y57.md) · [Y75](topics/Y75.md) · [Y76](topics/Y76.md)
+[Y54](topics/Y54.md) · [Y55](topics/Y55.md) · [Y57](topics/Y57.md) · [Y75](topics/Y75.md) · [Y76](topics/Y76.md) · [FO01](topics/FO01.md)
 
 ## H26
 
@@ -406,7 +406,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　如果只保留每行几个不同门槛下的计数，能否以更少存储估到同一量级？
 
-[Y57](topics/Y57.md) · [Y75](topics/Y75.md) · [Y76](topics/Y76.md)
+[Y57](topics/Y57.md) · [Y75](topics/Y75.md) · [Y76](topics/Y76.md) · [FO02](topics/FO02.md)
 
 ## H31
 
@@ -418,7 +418,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　在非线性图族中，用切面的复杂度能否替代自由参数数目？
 
-[S3](topics/S3.md) · [S9](topics/S9.md) · [Y55](topics/Y55.md)
+[S3](topics/S3.md) · [S9](topics/S9.md) · [Y55](topics/Y55.md) · [FO03](topics/FO03.md) · [FO04](topics/FO04.md)
 
 ## H32
 
@@ -430,7 +430,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　如何同时改善深度和分支数的常数？若从几何覆盖转回统计恢复，还需要怎样的逆向稳定性？
 
-[S3](topics/S3.md) · [S19](topics/S19.md) · [Y55](topics/Y55.md)
+[S3](topics/S3.md) · [S19](topics/S19.md) · [Y55](topics/Y55.md) · [FO04](topics/FO04.md)
 
 ## H33
 
@@ -442,7 +442,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　若每张图都限制相同的变化速度，怎样用最短路径或更少的翻转实现类似的分离？
 
-[Y50](topics/Y50.md) · [Y55](topics/Y55.md) · [Y56](topics/Y56.md) · [Y76](topics/Y76.md)
+[Y50](topics/Y50.md) · [Y55](topics/Y55.md) · [Y56](topics/Y56.md) · [Y76](topics/Y76.md) · [FO05](topics/FO05.md) · [FO07](topics/FO07.md)
 
 ## H34
 
@@ -454,7 +454,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　检查三点仪器里能否出现主导信息的稀有跳变。只有找到真实输入，才能检验这个高斯上界的边界。
 
-[M4](topics/M4.md) · [Y55](topics/Y55.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md)
+[M4](topics/M4.md) · [Y55](topics/Y55.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md) · [FO06](topics/FO06.md)
 
 ## H35
 
@@ -466,7 +466,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　在固定配对轮数的尺度上，稀有事件的偏斜会让正单纯形的最坏界改变吗？
 
-[Y50](topics/Y50.md) · [Y56](topics/Y56.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md)
+[Y50](topics/Y50.md) · [Y56](topics/Y56.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md) · [FO08](topics/FO08.md)
 
 ## H36
 
@@ -478,7 +478,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　若保留整条二元风险曲线，又会损失哪些多候选信息？候选数增长时差距是否仍影响前导项？
 
-[M4](topics/M4.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md) · [Y76](topics/Y76.md)
+[M4](topics/M4.md) · [Y57](topics/Y57.md) · [Y68](topics/Y68.md) · [Y76](topics/Y76.md) · [FO09](topics/FO09.md)
 
 ## H37
 
@@ -490,7 +490,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　层数极少时条件数会多大？如果放弃统一平方误差速度，只求唯一恢复，还能少用一层吗？
 
-[Y43](topics/Y43.md) · [Y46](topics/Y46.md) · [Y48](topics/Y48.md) · [Y49](topics/Y49.md)
+[Y43](topics/Y43.md) · [Y46](topics/Y46.md) · [Y48](topics/Y48.md) · [Y49](topics/Y49.md) · [FO10](topics/FO10.md)
 
 ## H38
 
@@ -502,7 +502,7 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　能否把高阶的最小噪声控制和最少非零层数同时实现？
 
-[Y48](topics/Y48.md) · [Y49](topics/Y49.md) · [Y52](topics/Y52.md) · [Y70](topics/Y70.md)
+[Y48](topics/Y48.md) · [Y49](topics/Y49.md) · [Y52](topics/Y52.md) · [Y70](topics/Y70.md) · [FO11](topics/FO11.md)
 
 ## H39
 
@@ -514,4 +514,4 @@ H 编号按收录顺序长期保留。每条的最后一问都是研究备选，
 
 **如果再走一步**　如果允许参考进入目标的偶数层，剩下的二次信号能否在中等样本量下改善估计？
 
-[Y41](topics/Y41.md) · [Y48](topics/Y48.md) · [Y49](topics/Y49.md) · [Y55](topics/Y55.md)
+[Y41](topics/Y41.md) · [Y48](topics/Y48.md) · [Y49](topics/Y49.md) · [Y55](topics/Y55.md) · [FO12](topics/FO12.md)

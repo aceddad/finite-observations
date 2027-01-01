@@ -1,6 +1,6 @@
 # Finite Observations
 
-[中文首页](README.md) · [Topic catalogue](ROADMAP.md) · [Prior work](REFERENCES.md) · [Evidence and corrections](EVIDENCE.md)
+[中文首页](README.md) · [New results and proof status](RESULTS.md) · [Topic catalogue](ROADMAP.md) · [Prior work](REFERENCES.md) · [Evidence and corrections](EVIDENCE.md)
 
 How accurately can we recover a quantity from partial observations? What must we retain to reach a given accuracy? This repository pairs selected mathematical results with Lean 4 proofs, written arguments and exact Python checks. Most notes are in Chinese.
 
@@ -65,6 +65,7 @@ Run from the repository root with Python 3.11+ and the standard library.
 python -IB checks/eight.py
 python -IB checks/quadratic_sweep_326.py 3
 python -IB find.py "cycle moments"
+python -IB find.py FO12 --to FO10
 python -IB find.py Y8 --to S9
 python -IB find.py --refs Kontorovich
 python -IB check.py
