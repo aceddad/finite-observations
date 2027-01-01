@@ -857,6 +857,51 @@
         "H43",
         "H45"
       ]
+    },
+    "FO22": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "临场成绩几乎达到上限，能反推出提示与检查吗？",
+      "note": "预排最佳成绩固定在两个端点之间。偏离最优成绩很少时，第一份报告可压为两个方向，菜单里每一侧都存在能近似做单独确认的检查。误差按成绩损失线性变化。",
+      "status": "关键有限不等式 Lean 与内核重放 · 两向模拟及线性阶为书面证明",
+      "keywords": [
+        "稳定性",
+        "取等",
+        "逆问题",
+        "两门",
+        "反例",
+        "近等号",
+        "Lean",
+        "stability",
+        "rigidity",
+        "adaptive"
+      ],
+      "caution": "系数依赖预排水平。不能据此限定所有未使用的菜单项。",
+      "requires": {
+        "FO21": "复用提示的共同概率、两种偏向的截断和每一分支的预排下界。"
+      },
+      "background": {
+        "FO17": "模拟误差的含义。这里比较的是单独的实验。",
+        "Y76": "区分答题成绩与整台仪器的反推。"
+      },
+      "attachment": {
+        "label": "中文导读",
+        "path": "mathematics/two-stability-zh.md"
+      },
+      "files": {
+        "英文证明": "mathematics/two-stability.md",
+        "Lean 关键不等式": "lean/TwoQueries/TwoQueries/Stability.lean",
+        "核验边界": "lean/TwoQueries/README.md",
+        "分数检查与失败的估计": "checks/two_stability.py"
+      },
+      "sourceIds": [
+        "L279"
+      ],
+      "ideas": [
+        "H45",
+        "H46"
+      ]
     }
   }
 }

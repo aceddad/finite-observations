@@ -192,6 +192,16 @@
 
 [中文两扇门](mathematics/two-queries-zh.md) · [英文主定理和取等条件](mathematics/two-queries.md) · [Lean 上界](lean/TwoQueries/TwoQueries/Model.lean) · [Lean 峰值与达到](lean/TwoQueries/TwoQueries/Sharp.lean) · [核验入口](lean/TwoQueries/README.md) · [有理数复算](checks/two_queries.py)
 
+### [FO22　临场成绩几乎达到上限，能反推出提示与检查吗？](topics/FO22.md)
+
+预排最佳成绩固定在两个端点之间。偏离最优成绩很少时，第一份报告可压为两个方向，菜单里每一侧都存在能近似做单独确认的检查。误差按成绩损失线性变化。
+
+**关键有限不等式 Lean 与内核重放 · 两向模拟及线性阶为书面证明**　系数依赖预排水平。不能据此限定所有未使用的菜单项。
+
+[中文导读](mathematics/two-stability-zh.md) · [英文证明](mathematics/two-stability.md) · [Lean 关键不等式](lean/TwoQueries/TwoQueries/Stability.lean) · [核验边界](lean/TwoQueries/README.md) · [分数检查与失败的估计](checks/two_stability.py)
+
+直接前提　[FO21](topics/FO21.md)
+
 ## 从轮数到几何
 
 ### [FO19　什么时候整张二选一轮数表足以重建实验？](topics/FO19.md)

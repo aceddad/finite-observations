@@ -14,3 +14,6 @@ import TwoQueries
 #print axioms TwoQueries.sharp_example
 #print axioms TwoQueries.maximal_gain
 #print axioms TwoQueries.maximal_gain_attained
+#print axioms TwoQueries.per_query_residual
+#print axioms TwoQueries.deficit_bound
+#print axioms TwoQueries.menu_stability

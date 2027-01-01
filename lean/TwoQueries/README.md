@@ -16,6 +16,8 @@ At fixed total error $R$ of the best preannounced query the exact smallest possi
 - [Sharp](TwoQueries/Sharp.lean) defines the two binary experiments. `valid_example` checks the probability laws. `sharp_example` gives both fixed errors and the attaining plan for each $R$. `maximal_gain` bounds the correct-probability difference for any fixed optimizer and any contingent plan. `maximal_gain_attained` proves optimality of the contingent plan and the exact peak difference.
 - [Clip](TwoQueries/Clip.lean), [Bounds](TwoQueries/Bounds.lean) and [Scalar](TwoQueries/Scalar.lean) prove the intermediate inequalities.
 
+- [Stability](TwoQueries/Stability.lean) proves an additional inequality for an arbitrary menu. `menu_stability` is the quantitative residual (1) in [the stability note](../../mathematics/two-stability.md). The linear-order conclusions and the comparisons by randomization are written arguments.
+
 The identification of a minimum of two masses with optimal binary decision error, and the passage from randomized policies to mixtures of deterministic plans, are explained in the written note. The Lean results work directly with the finite overlap sums. The classification of **all** equality cases and the application to [online simulation](../../mathematics/causal-erasure.md) are separate written arguments.
 
 ## Rebuild
@@ -30,4 +32,4 @@ lake env lean audit/Axioms.lean
 lake env lean --run audit/Replay.lean
 ~~~
 
-The recorded run used Lean 4.19.0 directly against the pinned shared Mathlib with an empty output directory and warnings treated as errors. [Fourteen named results](audit/Axioms.lean) use only `propext`, `Classical.choice` and `Quot.sound`. [Kernel replay](audit/Replay.lean) rechecked 35 local declarations in six modules, including definitions and helpers. Compiler stages and four named summation specializations are excluded. The root repository check verifies source hashes against the saved report and does not rerun Lean.
+The recorded run used Lean 4.19.0 directly against the pinned shared Mathlib with an empty output directory and warnings treated as errors. [Seventeen named results](audit/Axioms.lean) use only `propext`, `Classical.choice` and `Quot.sound`. [Kernel replay](audit/Replay.lean) rechecked 45 local declarations in seven modules, including definitions and helpers. Compiler stages and four named summation specializations are excluded. The root repository check verifies source hashes against the saved report and does not rerun Lean.

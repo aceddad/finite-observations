@@ -49,7 +49,7 @@ def main : IO Unit := do
   for (name, _) in decls do
     if !verified.contains name then
       throw <| IO.userError s!"Missing local declaration after replay: {name}"
-  for s in ["balance","scalar_bound","aggregate","peak_bound","peak_attained","frontier","best_test","closed_frontier","two_query_bound","probability_gap","valid_example","sharp_example","maximal_gain","maximal_gain_attained"] do
+  for s in ["balance","scalar_bound","aggregate","peak_bound","peak_attained","frontier","best_test","closed_frontier","two_query_bound","probability_gap","valid_example","sharp_example","maximal_gain","maximal_gain_attained","per_query_residual","deficit_bound","menu_stability"] do
     let name := Name.str root s
     if base.contains name || !verified.contains name then
       throw <| IO.userError s!"Missing or pre-existing declaration: {name}"

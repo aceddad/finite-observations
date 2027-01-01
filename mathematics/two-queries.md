@@ -137,6 +137,8 @@ For the query used on a state-0-favoring branch, let $P,Q$ denote its second-rep
 
 Conversely, these two checks and the noisy name attain the bound whenever no other menu option improves the fixed error below $R$. Unused queries need not have this structure. The characterization concerns experiments up to mutual randomization, not their literal number or names of messages.
 
+For an estimate when the optimum is only approached, see the [linear stability argument](two-stability.md). Its key additional finite residual inequality has a Lean proof.
+
 ## 6. Consequences for online simulation and limits of the claim
 
 In the [paper-slip model](causal-erasure.md), assume that an erasure source of probability $r$ can simulate every preannounced second query exactly. This is equivalent to $R\ge r$. Its optimal online simulation error against all clients is $(r-A)_+/2$, since the client's least common mass is exactly the contingent plan's minimal overlap $A$. As $2R^2/(1+R)$ is increasing on $[0,1]$, the largest possible online error is

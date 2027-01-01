@@ -96,7 +96,7 @@ def main():
     expect(len(api["reverse"](nodes,"S9"))==12, "reverse references")
     all_nodes = api["load"]()["topics"]
     new = set(all_nodes)-set(nodes)
-    expect(len(new)>=21 and all(k.startswith("FO") for k in new),"supplement")
+    expect(len(new)>=22 and all(k.startswith("FO") for k in new),"supplement")
     expect(api["shortest"](all_nodes,"FO20","FO17")==["FO20","FO19","FO17"],"inverse dependencies")
     expect(not api["shortest"](all_nodes,"FO19","FO14"),"rare example independent")
     expect(api["shortest"](all_nodes,"FO17","FO16")==["FO17","FO16"],"adaptive simulation")
@@ -142,10 +142,11 @@ def main():
     audited_sources("AffineSlices",10)
     audited_sources("ParityMarks",4)
     audited_sources("ObservationBounds",11)
-    audited_sources("TwoQueries",14)
+    audited_sources("TwoQueries",17)
+    expect(api["shortest"](all_nodes,"FO22","FO21")==["FO22","FO21"],"stability")
     expect("optimal adaptive 11/12" in run("checks/two_queries.py","1/3"),"two-query CLI")
     for name in ("pair_list", "pair_profile", "dimension", "fixed_separation", "gaussian_100", "rare_caps", "beyond_gaussian",
-                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets", "top_r", "adaptive_queries", "causal", "inverse_table", "two_queries"):
+                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets", "top_r", "adaptive_queries", "causal", "inverse_table", "two_queries", "two_stability"):
         print(run("checks/"+name+".py").strip())
     result = run("checks/eight.py")
     expect(all(x in result for x in ("9/16","85/128","813/1024","d=1,...,40")), "Y76")
