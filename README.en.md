@@ -10,6 +10,8 @@ How accurately can we recover a quantity from partial observations? What must we
 
 **Same 100-map distances and same hardest-pair budget.** For every sufficiently large integer $k$, two constructions have all source distances equal to 1/2 and hardest-pair budget exactly $k$. Their full budgets divided by $k$ converge to approximately **5.040** and **23.711**. The entire tables of pairwise testing times need not match. [Written proof and sharp weak-signal bound](mathematics/gaussian-100.md) · [Interval certificate](checks/gaussian_100.py)
 
+[A rare-event construction](mathematics/rare-caps.md) shows why the weak-signal assumption matters. [Spherical energy by layer](mathematics/visible-energy.md) extends the equal-distance construction beyond a common axis.
+
 ## Covering bounds from affine sections
 
 A bound for sets in a Euclidean unit ball with at most $K$ path components on generic sections through codimension $n$ (including zero), and empty generic higher-codimension sections, **independent of ambient dimension**. The [written proof](mathematics/affine-slices.md) discusses the fixed-parameter reading of Zhang and Kileel's Conjecture 2.8 in preprint v4. A [Lean theorem](lean/AffineSlices/AffineSlices.lean) gives a larger constant under explicit assumptions on i.i.d. equations. [Proof scope and replay](lean/AffineSlices/README.md)

@@ -9526,5 +9526,27 @@
       "Y57",
       "Y68"
     ]
+  },
+  "L269": {
+    "title": "微小球冠的稀有信号与分层能量",
+    "direct": [],
+    "links": [
+      {
+        "section": "有界差分",
+        "label": "McDiarmid，On the method of bounded differences，1989",
+        "url": "https://www.cambridge.org/core/books/abs/surveys-in-combinatorics-1989/on-the-method-of-bounded-differences/AABA597B562BDA7D89C6077E302694FB"
+      },
+      {
+        "section": "球谐层",
+        "label": "NIST DLMF，加法定理",
+        "url": "https://dlmf.nist.gov/14.30.E9"
+      }
+    ],
+    "related": [
+      "Y50",
+      "Y56",
+      "Y57",
+      "Y68"
+    ]
   }
 }

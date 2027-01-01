@@ -149,3 +149,17 @@
 ### 最大值与收缩
 
 - [Mourtada，Theorem 4.1，Wills 泛函的比较](https://arxiv.org/pdf/2303.07279#page=18)　arXiv 2303.07279
+
+## L269
+
+**微小球冠的稀有信号与分层能量**
+
+编辑选取的对读　[Y50](../topics/Y50.md) · [Y56](../topics/Y56.md) · [Y57](../topics/Y57.md) · [Y68](../topics/Y68.md)
+
+### 有界差分
+
+- [McDiarmid，On the method of bounded differences，1989](https://www.cambridge.org/core/books/abs/surveys-in-combinatorics-1989/on-the-method-of-bounded-differences/AABA597B562BDA7D89C6077E302694FB)　www.cambridge.org
+
+### 球谐层
+
+- [NIST DLMF，加法定理](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov

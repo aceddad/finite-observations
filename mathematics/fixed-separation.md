@@ -175,6 +175,8 @@ L\ge(1000C_\rho/\eta)^3.
 
 **后续。** [同一个整数预算下的两种布局](gaussian-100.md) 继续利用第 2 节的连续停留权重，并说明第 3 节估计足以保持整套局部正态实验。
 
+另见[任意方向的分格](visible-energy.md)。它使新图在每个小格边界取同一个值，允许原来的临时图没有共同旋转轴。
+
 ## 6　边界与前人工作
 
 - Quellmalz、Hielscher、Louis 的[球面卷积的 Funk–Hecke 公式，式 (3.1)](https://arxiv.org/pdf/1803.10515#page=4) 和 [DLMF 加法公式](https://dlmf.nist.gov/14.30.E9) 给出第 3 节的背景。这里的面积已归一化。
