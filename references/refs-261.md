@@ -117,3 +117,21 @@
 - [Haussler，Sphere packing numbers for subsets of the Boolean n-cube](https://www.sciencedirect.com/science/article/pii/0097316595900527)　www.sciencedirect.com
 
 - [Two Proofs for Shallow Packings，打散函数与打包的关系](https://drops.dagstuhl.de/storage/00lipics/lipics-vol034-socg2015/LIPIcs.SOCG.2015.96/LIPIcs.SOCG.2015.96.pdf#page=2)　drops.dagstuhl.de
+
+## L267
+
+**等距候选、明暗条纹与连续闭路**
+
+编辑选取的对读　[Y50](../topics/Y50.md) · [Y55](../topics/Y55.md) · [Y56](../topics/Y56.md) · [Y61](../topics/Y61.md) · [Y76](../topics/Y76.md)
+
+### 卷积乘子
+
+- [Quellmalz、Hielscher、Louis，Funk–Hecke 公式 (3.1)](https://arxiv.org/pdf/1803.10515#page=4)　arXiv 1803.10515
+
+### 二进制等距码
+
+- [Chen、Lin、Moser，Plotkin 界与等距二进制码](https://moser-isi.ethz.ch/docs/papers/chen-lin-smos-2013-4.pdf#page=2)　moser-isi.ethz.ch
+
+### 归一化
+
+- [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov

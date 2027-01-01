@@ -9476,5 +9476,33 @@
       "S19",
       "Y55"
     ]
+  },
+  "L267": {
+    "title": "等距候选、明暗条纹与连续闭路",
+    "direct": [],
+    "links": [
+      {
+        "section": "卷积乘子",
+        "label": "Quellmalz、Hielscher、Louis，Funk–Hecke 公式 (3.1)",
+        "url": "https://arxiv.org/pdf/1803.10515#page=4"
+      },
+      {
+        "section": "二进制等距码",
+        "label": "Chen、Lin、Moser，Plotkin 界与等距二进制码",
+        "url": "https://moser-isi.ethz.ch/docs/papers/chen-lin-smos-2013-4.pdf#page=2"
+      },
+      {
+        "section": "归一化",
+        "label": "NIST DLMF，球谐加法公式",
+        "url": "https://dlmf.nist.gov/14.30.E9"
+      }
+    ],
+    "related": [
+      "Y50",
+      "Y55",
+      "Y56",
+      "Y61",
+      "Y76"
+    ]
   }
 }

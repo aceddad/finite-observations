@@ -154,6 +154,8 @@ R_M(\mathcal F,\rho)\ge
 - 若参考丢失方向，微分可能没有满秩。打包上界对有限可辨表仍有效。第 4 节需要在开参数球上单射。
 - 同一表可以用远多于 $d$ 个坐标存储。给表示补零不会增加其仿射维数。
 
+固定间距时可参考[连续的细格构造](fixed-separation.md)，它允许使用新的高频方向，不保证留在原来的固定带宽里。
+
 ## 6　对照材料
 
 用接近单位阵的矩阵约束点数，可对照 Alon 的[秩方法](https://web.stanford.edu/class/cs114/readings/JL-Alon.pdf#page=2)。多项式核在代数集上的秩与函数空间维数之间的关系见 Altschuler、Parrilo [Proposition 3.2](https://arxiv.org/pdf/2106.02755#page=12)。多项式像的覆盖数另见 Zhang、Kileel [Theorem 2.6 与 Lemma 2.15](https://arxiv.org/html/2311.05116v4)。本页只用到一个局部打包界，直接给出了证明，不以通用正则集的环境维数猜想为前提。

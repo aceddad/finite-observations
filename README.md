@@ -8,6 +8,8 @@
 
 [百图构造与对数界](mathematics/pair-to-list.md) · [给定候选表怎样估算](mathematics/pair-profile.md) · [维数上限与下界](mathematics/dimension.md) · [问题定义与进度](NEXT.md)
 
+**原图间距固定，也能这么难吗？** 可以。构造中 100 张图的 4,950 对积分绝对距离都恰为 1/2，全表所需轮数仍可超过最难配对的 2.18 倍。结论允许明暗变化越来越快。[连续条纹构造与证明](mathematics/fixed-separation.md) · [闭路核对](checks/fixed_separation.py)
+
 ## 由切面控制高维覆盖数
 
 如果一个集合在欧氏单位球中，几乎所有余维不超过 $n$ 的仿射切面至多留下 $K$ 个路径连通分支，更高余维的切面几乎都落空，需要多少个半径为 $\varepsilon$ 的球才能把它覆盖？我们给出了**与环境维数无关**的上界。书面证明讨论 Zhang 与 Kileel 预印本中猜想 2.8 在固定参数下的读法。Lean 单独核验了以随机仿射方程为前提、常数较宽的版本。

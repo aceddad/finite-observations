@@ -6,6 +6,8 @@ How accurately can we recover a quantity from partial observations? What must we
 
 **Pairwise versus full identification.** Keep one reference fixed. Each round consists of three independent triples of sphere points at three mixture ratios. Only the pairwise inner products within each triple are observed. With success at least $2/3$ for each possible truth, the worst ratio of sample sizes for exact identification among $M$ known densities and for the hardest promised pair is $\Theta(\log M)$. On any admissible affine family of dimension $d$ with nonempty relative interior it is $\Theta(\min(\log M,d))$. See the [construction](mathematics/pair-to-list.md), [pairwise budget profile](mathematics/pair-profile.md) and [dimension bounds](mathematics/dimension.md) for the precise assumptions and written proofs in Chinese.
 
+**Fixed image distance.** The logarithmic gap persists when every pair of original densities is exactly 1/2 apart in integrated absolute distance. The [construction](mathematics/fixed-separation.md) uses a continuous walk on sign vectors with prescribed local means. [Exact path checks](checks/fixed_separation.py)
+
 ## Covering bounds from affine sections
 
 A bound for sets in a Euclidean unit ball with at most $K$ path components on generic sections through codimension $n$ (including zero), and empty generic higher-codimension sections, **independent of ambient dimension**. The [written proof](mathematics/affine-slices.md) discusses the fixed-parameter reading of Zhang and Kileel's Conjecture 2.8 in preprint v4. A [Lean theorem](lean/AffineSlices/AffineSlices.lean) gives a larger constant under explicit assumptions on i.i.d. equations. [Proof scope and replay](lean/AffineSlices/README.md)

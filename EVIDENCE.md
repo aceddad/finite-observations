@@ -13,6 +13,8 @@
 
 - [切面控制覆盖数](mathematics/affine-slices.md) 的随机方程版本已用 [Lean 核验](lean/AffineSlices/README.md)。五个模块，含定义和辅助结果在内共 59 条本地声明通过内核重放。仿射 Grassmann 空间的不变测度转换和更强的常数沿用书面证明。
 
+- [固定距离](mathematics/fixed-separation.md) 的书面证明区分了观测分布变化与真实图像变化。运行 `python -IB checks/fixed_separation.py --hundred` 可验证单格中 100 个坐标的符号闭路与全部配对。它没有采集渐近见证所需的整批球面数据。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。
