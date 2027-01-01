@@ -1,0 +1,27 @@
+{
+  "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build": "Empty private output directory. Direct Lean invocations, one thread, warnings treated as errors. Pinned shared upstream Mathlib.",
+  "sha256_utf8_lf": {
+    "Slice/Signs.lean": "ca8cb4dce3d9a2af18b66db1c0b3fba7eea733ba6a71c9e93534862bfd069c9e",
+    "Slice/Sweep.lean": "61d1ae28cab64524972258ad3221a74ae819c82f72f586a04db716f2654b22f0",
+    "Slice/Reach.lean": "4b69b8f2622d863396382c393a2e29fa1b7a7025b50512d23856d2568efec0f5",
+    "Slice/Packing.lean": "caa09fb38f7e7fc4226981c1973f3ff528acd1d19a7e58bcf3f5c8b56ac2a95a",
+    "AffineSlices.lean": "8db29562d793f30321fb07c21abf5228bfb1376c1394222d599573b4801a5bf0",
+    "audit/Replay.lean": "86828001d0eef8b782aa76363a84862b3e6d0795e78ff36e7487a4e090111f93",
+    "audit/Axioms.lean": "b03a773333d10dac66dab02209ba916ae1b38334367680aef7a2f38ce4573d33",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "e88157b7b651164b4db203827f97a601d7bdb92d7fb84b1b44b07e0820d6519d"
+  },
+  "axioms": [
+    "'AffineSlices.many_good' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.near_end' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.descend' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.packing' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.net' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.net_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AffineSlices.covering' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel_replay": "Kernel replay passed: 5 modules, 59 local declarations. Excluded 28 compiler stages."
+}

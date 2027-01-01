@@ -67,6 +67,20 @@ def hashes():
     print("SharpTV: 23 source modules + replay checksum OK (no Lean build)")
 
 
+def slice_sources():
+    base = ROOT/"lean/AffineSlices"
+    report = json.loads((base/"verification.json").read_text(encoding="utf-8"))
+    digests = report["sha256_utf8_lf"]
+    local = {p.relative_to(base).as_posix() for p in base.rglob("*.lean") if ".lake" not in p.parts}
+    expect(local == {k for k in digests if k.endswith(".lean")}, "AffineSlices file set")
+    for file, expected in digests.items():
+        h = hashlib.sha256((base/file).read_text(encoding="utf-8").encode()).hexdigest()
+        expect(h==expected, "AffineSlices source mismatch: "+file)
+    expect(len(report["axioms"])==8 and all("sorryAx" not in line for line in report["axioms"]),
+           "AffineSlices audit record")
+    print("AffineSlices source and audit hashes OK (no Lean build)")
+
+
 def main():
     print(run("build.py","--check").strip())
     api = runpy.run_path(str(ROOT/"find.py"))
@@ -87,7 +101,7 @@ def main():
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
     refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     urls={l["url"] for row in refs.values() for l in row["links"]}
-    expect((len(refs),len(urls))==(265,1094), "reference snapshot")
+    expect((len(refs),len(urls))==(266,1098), "reference snapshot")
     for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints")]:
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
@@ -105,6 +119,7 @@ def main():
     print("Catalogue, all IDs and dependency queries OK")
     links()
     hashes()
+    slice_sources()
     for name in ("pair_list", "pair_profile", "dimension"):
         print(run("checks/"+name+".py").strip())
     result = run("checks/eight.py")

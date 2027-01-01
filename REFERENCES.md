@@ -32,6 +32,10 @@
 
 [二元轮数与局部密度](references/refs-261.md#l264)列出相对熵下界和局部熵估计的相关文献。[参数维数与局部打包](references/refs-261.md#l265)区分近单位阵的秩、低次多项式核的秩与一般集合的覆盖数。共同的工具不能替代各自的可实现性证明。
 
+### 切面问题
+
+[Zhang 与 Kileel 的预印本 v4](https://arxiv.org/html/2311.05116v4)给出切面条件和覆盖数问题。这里按固定正精度、固定复杂度、单位球和增长的环境维数解释猜想 2.8。[英文证明](mathematics/affine-slices.md)还列出了允许精度或复杂度改变时会发生什么。关于随机超平面和打包方法参见[该笔记的来源](references/refs-261.md#l266)。正式引用时请标出所读版本，避免把对特定量词的结论扩张到所有读法。
+
 ## 4　常数与两轮比较
 
 - **独立乘积的总变差。** Aryeh Kontorovich 的 *On the tensorization of the variational distance* 给出常数级下界与二值约化。引用 [P2](lean/SharpTV/README.md) 时，先注明这些先行结果，再单独指明最佳系数的 Lean 声明。另有 [Long 的固定总间隔研究](https://hexagonmath.org/2611.00708v1)，比较时要看约束按哪种尺度累积。[定理 1](https://arxiv.org/pdf/2409.10368v2#page=2) · [引理 2](https://arxiv.org/pdf/2409.10368v2#page=4) · [其他来源](references/refs-181.md#l189)

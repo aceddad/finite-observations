@@ -11,6 +11,8 @@
 - [配对轮数表](mathematics/pair-profile.md) 附[精确有限检查](checks/pair_profile.py)。在球面模型中比较完整编号的预算。离散反例展示去掉统一约束的后果，不作为球面下界。
 - [候选图的自由维数](mathematics/dimension.md) 附[有限矩阵及符号码检查](checks/dimension.py)。上界逐表成立，下界是任意允许开参数球中的最坏表。两篇均为书面推导。
 
+- [切面控制覆盖数](mathematics/affine-slices.md) 的随机方程版本已用 [Lean 核验](lean/AffineSlices/README.md)。五个模块，含定义和辅助结果在内共 59 条本地声明通过内核重放。仿射 Grassmann 空间的不变测度转换和更强的常数沿用书面证明。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。

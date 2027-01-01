@@ -8,6 +8,12 @@
 
 [百图构造与对数界](mathematics/pair-to-list.md) · [给定候选表怎样估算](mathematics/pair-profile.md) · [维数上限与下界](mathematics/dimension.md) · [问题定义与进度](NEXT.md)
 
+## 由切面控制高维覆盖数
+
+如果一个集合在欧氏单位球中，几乎所有余维不超过 $n$ 的仿射切面至多留下 $K$ 个路径连通分支，更高余维的切面几乎都落空，需要多少个半径为 $\varepsilon$ 的球才能把它覆盖？我们给出了**与环境维数无关**的上界。书面证明讨论 Zhang 与 Kileel 预印本中猜想 2.8 在固定参数下的读法。Lean 单独核验了以随机仿射方程为前提、常数较宽的版本。
+
+[中文导读](mathematics/slices-zh.md) · [英文证明与量词](mathematics/affine-slices.md) · [Lean 定理](lean/AffineSlices/AffineSlices.lean) · [复验范围](lean/AffineSlices/README.md)
+
 ## 独立观测能积累多少辨别力？
 
 考虑两种假设。在每种假设下，各次观测相互独立，但可以有不同的分布。记第 $i$ 次观测在两种假设下的总变差距离为 $\delta_i$，所有观测合在一起的总变差距离为 $D$。对任意有限次观测，

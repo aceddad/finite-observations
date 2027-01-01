@@ -93,3 +93,27 @@
 ### 多项式像与一般集合的区别
 
 - [Zhang、Kileel，Theorem 2.6，Lemma 2.15](https://arxiv.org/html/2311.05116v4)　arXiv 2311.05116v4
+
+## L266
+
+**仿射切面与单位球内的覆盖数**
+
+编辑选取的对读　[S3](../topics/S3.md) · [S19](../topics/S19.md) · [Y55](../topics/Y55.md)
+
+### 问题原文
+
+- [Zhang、Kileel，预印本 v4，Definition 2.1 与 Conjecture 2.8](https://arxiv.org/html/2311.05116v4)　arXiv 2311.05116v4
+
+### 期刊记录
+
+- [Zhang、Kileel，Foundations of Computational Mathematics](https://doi.org/10.1007/s10208-025-09735-5)　doi.org
+
+### 符号与角度
+
+- [Plan、Vershynin，随机超平面剖分](https://arxiv.org/abs/1111.4452)　arXiv 1111.4452
+
+### 打包与一位差图
+
+- [Haussler，Sphere packing numbers for subsets of the Boolean n-cube](https://www.sciencedirect.com/science/article/pii/0097316595900527)　www.sciencedirect.com
+
+- [Two Proofs for Shallow Packings，打散函数与打包的关系](https://drops.dagstuhl.de/storage/00lipics/lipics-vol034-socg2015/LIPIcs.SOCG.2015.96/LIPIcs.SOCG.2015.96.pdf#page=2)　drops.dagstuhl.de

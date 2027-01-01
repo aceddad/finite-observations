@@ -9440,5 +9440,41 @@
       "Y41",
       "Y55"
     ]
+  },
+  "L266": {
+    "title": "仿射切面与单位球内的覆盖数",
+    "direct": [],
+    "links": [
+      {
+        "section": "问题原文",
+        "label": "Zhang、Kileel，预印本 v4，Definition 2.1 与 Conjecture 2.8",
+        "url": "https://arxiv.org/html/2311.05116v4"
+      },
+      {
+        "section": "期刊记录",
+        "label": "Zhang、Kileel，Foundations of Computational Mathematics",
+        "url": "https://doi.org/10.1007/s10208-025-09735-5"
+      },
+      {
+        "section": "符号与角度",
+        "label": "Plan、Vershynin，随机超平面剖分",
+        "url": "https://arxiv.org/abs/1111.4452"
+      },
+      {
+        "section": "打包与一位差图",
+        "label": "Haussler，Sphere packing numbers for subsets of the Boolean n-cube",
+        "url": "https://www.sciencedirect.com/science/article/pii/0097316595900527"
+      },
+      {
+        "section": "打包与一位差图",
+        "label": "Two Proofs for Shallow Packings，打散函数与打包的关系",
+        "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol034-socg2015/LIPIcs.SOCG.2015.96/LIPIcs.SOCG.2015.96.pdf#page=2"
+      }
+    ],
+    "related": [
+      "S3",
+      "S19",
+      "Y55"
+    ]
   }
 }
