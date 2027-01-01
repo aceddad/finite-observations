@@ -96,7 +96,7 @@ def main():
     expect(len(api["reverse"](nodes,"S9"))==12, "reverse references")
     all_nodes = api["load"]()["topics"]
     new = set(all_nodes)-set(nodes)
-    expect(len(new)>=15 and all(k.startswith("FO") for k in new),"supplement")
+    expect(len(new)>=16 and all(k.startswith("FO") for k in new),"supplement")
     expect(api["shortest"](all_nodes,"FO14","FO13")==["FO14","FO13"],"marks")
     expect(api["shortest"](all_nodes,"FO12","FO11")==["FO12","FO11"],"new dependencies")
     expect(api["shortest"](all_nodes,"FO09","FO08")==["FO09","FO08"],"skew proof")
@@ -116,7 +116,7 @@ def main():
     expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
     refs=json.loads((ROOT/"references/sources.json").read_text(encoding="utf-8"))
     urls={l["url"] for row in refs.values() for l in row["links"]}
-    expect((len(refs),len(urls))==(275,1114), "reference snapshot")
+    expect((len(refs),len(urls))==(276,1116), "reference snapshot")
     for q, needle in [("P2","2409.10368"),("S9","openai/math"),("L111","math-preprints"),("FO10","2106.02680"),("FO15","1712.00812")]:
         result=json.loads(run("find.py","--refs",q,"--limit","256","--json"))
         expect(any(needle in x["url"] for x in result),q)
@@ -138,7 +138,7 @@ def main():
     audited_sources("AffineSlices",10)
     audited_sources("ParityMarks",4)
     for name in ("pair_list", "pair_profile", "dimension", "fixed_separation", "gaussian_100", "rare_caps", "beyond_gaussian",
-                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets", "top_r"):
+                 "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets", "top_r", "adaptive_queries"):
         print(run("checks/"+name+".py").strip())
     result = run("checks/eight.py")
     expect(all(x in result for x in ("9/16","85/128","813/1024","d=1,...,40")), "Y76")

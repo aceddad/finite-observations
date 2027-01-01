@@ -155,3 +155,13 @@
 **书面证明与有理数求解器 · 首名特例有先行结果**　整条曲线用同一先验。各名额单独最坏的差距一般无法同时达到。百人例子只含一个真值。
 
 [中文例子](mathematics/top-r-zh.md) · [英文证明](mathematics/top-r.md) · [精确求解器](checks/top_r.py)
+
+## 自适应观测
+
+### [FO16　能否一边看一边问，又不让误差随轮数叠加？](topics/FO16.md)
+
+同一棵有限查询树上，用每问的成对 Hellinger 距离误差和反差集中程度，界定两边最优成绩之差。消掉的混淆量能逐轮累加，上界不含轮数。
+
+**书面论证待复核 · 精确递推与超鞅恒等式检查**　固定有限真值，奖励归一。可按各自仪器择优。常数较松，不保证同一个策略读懂两边的报告。
+
+[四问例子](mathematics/adaptive-zh.md) · [英文比较证明](mathematics/adaptive-comparison.md) · [精确计算](checks/adaptive_queries.py)

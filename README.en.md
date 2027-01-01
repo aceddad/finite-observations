@@ -18,6 +18,8 @@ How accurately can we recover a quantity from partial observations? What must we
 
 **From binary tests to all proper subproblems.** The [angular-window construction](mathematics/annular-signals.md) and [proper-subset argument](mathematics/proper-subsets.md) describe two families on the same device that become equivalent on every proper restriction, uniformly in the repetition count, but have different asymptotic full-identification budgets. This is a written argument for review. Only the [finite parity identities](lean/ParityMarks/README.md) are checked in Lean.
 
+**Adaptive queries.** For a common finite tree of experiments on a fixed hidden state, we give a [horizon-independent comparison](mathematics/adaptive-comparison.md) of optimal values in terms of pairwise Hellinger distances and the concentration of evidence. The bound also applies to stopping before a finite deadline. [Exact four-query checks](checks/adaptive_queries.py) accompany the written argument for review.
+
 ## Optimal number of occupied reference layers
 
 For fixed $D$, how many nonconstant degrees of one known reference suffice to recover the first $D$ spherical harmonic layers with uniform $O(1/n)$ squared risk from three mixtures, even if the unknown measure has arbitrarily high frequencies? For $D=10$ the minimum is **nine**. Degrees 11–19 work together. The theorem concerns a rate at fixed $D$, not conditioning as $D$ grows.

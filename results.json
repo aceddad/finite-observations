@@ -583,6 +583,49 @@
       "ideas": [
         "H41"
       ]
+    },
+    "FO16": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "能否一边看一边问，又不让误差随轮数叠加？",
+      "note": "同一棵有限查询树上，用每问的成对 Hellinger 距离误差和反差集中程度，界定两边最优成绩之差。消掉的混淆量能逐轮累加，上界不含轮数。",
+      "status": "书面论证待复核 · 精确递推与超鞅恒等式检查",
+      "keywords": [
+        "自适应",
+        "提问",
+        "停止",
+        "鞅",
+        "混淆",
+        "Hellinger",
+        "adaptive",
+        "optimal policies",
+        "Le Cam"
+      ],
+      "caution": "固定有限真值，奖励归一。可按各自仪器择优。常数较松，不保证同一个策略读懂两边的报告。",
+      "requires": {},
+      "background": {
+        "FO02": "亲和度控制配对混淆的消退。",
+        "FO06": "弱信号时的极限比较。",
+        "P4": "预先给定各步信息量。",
+        "P5": "路径依赖的信息分配。",
+        "M4": "多候选的弱步极限。",
+        "Y76": "多轮回答与恢复目标。"
+      },
+      "attachment": {
+        "label": "四问例子",
+        "path": "mathematics/adaptive-zh.md"
+      },
+      "files": {
+        "英文比较证明": "mathematics/adaptive-comparison.md",
+        "精确计算": "checks/adaptive_queries.py"
+      },
+      "sourceIds": [
+        "L276"
+      ],
+      "ideas": [
+        "H42"
+      ]
     }
   }
 }

@@ -295,3 +295,27 @@
 ### 矩与一致逼近
 
 - [Wu 与 Yang，Chebyshev polynomials, moment matching, and optimal estimation of the unseen，附录的对偶问题](https://arxiv.org/pdf/1504.01227#page=21)　arXiv 1504.01227
+
+## L276
+
+**弱观测、按回答选问与实验比较**
+
+原题稿中出现　[FO16](../topics/FO16.md)
+
+编辑选取的对读　[P4](../topics/P4.md) · [P5](../topics/P5.md) · [M4](../topics/M4.md) · [Y76](../topics/Y76.md)
+
+### 随机化判据
+
+- [Ester Mariucci，Le Cam theory on the comparison of statistical models，定理 2.7](https://arxiv.org/pdf/1605.03301#page=5)　arXiv 1605.03301
+
+### 弱信号极限
+
+- [Kuang 与 Wager，Weak Signal Asymptotics for Sequentially Randomized Experiments](https://arxiv.org/abs/2101.09855)　arXiv 2101.09855
+
+### 分批自适应
+
+- [Hirano 与 Porter，Asymptotic Representations for Sequential Decisions, Adaptive Experiments, and Batched Bandits](https://arxiv.org/abs/2302.03117)　arXiv 2302.03117
+
+### 连续时间极限
+
+- [Adusumilli，Continuous time asymptotic representations for adaptive experiments](https://arxiv.org/abs/2601.00739)　arXiv 2601.00739

@@ -9717,5 +9717,37 @@
       "Y78",
       "M4"
     ]
+  },
+  "L276": {
+    "title": "弱观测、按回答选问与实验比较",
+    "direct": [],
+    "links": [
+      {
+        "section": "随机化判据",
+        "label": "Ester Mariucci，Le Cam theory on the comparison of statistical models，定理 2.7",
+        "url": "https://arxiv.org/pdf/1605.03301#page=5"
+      },
+      {
+        "section": "弱信号极限",
+        "label": "Kuang 与 Wager，Weak Signal Asymptotics for Sequentially Randomized Experiments",
+        "url": "https://arxiv.org/abs/2101.09855"
+      },
+      {
+        "section": "分批自适应",
+        "label": "Hirano 与 Porter，Asymptotic Representations for Sequential Decisions, Adaptive Experiments, and Batched Bandits",
+        "url": "https://arxiv.org/abs/2302.03117"
+      },
+      {
+        "section": "连续时间极限",
+        "label": "Adusumilli，Continuous time asymptotic representations for adaptive experiments",
+        "url": "https://arxiv.org/abs/2601.00739"
+      }
+    ],
+    "related": [
+      "P4",
+      "P5",
+      "M4",
+      "Y76"
+    ]
   }
 }
