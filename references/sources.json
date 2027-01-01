@@ -9570,5 +9570,41 @@
       "Y68",
       "Y76"
     ]
+  },
+  "L271": {
+    "title": "稳定读回前 D 层，最少要占用多少个参考频率",
+    "direct": [],
+    "links": [
+      {
+        "section": "频率递推",
+        "label": "Liu、Moitra，Algorithms from Invariants，线性系统和稳定性",
+        "url": "https://arxiv.org/pdf/2106.02680#page=5"
+      },
+      {
+        "section": "球谐乘积与共享系数",
+        "label": "Bendory、Edidin、Katz、Kreymer，Orbit recovery for spherical functions，§4",
+        "url": "https://arxiv.org/pdf/2508.02674#page=7"
+      },
+      {
+        "section": "耦合背景",
+        "label": "NIST DLMF，3j symbols",
+        "url": "https://dlmf.nist.gov/34.3"
+      },
+      {
+        "section": "归一化",
+        "label": "NIST DLMF，球谐加法公式",
+        "url": "https://dlmf.nist.gov/14.30.E9"
+      }
+    ],
+    "related": [
+      "Y41",
+      "Y43",
+      "Y44",
+      "Y46",
+      "Y47",
+      "Y48",
+      "Y49",
+      "Y52"
+    ]
   }
 }

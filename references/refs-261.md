@@ -177,3 +177,25 @@
 ### 正态比较背景
 
 - [Corradini、Strokorb，Theorem 4.7](https://arxiv.org/pdf/2209.02039#page=16)　arXiv 2209.02039
+
+## L271
+
+**稳定读回前 D 层，最少要占用多少个参考频率**
+
+编辑选取的对读　[Y41](../topics/Y41.md) · [Y43](../topics/Y43.md) · [Y44](../topics/Y44.md) · [Y46](../topics/Y46.md) · [Y47](../topics/Y47.md) · [Y48](../topics/Y48.md) · [Y49](../topics/Y49.md) · [Y52](../topics/Y52.md)
+
+### 频率递推
+
+- [Liu、Moitra，Algorithms from Invariants，线性系统和稳定性](https://arxiv.org/pdf/2106.02680#page=5)　arXiv 2106.02680
+
+### 球谐乘积与共享系数
+
+- [Bendory、Edidin、Katz、Kreymer，Orbit recovery for spherical functions，§4](https://arxiv.org/pdf/2508.02674#page=7)　arXiv 2508.02674
+
+### 耦合背景
+
+- [NIST DLMF，3j symbols](https://dlmf.nist.gov/34.3)　dlmf.nist.gov
+
+### 归一化
+
+- [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
