@@ -9352,5 +9352,44 @@
       }
     ],
     "related": []
+  },
+  "L263": {
+    "title": "最难二选一与全表识别的轮数差",
+    "direct": [],
+    "links": [
+      {
+        "section": "同一批记录上的配对检验",
+        "label": "Pensia、Jog、Loh，命题 5.2 后对无通信约束的讨论",
+        "url": "https://arxiv.org/pdf/2206.02765#page=21"
+      },
+      {
+        "section": "同一批记录上的配对检验",
+        "label": "Goldenshluger、Juditsky、Nemirovski，§3 组合配对检验",
+        "url": "https://arxiv.org/pdf/1311.6765#page=14"
+      },
+      {
+        "section": "卡方型多假设下界",
+        "label": "Guntuboyina，Example II.5",
+        "url": "https://arxiv.org/pdf/1002.0042#page=4"
+      },
+      {
+        "section": "球面归一化",
+        "label": "NIST DLMF，球谐正交公式",
+        "url": "https://dlmf.nist.gov/14.30.E8"
+      },
+      {
+        "section": "球面归一化",
+        "label": "NIST DLMF，球谐加法公式",
+        "url": "https://dlmf.nist.gov/14.30.E9"
+      }
+    ],
+    "related": [
+      "Y46",
+      "Y54",
+      "Y55",
+      "Y57",
+      "Y75",
+      "Y76"
+    ]
   }
 }

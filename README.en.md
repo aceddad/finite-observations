@@ -4,6 +4,8 @@
 
 How accurately can we recover a quantity from partial observations? What must we retain to reach a given accuracy? This repository pairs selected mathematical results with Lean 4 proofs, written arguments and exact Python checks. Most notes are in Chinese.
 
+**Pairwise versus full identification.** For a fixed reference and three mixtures on the sphere, the worst ratio of the sample sizes for exact identification among $M$ known maps and for the hardest promised pair grows as $\Theta(\log M)$. A construction with 100 maps gives a ratio above 2.18. [Written proof in Chinese](mathematics/pair-to-list.md) · [Exact checks](checks/pair_list.py)
+
 ## A sharp bound for independent observations
 
 Under each of two hypotheses, suppose the observations are independent. Let $\delta_i$ be the total variation distance between the two laws of observation $i$, normalized to lie in $[0,1]$. Write $D$ for the total variation distance between the joint laws. For any finite number of observations,

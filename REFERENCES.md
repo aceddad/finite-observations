@@ -28,7 +28,7 @@
 
 - **一般位置和有限候选。** Zhou Fan、Roy R. Lederman、Yi Sun、Tianhao Wang、Sheng Xu 讨论高噪声群轨道估计。对照 [Y26](topics/Y26.md) 时检查推论 4.2(a) 和注 4.3 所用的带宽、一般位置与有限轨道表述。只剩有限个候选与只剩一个轨道是不同结论。[论文定位](https://arxiv.org/pdf/2107.01305#page=14)
 - **球壳数量。** Tamir Bendory、Dan Edidin、Josh Katz、Shay Kreymer 的 *Orbit recovery for spherical functions* 提供了三阶恢复的参照。先对照球壳数与群作用，再判断能否用于 [Y41](topics/Y41.md) 的单球面实验。[定理 2.2](https://arxiv.org/pdf/2508.02674#page=3) · [原笔记线索](references/refs-081.md#l091)
-- **两个候选与全表。** [三点实验的文献入口](references/refs-081.md#l087) 和 [Gill、Grünwald 的有限粗化模型](https://arxiv.org/pdf/0811.0683#page=4) 分别对应两条历史路线。后者可对读 [Y73](topics/Y73.md) 与 [Y76](topics/Y76.md)，有助于检查提问机制。它没有自动提供 [下一题](NEXT.md) 要求的真实球面构造。多假设检验文献需在正式开题时另查。
+- **两个候选与全表。** [三点实验的文献入口](references/refs-081.md#l087) 和 [Gill、Grünwald 的有限粗化模型](https://arxiv.org/pdf/0811.0683#page=4) 分别对应两条历史路线。后者可对读 [Y73](topics/Y73.md) 与 [Y76](topics/Y76.md)，有助于检查提问机制。它没有自动提供 [下一题](NEXT.md) 要求的真实球面构造。[本轮检验资料](references/refs-261.md#l263)列出配对组合、卡方下界和球谐加法的出处。[球面构造](mathematics/pair-to-list.md)再核对观测端的秩和实际采样约束。
 
 ## 4　常数与两轮比较
 
@@ -45,7 +45,7 @@ python -IB find.py --refs "openai/math" --limit 5
 python -IB find.py --refs L111 --json
 ~~~
 
-本版从两处数学研究输出目录里的 **262 份 Markdown 记录**摘取有标题的外部链接。按笔记内部的相同 URL 去重后有 **1,460 处定位**，跨笔记合计 **1,084 个不同 URL**，其中 290 个指向 GitHub 的 `openai/math` 仓库。页码、提交、行号和版本不同的链接各自保留。同一篇论文会出现多次，清单也包括数据、项目、代码和讨论。
+首批从数学研究输出目录的 **262 份 Markdown 记录** 摘取有标题的外部链接。按笔记内部的相同 URL 去重后有 **1,460 处定位**，跨笔记合计 **1,084 个不同 URL**，其中 290 个指向 GitHub 的 `openai/math` 仓库。页码、提交、行号和版本不同的链接各自保留。同一篇论文会出现多次，清单也包括数据、项目、代码和讨论。L263 起按后续研究补入，不计入上述快照数。
 
 L 编号标识一份来源笔记中的外链集合。**原题稿中出现**指该笔记恰好是研究题目的来源文件。**编辑选取的对读**是关联阅读建议。两种标记都针对整份笔记，引用具体条目前仍需查看章节。没有关联题号的条目也保留在线索目录里。原工作簿中的数学前提关系单独维护。
 

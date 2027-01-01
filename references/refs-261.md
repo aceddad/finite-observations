@@ -39,3 +39,25 @@
 - [Muller 的原始球面取样论文](https://doi.org/10.1145/377939.377946)　doi.org
 
 - [Gardner 1988](https://doi.org/10.1088/0305-4470/21/1/030)　doi.org
+
+## L263
+
+**最难二选一与全表识别的轮数差**
+
+编辑选取的对读　[Y46](../topics/Y46.md) · [Y54](../topics/Y54.md) · [Y55](../topics/Y55.md) · [Y57](../topics/Y57.md) · [Y75](../topics/Y75.md) · [Y76](../topics/Y76.md)
+
+### 同一批记录上的配对检验
+
+- [Pensia、Jog、Loh，命题 5.2 后对无通信约束的讨论](https://arxiv.org/pdf/2206.02765#page=21)　arXiv 2206.02765
+
+- [Goldenshluger、Juditsky、Nemirovski，§3 组合配对检验](https://arxiv.org/pdf/1311.6765#page=14)　arXiv 1311.6765
+
+### 卡方型多假设下界
+
+- [Guntuboyina，Example II.5](https://arxiv.org/pdf/1002.0042#page=4)　arXiv 1002.0042
+
+### 球面归一化
+
+- [NIST DLMF，球谐正交公式](https://dlmf.nist.gov/14.30.E8)　dlmf.nist.gov
+
+- [NIST DLMF，球谐加法公式](https://dlmf.nist.gov/14.30.E9)　dlmf.nist.gov
