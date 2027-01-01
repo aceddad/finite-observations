@@ -300,7 +300,7 @@
 
 **弱观测、按回答选问与实验比较**
 
-原题稿中出现　[FO16](../topics/FO16.md) · [FO17](../topics/FO17.md)
+原题稿中出现　[FO16](../topics/FO16.md) · [FO17](../topics/FO17.md) · [FO19](../topics/FO19.md)
 
 编辑选取的对读　[P4](../topics/P4.md) · [P5](../topics/P5.md) · [M4](../topics/M4.md) · [Y76](../topics/Y76.md)
 
@@ -339,3 +339,23 @@
 ### 两轮问法的先例
 
 - [Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节经典通道部分](https://arxiv.org/pdf/0909.0256#page=7)　arXiv 0909.0256
+
+## L278
+
+**从整数轮数重建实验，哪些步骤是经典工具**
+
+原题稿中出现　[FO19](../topics/FO19.md) · [FO20](../topics/FO20.md)
+
+编辑选取的对读　[Y46](../topics/Y46.md) · [Y48](../topics/Y48.md) · [Y76](../topics/Y76.md) · [M4](../topics/M4.md)
+
+### Hellinger 过程
+
+- [Jean Jacod，Convergence of filtered statistical models and Hellinger processes](https://www.sciencedirect.com/science/article/pii/0304414989900537)　www.sciencedirect.com
+
+### 独立和的正态逼近
+
+- [Irina Shevtsova，On the absolute constants in the Berry–Esseen type inequalities for identically distributed summands，第 1 页](https://arxiv.org/pdf/1111.6554#page=1)　arXiv 1111.6554
+
+### 欧氏距离矩阵
+
+- [J. C. Gower，Properties of Euclidean and Non-Euclidean Distance Matrices](https://www.convexoptimization.com/TOOLS/Gower1.pdf)　www.convexoptimization.com

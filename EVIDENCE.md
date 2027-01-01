@@ -35,6 +35,8 @@
 
 - [逐轮模拟](mathematics/causal-simulation.md) 依赖自适应比较中的估计，混合检验者、无限树与量化为书面论证。[擦除公式](mathematics/causal-erasure.md) 独立于该估计。两轮例子的 4 种确定问法与 2 个真值有[有理数检查](checks/causal.py)。
 
+- [整数表重建](mathematics/inverse-table.md) 的四次方判据、二元校准、统一模拟和[球面实现](mathematics/inverse-sphere.md) 为书面推导。[分数检查](checks/inverse_table.py) 覆盖四点反例、奇异和多尺度表、分数形式的对比量，无法核验渐近推论。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。

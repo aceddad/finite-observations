@@ -9775,5 +9775,32 @@
       "Y73",
       "P5"
     ]
+  },
+  "L278": {
+    "title": "从整数轮数重建实验，哪些步骤是经典工具",
+    "direct": [],
+    "links": [
+      {
+        "section": "Hellinger 过程",
+        "label": "Jean Jacod，Convergence of filtered statistical models and Hellinger processes",
+        "url": "https://www.sciencedirect.com/science/article/pii/0304414989900537"
+      },
+      {
+        "section": "独立和的正态逼近",
+        "label": "Irina Shevtsova，On the absolute constants in the Berry–Esseen type inequalities for identically distributed summands，第 1 页",
+        "url": "https://arxiv.org/pdf/1111.6554#page=1"
+      },
+      {
+        "section": "欧氏距离矩阵",
+        "label": "J. C. Gower，Properties of Euclidean and Non-Euclidean Distance Matrices",
+        "url": "https://www.convexoptimization.com/TOOLS/Gower1.pdf"
+      }
+    ],
+    "related": [
+      "Y46",
+      "Y48",
+      "Y76",
+      "M4"
+    ]
   }
 }

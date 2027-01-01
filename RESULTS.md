@@ -183,3 +183,25 @@
 **书面推导与两轮精确枚举**　二分之一系数只对两个真值。十二分之一是该例的精确误差。
 
 [中文例子](mathematics/causal-zh.md) · [精确公式](mathematics/causal-erasure.md) · [有理数核查](checks/causal.py)
+
+## 从轮数到几何
+
+### [FO19　什么时候整张二选一轮数表足以重建实验？](topics/FO19.md)
+
+开四次方后的差的四次方和，与平方根差的平方和之比趋零，恰好判断能否用表中轮数重建正态替代模型。可有多种时间尺度、可随回答换问题。
+
+**书面论证待复核 · 有限代数和稀有例子有检查**　固定有限真值数，最短有限轮数也发散。检验需要报告规律，不能仅从轮数推断合格。模拟器的存在不提供原始读数的解码器。
+
+[中文导读](mathematics/inverse-zh.md) · [英文判据](mathematics/inverse-table.md) · [精确检查](checks/inverse_table.py) · [稀有例子](checks/adaptive_queries.py)
+
+直接前提　[FO17](topics/FO17.md)
+
+### [FO20　能否在同一球面仪器上逐对指定所需的整数轮数？](topics/FO20.md)
+
+在小反差范围内，距离平方能以渐近相对精度嵌入欧氏空间，恰好刻画了能相对实现的轮数表。几何上有独立调整余量时可逐对命中所有整数，原图仍然等距。
+
+**书面论证待复核 · 欧氏嵌入和四点证书有精确检查**　固定候选数与合格参考，目标轮数全部发散。精确实现有额外余量条件，尚未覆盖所有退化布局。
+
+[四点例子](mathematics/inverse-zh.md) · [实现与证书](mathematics/inverse-sphere.md) · [精确验算](checks/inverse_table.py)
+
+直接前提　[FO19](topics/FO19.md) · [FO01](topics/FO01.md) · [FO05](topics/FO05.md) · [FO06](topics/FO06.md)

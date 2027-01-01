@@ -54,6 +54,8 @@
 
 [逐轮模拟](references/refs-261.md#l277) 借鉴分时信号的比较和擦除通道的经典判据。二次使用经典通道时，临场改问比预先定好更准确，已有公开例子。[我们的计算](mathematics/causal-erasure.md) 另外要求第一份回复按时交出，并衡量同一个模拟器服务所有询问者的最坏误差。
 
+[轮数表的逆问题](references/refs-261.md#l278) 使用 Hellinger 变换、Berry–Esseen 界与欧氏距离矩阵。对读 Jacod 的过程收敛工作时应留意假设差异。这里对两个假设的独立重复直接计算三个幂次的重叠量，用[整数门槛](mathematics/inverse-table.md) 将不同难度的配对放到各自的尺度上。
+
 ### 切面问题
 
 [Zhang 与 Kileel 的预印本 v4](https://arxiv.org/html/2311.05116v4)给出切面条件和覆盖数问题。这里按固定正精度、固定复杂度、单位球和增长的环境维数解释猜想 2.8。[英文证明](mathematics/affine-slices.md)还列出了允许精度或复杂度改变时会发生什么。关于随机超平面和打包方法参见[该笔记的来源](references/refs-261.md#l266)。正式引用时请标出所读版本，避免把对特定量词的结论扩张到所有读法。
