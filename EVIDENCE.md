@@ -33,6 +33,8 @@
 
 - [自适应提问比较](mathematics/adaptive-comparison.md) 是书面论证。树上的[有理数检查](checks/adaptive_queries.py) 复算四轮最优分数与逐对消去的混淆量。平滑、截断和全树累积的界待独立复核，未过 Lean。
 
+- [逐轮模拟](mathematics/causal-simulation.md) 依赖自适应比较中的估计，混合检验者、无限树与量化为书面论证。[擦除公式](mathematics/causal-erasure.md) 独立于该估计。两轮例子的 4 种确定问法与 2 个真值有[有理数检查](checks/causal.py)。
+
 ## 分清两个问题
 
 1. **原题曾经核验到哪一步？** “书面”指有文字推导。“计算”或“枚举”只覆盖给定实例或说明的参数范围。“局部 Lean”覆盖被形式化的片段。“Lean 主命题核验”需看声明和所列假设。混合状态按卡片原文解读。

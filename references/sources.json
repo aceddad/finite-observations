@@ -9749,5 +9749,31 @@
       "M4",
       "Y76"
     ]
+  },
+  "L277": {
+    "title": "逐轮模拟、擦除与临场追问",
+    "direct": [],
+    "links": [
+      {
+        "section": "分时收到信号",
+        "label": "Greenshtein 的逐轮随机化判据，见 de Oliveira，Blackwell’s Informativeness Theorem Using Diagrams，定理 5",
+        "url": "https://henriquedeoliveiradotcom.wordpress.com/wp-content/uploads/2016/02/blackwells-informativeness-theorem-using-diagrams-v2.pdf#page=8"
+      },
+      {
+        "section": "一次观测的公共部分",
+        "label": "Makur 与 Singh，Doeblin Coefficients and Related Measures，式 (1)",
+        "url": "https://arxiv.org/pdf/2309.08475#page=1"
+      },
+      {
+        "section": "两轮问法的先例",
+        "label": "Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节经典通道部分",
+        "url": "https://arxiv.org/pdf/0909.0256#page=7"
+      }
+    ],
+    "related": [
+      "Y76",
+      "Y73",
+      "P5"
+    ]
   }
 }

@@ -300,7 +300,7 @@
 
 **弱观测、按回答选问与实验比较**
 
-原题稿中出现　[FO16](../topics/FO16.md)
+原题稿中出现　[FO16](../topics/FO16.md) · [FO17](../topics/FO17.md)
 
 编辑选取的对读　[P4](../topics/P4.md) · [P5](../topics/P5.md) · [M4](../topics/M4.md) · [Y76](../topics/Y76.md)
 
@@ -319,3 +319,23 @@
 ### 连续时间极限
 
 - [Adusumilli，Continuous time asymptotic representations for adaptive experiments](https://arxiv.org/abs/2601.00739)　arXiv 2601.00739
+
+## L277
+
+**逐轮模拟、擦除与临场追问**
+
+原题稿中出现　[FO17](../topics/FO17.md) · [FO18](../topics/FO18.md)
+
+编辑选取的对读　[Y76](../topics/Y76.md) · [Y73](../topics/Y73.md) · [P5](../topics/P5.md)
+
+### 分时收到信号
+
+- [Greenshtein 的逐轮随机化判据，见 de Oliveira，Blackwell’s Informativeness Theorem Using Diagrams，定理 5](https://henriquedeoliveiradotcom.wordpress.com/wp-content/uploads/2016/02/blackwells-informativeness-theorem-using-diagrams-v2.pdf#page=8)　henriquedeoliveiradotcom.wordpress.com
+
+### 一次观测的公共部分
+
+- [Makur 与 Singh，Doeblin Coefficients and Related Measures，式 (1)](https://arxiv.org/pdf/2309.08475#page=1)　arXiv 2309.08475
+
+### 两轮问法的先例
+
+- [Harrow、Hassidim、Leung 与 Watrous，Adaptive versus non-adaptive strategies for quantum channel discrimination，第 5 节经典通道部分](https://arxiv.org/pdf/0909.0256#page=7)　arXiv 0909.0256

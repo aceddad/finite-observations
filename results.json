@@ -626,6 +626,87 @@
       "ideas": [
         "H42"
       ]
+    },
+    "FO17": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "同一台模拟器能否应付所有临场追问？",
+      "note": "把检验者随机挑选的问题和打分规则写成一个博弈。弱信号估计可以沿用，模拟器在每一步都必须先回答，外面的人再选下一问。",
+      "status": "书面论证 · 待独立复核",
+      "keywords": [
+        "因果",
+        "互动",
+        "追问",
+        "garbling",
+        "causal",
+        "feedback",
+        "online simulation",
+        "randomization"
+      ],
+      "caution": "源仪器照问一次。只能看到给定的当前问题与私有历史。量化近似允许任意小松弛，未给出通用的低成本实现。",
+      "requires": {
+        "FO16": "使用平滑后续价值、一问替换与超鞅累计的证明。"
+      },
+      "background": {
+        "P5": "按历史行动。",
+        "Y76": "比较回答目标与模拟全体报告。"
+      },
+      "attachment": {
+        "label": "英文证明",
+        "path": "mathematics/causal-simulation.md"
+      },
+      "files": {
+        "中文两轮例子": "mathematics/causal-zh.md"
+      },
+      "sourceIds": [
+        "L277",
+        "L276"
+      ],
+      "ideas": [
+        "H42",
+        "H43"
+      ]
+    },
+    "FO18": {
+      "group": "FO",
+      "date": "2027-01-02",
+      "section": "自适应观测",
+      "title": "为什么预告第二问时误差为零，临场问却差十二分之一？",
+      "note": "源仪器只提前给一张真名或空白纸条。两个真值时，最佳逐轮模拟误差恰为擦除率超过共同质量的正差的一半。更多真值化为有限线性规划。",
+      "status": "书面推导与两轮精确枚举",
+      "keywords": [
+        "擦除",
+        "公共质量",
+        "逆推",
+        "二人",
+        "两轮",
+        "模拟",
+        "Doeblin",
+        "erasure",
+        "causal"
+      ],
+      "caution": "二分之一系数只对两个真值。十二分之一是该例的精确误差。",
+      "requires": {},
+      "background": {
+        "FO17": "比较对每个预告顺序分别模拟与同一个模拟器。",
+        "Y76": "回到最早的擦除例子。",
+        "Y73": "观察分布能挪出来的公共部分。"
+      },
+      "attachment": {
+        "label": "中文例子",
+        "path": "mathematics/causal-zh.md"
+      },
+      "files": {
+        "精确公式": "mathematics/causal-erasure.md",
+        "有理数核查": "checks/causal.py"
+      },
+      "sourceIds": [
+        "L277"
+      ],
+      "ideas": [
+        "H43"
+      ]
     }
   }
 }

@@ -20,6 +20,8 @@ How accurately can we recover a quantity from partial observations? What must we
 
 **Adaptive queries.** For a common finite tree of experiments on a fixed hidden state, we give a [horizon-independent comparison](mathematics/adaptive-comparison.md) of optimal values in terms of pairwise Hellinger distances and the concentration of evidence. The bound also applies to stopping before a finite deadline. [Exact four-query checks](checks/adaptive_queries.py) accompany the written argument for review.
 
+**Simulation with feedback.** The [extension to interactive clients](mathematics/causal-simulation.md) gives one online simulator for all clients with the same bound. Under two states and an erasure source, the [exact formula](mathematics/causal-erasure.md) includes an example with zero error for either preannounced schedule but error $1/12$ for one simulator serving all clients. [Exact check](checks/causal.py)
+
 ## Optimal number of occupied reference layers
 
 For fixed $D$, how many nonconstant degrees of one known reference suffice to recover the first $D$ spherical harmonic layers with uniform $O(1/n)$ squared risk from three mixtures, even if the unknown measure has arbitrarily high frequencies? For $D=10$ the minimum is **nine**. Degrees 11–19 work together. The theorem concerns a rate at fixed $D$, not conditioning as $D$ grows.

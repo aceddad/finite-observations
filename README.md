@@ -12,7 +12,7 @@
 | 两套百图表，所有原图距离都恰为 1/2，最难配对恰好需要同样的整数轮数，整表难度会相同吗？ | 两个构造的全表轮数比在大样本极限分别约为 **5.040** 和 **23.711**。单轮信息很弱时，稀有事件仍可能影响最坏界。 | [极限与证明](mathematics/gaussian-100.md) · [区间证书](checks/gaussian_100.py) · [待复核的反例](mathematics/beyond-zh.md) |
 | 两套仪器在每个二选一上都能互相模拟，交前几名会怎样？ | 百人例子里首名命中率相差 **81 个百分点**，平均名次却完全相同。交前十名时另一方领先。一般情形可以精确求出差距上限。 | [中文例子](mathematics/top-r-zh.md) · [完整证明](mathematics/top-r.md) · [有理数求解器](checks/top_r.py) |
 | 拿掉任意一个候选，两套实验都接近等价，全体放回去呢？ | 三个候选就能出现差距。有限奇偶清单恒等式已过 Lean。球面实现与全表轮数差是待复核的极限论证。 | [先看四行小表](mathematics/proper-zh.md) · [英文推导](mathematics/proper-subsets.md) · [Lean](lean/ParityMarks/README.md) |
-| 看上一轮的回答再选问题，会把两台仪器的细微差距放大多少？ | 用每对候选还剩多少混淆来控制累计误差。弱证据、逐对距离相对接近时，上界不随轮数增加。 | [四问例子](mathematics/adaptive-zh.md) · [待复核的比较定理](mathematics/adaptive-comparison.md) |
+| 看上一轮的回答再选问题，会把两台仪器的细微差距放大多少？ | 用每对候选还剩多少混淆来控制累计误差。弱证据、逐对距离相对接近时，上界不随轮数增加。 | [四问例子](mathematics/adaptive-zh.md) · [待复核的比较定理](mathematics/adaptive-comparison.md) · [逐轮模拟](mathematics/causal-zh.md) |
 | 能否以很少的已知频率，稳定读回前十层球谐？ | 任意未知分布、三个预定参考比例，要求 $n$ 轮后的最坏均方误差为 $O(1/n)$。**9 层**足够且必要，11–19 层能达到。 | [一般公式](mathematics/anchor-zh.md) · [英文证明](mathematics/reference-layers.md) · [精确证书](checks/anchor10.json) |
 | 满秩以后还差多少精度？ | 两套九层参考的能量几乎相同，指定估计器的放大指标却相差约 **40.398 倍**。实际均方误差的保证单独计算。 | [指标和误差](mathematics/noise-zh.md) · [新参考](checks/balanced10.json) · [复算](checks/anchor_trace.py) |
 | 切面能否限制一个物体在高维空间中的复杂度？ | 在单位球内，逐层控制几乎所有仿射切面的路径连通分支数，覆盖数就有**与环境维数无关的界**。 | [中文导读](mathematics/slices-zh.md) · [英文证明](mathematics/affine-slices.md) · [Lean 与核验范围](lean/AffineSlices/README.md) |

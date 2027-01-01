@@ -165,3 +165,21 @@
 **书面论证待复核 · 精确递推与超鞅恒等式检查**　固定有限真值，奖励归一。可按各自仪器择优。常数较松，不保证同一个策略读懂两边的报告。
 
 [四问例子](mathematics/adaptive-zh.md) · [英文比较证明](mathematics/adaptive-comparison.md) · [精确计算](checks/adaptive_queries.py)
+
+### [FO17　同一台模拟器能否应付所有临场追问？](topics/FO17.md)
+
+把检验者随机挑选的问题和打分规则写成一个博弈。弱信号估计可以沿用，模拟器在每一步都必须先回答，外面的人再选下一问。
+
+**书面论证 · 待独立复核**　源仪器照问一次。只能看到给定的当前问题与私有历史。量化近似允许任意小松弛，未给出通用的低成本实现。
+
+[英文证明](mathematics/causal-simulation.md) · [中文两轮例子](mathematics/causal-zh.md)
+
+直接前提　[FO16](topics/FO16.md)
+
+### [FO18　为什么预告第二问时误差为零，临场问却差十二分之一？](topics/FO18.md)
+
+源仪器只提前给一张真名或空白纸条。两个真值时，最佳逐轮模拟误差恰为擦除率超过共同质量的正差的一半。更多真值化为有限线性规划。
+
+**书面推导与两轮精确枚举**　二分之一系数只对两个真值。十二分之一是该例的精确误差。
+
+[中文例子](mathematics/causal-zh.md) · [精确公式](mathematics/causal-erasure.md) · [有理数核查](checks/causal.py)
