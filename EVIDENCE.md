@@ -31,11 +31,11 @@
 
 - [名单长度与精度](mathematics/top-r.md) 有书面证明和[有理数双向证书](checks/top_r.py)。脚本覆盖所有不超过 10 人的参数及两份百人算例。首名的二元匹配上界已有先行结果。完整曲线的定理未过 Lean，最后的球面推论另依赖 FO13、FO14。
 
-- [自适应提问比较](mathematics/adaptive-comparison.md) 是书面论证。树上的[有理数检查](checks/adaptive_queries.py) 复算四轮最优分数与逐对消去的混淆量。平滑、截断和全树累积的界待独立复核，未过 Lean。
+- [自适应提问比较](mathematics/adaptive-comparison.md) 是书面论证。树上的[有理数检查](checks/adaptive_queries.py) 复算四轮最优分数与逐对消去的混淆量。[Lean](lean/ObservationBounds/ObservationBounds/Tree.lean) 核验了一对候选在有限树的累计恒等式和从局部假设推出的界。平滑、截断和一般树比较待独立复核。
 
 - [逐轮模拟](mathematics/causal-simulation.md) 依赖自适应比较中的估计，混合检验者、无限树与量化为书面论证。[擦除公式](mathematics/causal-erasure.md) 独立于该估计。两轮例子的 4 种确定问法与 2 个真值有[有理数检查](checks/causal.py)。
 
-- [整数表重建](mathematics/inverse-table.md) 的四次方判据、二元校准、统一模拟和[球面实现](mathematics/inverse-sphere.md) 为书面推导。[分数检查](checks/inverse_table.py) 覆盖四点反例、奇异和多尺度表、分数形式的对比量，无法核验渐近推论。
+- [整数表重建](mathematics/inverse-table.md) 的四次方判据、二元校准、统一模拟和[球面实现](mathematics/inverse-sphere.md) 为书面推导。[分数检查](checks/inverse_table.py) 覆盖四点反例、奇异和多尺度表、分数形式的对比量，无法核验渐近推论。[ObservationBounds](lean/ObservationBounds/README.md) 另用 Lean 核验有限四次方公式、三条反差不等式和四点反例的尖锐常数。含有限树共 11 个审计入口，4 个模块，21 条本地声明通过内核重放。
 
 ## 分清两个问题
 

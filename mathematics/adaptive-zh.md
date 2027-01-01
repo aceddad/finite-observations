@@ -44,4 +44,4 @@
 - 只要预先排好所有问题，还能说明两边整批报告能近似互相模拟。对随回答变化的问法，还需要[下一步的逐轮模拟论证](causal-zh.md)。
 - 候选数增大时，界里还有候选数这一项。无限多个候选、查询行为改变真值、奖励直接用到仪器内部读数，都超出了这里的设定。
 
-这是书面证明，尚待独立复核。运行 `python -IB checks/adaptive_queries.py` 可用有理数计算上面的两种最优问法，并逐对核对混淆量的变化。
+[有限树的累计公式](../lean/ObservationBounds/ObservationBounds/Tree.lean) 已过 Lean 和内核重放。整体比较为书面证明，尚待独立复核。运行 `python -IB checks/adaptive_queries.py` 可用有理数计算上面的两种最优问法，并逐对核对混淆量的变化。

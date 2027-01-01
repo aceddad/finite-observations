@@ -1,0 +1,29 @@
+{
+  "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build": "Empty private output directory. Direct Lean invocations, one thread, warnings treated as errors. Pinned shared upstream Mathlib.",
+  "sha256_utf8_lf": {
+    "ObservationBounds/Contrast.lean": "86c36f1073192d1b8737a06b30c52ecec2bf7e01674b99c113112ef8a451ac2d",
+    "ObservationBounds/Cycle.lean": "6522daca3bbcabda557a3f26625728d1ab9eac751061d209d0b7433cb4d486fa",
+    "ObservationBounds/Tree.lean": "ead6b6e3dcf42dccae36bb8be7e8abfd34b799c348cd03fc937f4ba8b28aec81",
+    "ObservationBounds.lean": "2ef50bb108fab3c5fd3eb0ddebb6a5ac61451813a79c4834cc456d885208dd97",
+    "audit/Replay.lean": "d08d1c8fc86c8a0a946dee11fdb33aa5e5d2797ea3d266d477c8160d7465ceb7",
+    "audit/Axioms.lean": "66458646b54a8dcee88e374fe27a184570c69500f2779e7be8b63161ac146060",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "lakefile.toml": "02dbe7bb06754b6a08f491f0c44a55d1ff069b02592760ba0edc08a9b5ab7153"
+  },
+  "axioms": [
+    "'ObservationBounds.charge_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.contrast_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.three_affinities' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.distance_cube' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.quadrilateral' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.cycle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.cycle_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.three_fit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.one_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.tree_identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ObservationBounds.tree_budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel_replay": "Kernel replay passed: 4 modules, 21 local declarations. Excluded 10 compiler stages."
+}

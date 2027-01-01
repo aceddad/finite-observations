@@ -141,6 +141,7 @@ def main():
     hashes()
     audited_sources("AffineSlices",10)
     audited_sources("ParityMarks",4)
+    audited_sources("ObservationBounds",11)
     for name in ("pair_list", "pair_profile", "dimension", "fixed_separation", "gaussian_100", "rare_caps", "beyond_gaussian",
                  "anchor_layers", "anchor_cartesian", "anchor_trace", "shell_packing", "proper_subsets", "top_r", "adaptive_queries", "causal", "inverse_table"):
         print(run("checks/"+name+".py").strip())

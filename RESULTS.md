@@ -162,9 +162,9 @@
 
 同一棵有限查询树上，用每问的成对 Hellinger 距离误差和反差集中程度，界定两边最优成绩之差。消掉的混淆量能逐轮累加，上界不含轮数。
 
-**书面论证待复核 · 精确递推与超鞅恒等式检查**　固定有限真值，奖励归一。可按各自仪器择优。常数较松，不保证同一个策略读懂两边的报告。
+**有限树累计公式 Lean 与重放 · 整体比较待复核**　固定有限真值，奖励归一。可按各自仪器择优。常数较松，不保证同一个策略读懂两边的报告。
 
-[四问例子](mathematics/adaptive-zh.md) · [英文比较证明](mathematics/adaptive-comparison.md) · [精确计算](checks/adaptive_queries.py)
+[四问例子](mathematics/adaptive-zh.md) · [英文比较证明](mathematics/adaptive-comparison.md) · [精确计算](checks/adaptive_queries.py) · [有限 Lean 证明](lean/ObservationBounds/ObservationBounds/Tree.lean) · [核验边界](lean/ObservationBounds/README.md)
 
 ### [FO17　同一台模拟器能否应付所有临场追问？](topics/FO17.md)
 
@@ -190,9 +190,9 @@
 
 开四次方后的差的四次方和，与平方根差的平方和之比趋零，恰好判断能否用表中轮数重建正态替代模型。可有多种时间尺度、可随回答换问题。
 
-**书面论证待复核 · 有限代数和稀有例子有检查**　固定有限真值数，最短有限轮数也发散。检验需要报告规律，不能仅从轮数推断合格。模拟器的存在不提供原始读数的解码器。
+**有限反差公式 Lean 与重放 · 极限和统一模拟待复核**　固定有限真值数，最短有限轮数也发散。检验需要报告规律，不能仅从轮数推断合格。模拟器的存在不提供原始读数的解码器。
 
-[中文导读](mathematics/inverse-zh.md) · [英文判据](mathematics/inverse-table.md) · [精确检查](checks/inverse_table.py) · [稀有例子](checks/adaptive_queries.py)
+[中文导读](mathematics/inverse-zh.md) · [英文判据](mathematics/inverse-table.md) · [精确检查](checks/inverse_table.py) · [稀有例子](checks/adaptive_queries.py) · [有限 Lean 证明](lean/ObservationBounds/ObservationBounds/Contrast.lean) · [核验边界](lean/ObservationBounds/README.md)
 
 直接前提　[FO17](topics/FO17.md)
 
@@ -200,8 +200,8 @@
 
 在小反差范围内，距离平方能以渐近相对精度嵌入欧氏空间，恰好刻画了能相对实现的轮数表。几何上有独立调整余量时可逐对命中所有整数，原图仍然等距。
 
-**书面论证待复核 · 欧氏嵌入和四点证书有精确检查**　固定候选数与合格参考，目标轮数全部发散。精确实现有额外余量条件，尚未覆盖所有退化布局。
+**四点最优常数 Lean 与重放 · 球面实现待复核**　固定候选数与合格参考，目标轮数全部发散。精确实现有额外余量条件，尚未覆盖所有退化布局。
 
-[四点例子](mathematics/inverse-zh.md) · [实现与证书](mathematics/inverse-sphere.md) · [精确验算](checks/inverse_table.py)
+[四点例子](mathematics/inverse-zh.md) · [实现与证书](mathematics/inverse-sphere.md) · [精确验算](checks/inverse_table.py) · [有限 Lean 证明](lean/ObservationBounds/ObservationBounds/Cycle.lean) · [核验边界](lean/ObservationBounds/README.md)
 
 直接前提　[FO19](topics/FO19.md) · [FO01](topics/FO01.md) · [FO05](topics/FO05.md) · [FO06](topics/FO06.md)

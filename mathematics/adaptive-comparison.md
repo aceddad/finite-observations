@@ -2,7 +2,7 @@
 
 [中文导读](adaptive-zh.md) · [Rational checks](../checks/adaptive_queries.py) · [Related binary budgets](pair-profile.md)
 
-**Written argument for independent review.** We compare the optimal values of two systems of noisy questions about one hidden name. All errors below are absolute differences of rewards in $[0,1]$. The numerical constant is deliberately loose. The bound is useful as a uniform convergence statement.
+**Written argument for independent review.** The finite sum for a pair in Section 4 has a [Lean verification](../lean/ObservationBounds/ObservationBounds/Tree.lean). We compare the optimal values of two systems of noisy questions about one hidden name. All errors below are absolute differences of rewards in $[0,1]$. The numerical constant is deliberately loose. The bound is useful as a uniform convergence statement.
 
 ## 1. Setting and bound
 

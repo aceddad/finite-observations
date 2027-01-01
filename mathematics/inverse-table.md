@@ -40,6 +40,8 @@ The proof below separates the elementary criterion for Gaussian binary limits fr
 
 ## 2. A fourth-root test and necessary conditions
 
+The algebraic identity and three inequalities below have [finite-alphabet Lean proofs](../lean/ObservationBounds/ObservationBounds/Contrast.lean).
+
 For a pair suppress the indices. Put $x=p^{1/4}$ and $y=q^{1/4}$. The identity $(x^2-y^2)^2=(x-y)^2(x+y)^2$ and Cauchy–Schwarz give
 
 ```math
