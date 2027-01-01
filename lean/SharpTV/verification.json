@@ -1,0 +1,38 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "sha256_utf8_lf": {
+    "SharpTV.lean": "1f7b486db0255f6007f0ad380a6f60692985bad2369c8032735624f9f79a9d65",
+    "SharpTV/Aggregate.lean": "a0695c7e492ea7ea518ada181cdc1a420f79731a36310db19c4767cb6d476b34",
+    "SharpTV/Beta.lean": "3e221ae21a04b5f39b1b977b568a769d714e53cb351864967b4e7e9a5e775dfb",
+    "SharpTV/BitAlgebra.lean": "a42c7dd3f67f8096b3a3a3b30356944b0b3f30eae6730377f34b5d8864d04b36",
+    "SharpTV/BitMoment.lean": "f2e95f3a6d439be3a911bfa253b6b872fe5acf82bfce8efe817bd368a75e7520",
+    "SharpTV/Cauchy.lean": "3eff149461d3ab006ae32db4db7eddb1a4635a5fb921f698c1116d814c5b9a7d",
+    "SharpTV/Crossing.lean": "bddf8b0e2d60b5947f0dea2d2b1e2075d1bb63d932d1ec4fb1cec0bd1448139e",
+    "SharpTV/Defs.lean": "a179e21c13378f2862871adc615eaacc19e47e840a75ae44f099f9dbcf47fcd7",
+    "SharpTV/KernelDefs.lean": "9da4226543fad2b68498c2fd293b961aff05974682928618f42430f22e65c566",
+    "SharpTV/Lower.lean": "b2c463bca4eb6e68b80cf64dd02f55c56b3fa09686478e426f4d0be4dad74c89",
+    "SharpTV/Measure.lean": "1569c209aad53daeb77fef61780653dcc089168fdf45c52a70c07c544fe0ad53",
+    "SharpTV/Overlap.lean": "fe74da30012e872318229caf2cdc75498574fa2419ce2c28eda55ce1a7eaff37",
+    "SharpTV/OverlapAux.lean": "6d927c7e7dff0ca9c42fea1c81c57dfb392471a861b2980497c688c6fd6e1e03",
+    "SharpTV/Scalar.lean": "4cc121acc9daf6391c485de12be773c6f118db1a9f4f04a665336dc1e3b8a0d7",
+    "SharpTV/ScalarBasic.lean": "c0b27008c1483cd1d8c714d3ca6f4dbe0a998963b3cab54e9639438bd7bacece",
+    "SharpTV/ScalarLimit.lean": "0661699cab07988b47d2d11a02b675da9dfdfb69977109914e65863ee4cf0a1e",
+    "SharpTV/ScalarNormal.lean": "3456454609f05d618cca8fc8ac12134fd88c8bbba25aa55928dc214ee29ba90c",
+    "SharpTV/ScalarStep.lean": "bbf7a34922db4438fd8894a3ca5dff8d5c14cad2e8e1477fc8f3fcf7fda06d71",
+    "SharpTV/Sharpness.lean": "5f88af88ba375db1faeaf0603ecf42ac8355b6e7c6706aed6cbd20f1ab68aed9",
+    "SharpTV/SharpnessAux.lean": "cb6663bf30162d46cf0975ada17281749767d666086d08ec61992dc3b271fcb4",
+    "SharpTV/UnitMoments.lean": "de92f680d579e564659e1371dd0c45481bf5d25094fb84612991fbbad31622c4",
+    "SharpTV/Wave.lean": "9e77058fb234e83168df93e7530cbde71a6de404d5c84a6188a51bf30f95de4a",
+    "SharpTV/WaveBasic.lean": "cc8dd6de9d13d7859b5f8f13fcc225f2a5de04cc3c5d2d403076e67cd87d025e"
+  },
+  "reports": [
+    "'SharpTV.lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SharpTV.strictLower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SharpTV.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SharpTV.bestConstant' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "modules": 23,
+  "kernel_replay": "Kernel replay passed: 23 modules, 216 local declarations. Excluded 16 compiler stages.",
+  "audit_sha256_utf8_lf": "3c58f35e60e2012380e6aa4d25f475b19072d148e6494f8104ce0a853d8921bd"
+}

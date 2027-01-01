@@ -1,0 +1,81 @@
+"""Read-only release checks. Uses Python 3.11+ standard library only."""
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+import runpy
+
+ROOT = Path(__file__).resolve().parent
+
+
+def expect(ok, label):
+    if not ok:
+        raise ValueError(label)
+
+
+def run(name, *args):
+    return subprocess.check_output([sys.executable, "-IB", "-X", "utf8", name, *args],
+                                   cwd=ROOT, encoding="utf-8")
+
+
+def links():
+    docs = [f for f in ROOT.rglob("*.md") if not set(f.relative_to(ROOT).parts)&{".lake",".git"}]
+    total = 0
+    for f in docs:
+        for url in re.findall(r"\]\(([^)\n]+)\)", f.read_text(encoding="utf-8")):
+            if url.startswith("https://"):
+                continue
+            path = (f.parent/unquote(url.split("#")[0])).resolve()
+            expect(path.is_relative_to(ROOT) and path.is_file(), (f.name,url))
+            total += 1
+    print(len(docs), "Markdown files,", total, "relative links OK")
+
+
+def hashes():
+    base = ROOT/"lean/SharpTV"
+    report = json.loads((base/"verification.json").read_text(encoding="utf-8"))
+    checks = dict(report["sha256_utf8_lf"])
+    checks["audit/Replay.lean"] = report["audit_sha256_utf8_lf"]
+    actual = {f.relative_to(base).as_posix() for f in base.rglob("*.lean") if ".lake" not in f.parts}
+    expect(actual == set(checks) and len(actual) == 24, "Lean file set")
+    for name, digest in checks.items():
+        actual = hashlib.sha256((base/name).read_text(encoding="utf-8").encode("utf-8")).hexdigest()
+        expect(digest == actual, "Lean LF checksum: "+name)
+    expect(report["mathlib"] in (base/"lakefile.toml").read_text(encoding="utf-8"), "Mathlib revision")
+    print("SharpTV: 23 source modules + replay checksum OK (no Lean build)")
+
+
+def main():
+    print(run("build.py","--check").strip())
+    api = runpy.run_path(str(ROOT/"find.py"))
+    data = api["load"]()
+    nodes = data["topics"]
+    counts = [len(nodes),len(data["groups"]),len(data["bridges"])]
+    for field in ["requires","background"]:
+        edges = [(v,nodes[k]) for v in nodes.values() for k in v[field]]
+        counts.extend((len(edges),sum(a["group"]!=b["group"] for a,b in edges)))
+    expect(counts==[326,6,9,532,139,598,243], counts)
+    expect(api["shortest"](nodes,"Y8","S9")==["Y8","Y5","S9"], "Y8 chain")
+    expect("S5" in nodes["S9"]["background"] and not api["shortest"](nodes,"S9","S5"), "background leak")
+    expect(len(api["reverse"](nodes,"S9"))==12, "reverse references")
+    for k in nodes:
+        expect(api["matches"](nodes,k.lower())==[k],k)
+    for q, k in [("月牙","G8"),("三点","Y41"),("环读数","S9"),("SharpTV","P2"),("八个数","Y76")]:
+        expect(k in api["matches"](nodes,q), q)
+    expect(json.loads(run("find.py","Y41","--json"))[0]["code"]=="Y41","JSON query")
+    print("Catalogue, all IDs and dependency queries OK")
+    links()
+    hashes()
+    result = run("checks/eight.py")
+    expect(all(x in result for x in ("9/16","85/128","813/1024","d=1,...,40")), "Y76")
+    expect("verified m = 1 .. 96" in run("checks/quadratic_sweep_326.py","96"), "quadratic sweep")
+    expected = json.loads((ROOT/"checks/curve.json").read_text(encoding="utf-8"))
+    expect(json.loads(run("checks/curve_comparison_326.py"))==expected,"curve table")
+    print("Y76 enumeration, quadratic sweep 1..96 and complete integer table OK")
+
+
+if __name__=="__main__":
+    main()

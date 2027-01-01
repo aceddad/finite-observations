@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.lean text eol=lf
+*.md text eol=lf
+topics/*.md linguist-generated=true
+index.html linguist-generated=true
+ROADMAP.md linguist-generated=true

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please include the topic ID, version, and the exact file or theorem you used."
+title: "Finite Observations / 有限观测"
+type: dataset
+authors:
+  - name: "Finite Observations"
+version: "0.1.0"
+abstract: "A Chinese-language catalogue of finite observation problems, dependencies, evidence scopes and selected proofs."
+keywords:
+  - identifiability
+  - inverse problems
+  - total variation
+  - Lean
