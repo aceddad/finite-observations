@@ -1,6 +1,6 @@
 # 给接手研究的 AI
 
-[原题与新进度](NEXT.md) 记录了有限表、等距图、稀有事件和参考设计。先看 [本轮成果](RESULTS.md)，再查[先行工作与来源](REFERENCES.md)。按实际使用区分数学前提、借鉴的方法和研究动机。
+[研究路线和复验范围](GUIDE.md) 按任务列出五个入口。[原题与新进度](NEXT.md) 记录了有限表、等距图、稀有事件和参考设计。先看 [本轮成果](RESULTS.md)，再查[先行工作与来源](REFERENCES.md)。按实际使用区分数学前提、借鉴的方法和研究动机。
 
 先分清要恢复一个答案、一个连续读数，还是整个对象。写明可见读数、允许的操作、误差和成功概率。固定预算时问最小误差，固定精度时反问必要的观测与预算。按需读一张卡和直接前提，通常无需把整份索引或网页载入上下文。
 
@@ -40,4 +40,4 @@
 
 ## 写入和复核
 
-编辑导航时修改 `INDEX.json`，保持编号永久稳定。`topics/`、`ROADMAP.md` 和 `index.html` 由 `python -IB build.py` 生成。网页源文件为 `tools/reader.template.html`。涉及勘误时在 [EVIDENCE.md](EVIDENCE.md) 保留旧适用域。小范围复核用 `python -IB check.py`，需要重编译 Lean 时进入 [SharpTV](lean/SharpTV/README.md)。
+归档题卡的材料来自 `INDEX.json`。在原始快照之外追加研究时修改 `results.json`，保持编号永久稳定。`topics/`、`ROADMAP.md` 和 `index.html` 由 `python -IB build.py` 生成。网页源文件为 `tools/reader.template.html`。涉及勘误时在 [EVIDENCE.md](EVIDENCE.md) 保留旧适用域。小范围复核用 `python -IB check.py`，需要重编译 Lean 时进入[对应的证明项目](GUIDE.md#如何复验)。

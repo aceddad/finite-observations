@@ -6,9 +6,11 @@ authors:
   - name: "Finite Observations"
 version: "0.2.0"
 repository-code: "https://github.com/aceddad/finite-observations"
-abstract: "A Chinese-language catalogue of finite observation problems, dependencies, evidence scopes and selected proofs."
+abstract: "Finite observation experiments, adaptive queries, list decisions and spherical inverse problems. Includes Chinese and English overviews, 350 topic records, selected Lean proofs and exact arithmetic checks."
 keywords:
   - identifiability
   - inverse problems
   - total variation
   - Lean
+  - adaptive decision making
+  - statistical experiments

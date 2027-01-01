@@ -1,6 +1,6 @@
 # Finite Observations
 
-[中文首页](README.md) · [New results and proof status](RESULTS.md) · [Topic catalogue](ROADMAP.md) · [Prior work](REFERENCES.md) · [Evidence and corrections](EVIDENCE.md)
+[中文首页](README.md) · [Reading and verification guide in Chinese](GUIDE.md) · [New results and proof status](RESULTS.md) · [Topic catalogue](ROADMAP.md) · [Prior work](REFERENCES.md) · [Evidence and corrections](EVIDENCE.md)
 
 How accurately can we recover a quantity from partial observations? What must we retain to reach a given accuracy? This repository pairs selected mathematical results with Lean 4 proofs, written arguments and exact Python checks. Most notes are in Chinese.
 
@@ -77,6 +77,7 @@ Run from the repository root with Python 3.11+ and the standard library.
 
 ~~~sh
 python -IB checks/eight.py
+python -IB checks/query_lottery.py --example
 python -IB checks/quadratic_sweep_326.py 3
 python -IB find.py "cycle moments"
 python -IB find.py FO12 --to FO10
@@ -85,9 +86,9 @@ python -IB find.py --refs Kontorovich
 python -IB check.py
 ~~~
 
-The first command prints exact success probabilities of `9/16`, `85/128` and `813/1024` for one, two and three queries. The last command checks links, dependencies, selected calculations and Lean source hashes. Rebuilding the proof requires the separate Lean commands above.
+The first command prints exact success probabilities of `9/16`, `85/128` and `813/1024` for one, two and three queries. The last command checks links, dependencies, selected calculations and Lean source hashes. For separate Lean builds, follow the instructions in each [proof project](GUIDE.md#如何复验).
 
-For offline browsing, extract the repository and open `index.html`. The [catalogue](ROADMAP.md) covers 326 topics, including experiments, counterexamples and open questions. Each card separates the verification status in the original project from evidence shipped here. English keywords cover selected entries. The [JSON index](INDEX.json) distinguishes mathematical prerequisites (`requires`) from background references (`background`).
+For offline browsing, extract the repository and open `index.html`. The offline map and search combine the original [326 topics](ROADMAP.md) with [24 later entries](RESULTS.md), including experiments, counterexamples and open questions. Each card separates the verification status in the original project from evidence shipped here. English keywords cover selected entries. The [original](INDEX.json) and [supplementary](results.json) indexes distinguish mathematical prerequisites (`requires`) from background references (`background`).
 
 ## Citation and contributions
 

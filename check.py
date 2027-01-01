@@ -97,6 +97,11 @@ def main():
     all_nodes = api["load"]()["topics"]
     new = set(all_nodes)-set(nodes)
     expect(len(new)>=24 and all(k.startswith("FO") for k in new),"supplement")
+    guide=(ROOT/"GUIDE.md").read_text(encoding="utf8")
+    common=len(all_nodes),sum(len(t["requires"]) for t in all_nodes.values()),sum(len(t["background"]) for t in all_nodes.values())
+    expect(("%d 个题卡、%d 条数学前提、%d 条背景关系" % common) in guide, "guide totals")
+    route=api["shortest"](all_nodes,"FO20","FO16")
+    expect(route and " → ".join(f"[{c}](topics/{c}.md)" for c in route) in guide, "guide path")
     expect(api["shortest"](all_nodes,"FO20","FO17")==["FO20","FO19","FO17"],"inverse dependencies")
     expect(not api["shortest"](all_nodes,"FO19","FO14"),"rare example independent")
     expect(api["shortest"](all_nodes,"FO17","FO16")==["FO17","FO16"],"adaptive simulation")

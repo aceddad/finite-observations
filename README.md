@@ -1,6 +1,6 @@
 # 有限观测 · Finite Observations
 
-[English](README.en.md) · [后续研究](RESULTS.md) · [原 326 题](ROADMAP.md) · [文献](REFERENCES.md) · [证据与勘误](EVIDENCE.md)
+[English](README.en.md) · [研究路线与复验](GUIDE.md) · [后续研究](RESULTS.md) · [原 326 题](ROADMAP.md) · [文献](REFERENCES.md) · [证据与勘误](EVIDENCE.md)
 
 **只保留部分观测，能把目标恢复到多准？要达到给定精度，至少需要保留什么？**
 
@@ -19,7 +19,7 @@
 | 满秩以后还差多少精度？ | 两套九层参考的能量几乎相同，指定估计器的放大指标却相差约 **40.398 倍**。实际均方误差的保证单独计算。 | [指标和误差](mathematics/noise-zh.md) · [新参考](checks/balanced10.json) · [复算](checks/anchor_trace.py) |
 | 切面能否限制一个物体在高维空间中的复杂度？ | 在单位球内，逐层控制几乎所有仿射切面的路径连通分支数，覆盖数就有**与环境维数无关的界**。 | [中文导读](mathematics/slices-zh.md) · [英文证明](mathematics/affine-slices.md) · [Lean 与核验范围](lean/AffineSlices/README.md) |
 
-**可以直接试用**　从菜单里抽一项检查，能不能适应所有先验和提示？[两项抽签的中文例子](mathematics/query-lottery-zh.md) 给出输入格式。运行 `python -IB checks/query_lottery.py --example`，程序会选出两项并核对整个先验区间。一般构造为书面证明，代数估计已过 Lean。
+**可以直接试用**　给定一份检查菜单，能否在听提示前就选好抽签方案？[两项抽签的中文例子](mathematics/query-lottery-zh.md) 给出输入格式。运行 `python -IB checks/query_lottery.py --example`，程序会选出两项并核对整个先验区间。一般构造为书面证明，代数估计已过 Lean。
 
 [全部后续成果](RESULTS.md) 列出书面论证、有限检查、Lean 核验和未决边界。[候选表的原始问题](NEXT.md) 保留观测协议。
 
@@ -60,11 +60,11 @@ Eight worlds, questions 2 success 85/128
 Eight worlds, questions 3 success 813/1024
 ~~~
 
-两次离 $2/3$ 还差 $1/384$，第三次才过线。[脚本](checks/eight.py) 同时用枚举和秩递推核对结果。运行 `python -IB check.py` 可检查全库链接、数学依赖、指定算例和 Lean 源码哈希。重新编译证明请按 [SharpTV 复验步骤](lean/SharpTV/README.md) 操作。
+两次离 $2/3$ 还差 $1/384$，第三次才过线。[脚本](checks/eight.py) 同时用枚举和秩递推核对结果。运行 `python -IB check.py` 可检查全库链接、数学依赖、指定算例和 Lean 源码哈希。重新编译证明请按[各项目的复验步骤](GUIDE.md#如何复验)操作。
 
 ## 按问题查找
 
-[总目录](ROADMAP.md) 收录六个方向的 326 个主题，含定理、实验、反例、历史判断和待解问题。**题卡上的原核验状态与本版随附材料分开标注。** 只有索引的条目可用于追踪线索，引用结论前请回查原证明。
+离线地图和检索程序合并展示 **350 个主题**。[原目录](ROADMAP.md) 的 326 项和[后续研究](RESULTS.md)的 24 项保留各自来源，覆盖定理、实验、反例、历史判断和待解问题。**题卡上的原核验状态与本版随附材料分开标注。** 只有索引的条目可用于追踪线索，引用结论前请回查原证明。
 
 | 研究方向 | 从这里读起 |
 |---|---|
@@ -83,6 +83,8 @@ Eight worlds, questions 3 success 813/1024
 python -IB find.py 三点 --limit 5
 python -IB find.py Y8 --to S9
 python -IB find.py FO12 --to FO10
+python -IB find.py FO20 --to FO16
+python -IB find.py --ideas FO24
 python -IB find.py --refs Kontorovich
 python -IB find.py Y41 --json
 ~~~

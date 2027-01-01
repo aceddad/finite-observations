@@ -129,8 +129,9 @@ def render(data):
         road.append(f"- [{b['old']}](topics/{b['old']}.md) ↔ [{b['new']}](topics/{b['new']}.md)　{b['title']}")
     yield "ROADMAP.md", "\n\n".join(road)+"\n"
     latest=["# 后续研究 · 从问题到证据",
-            "[首页](README.md) · [原 326 题](ROADMAP.md) · [数据](results.json) · [未决问题](NEXT.md)",
-            "从题号进入卡片，可以继续查数学前提、原文和复核程序。原始工作簿快照 2746 独立保存。以下条目单独编号，书面论证和 Lean 核验分开标明。"]
+            "[首页](README.md) · [研究路线与复验](GUIDE.md) · [原 326 题](ROADMAP.md) · [数据](results.json) · [未决问题](NEXT.md)",
+            f"后续研究共 {len(recent)} 个主题。原始工作簿快照 2746 独立保存。直接前提共 {sum(len(v['requires']) for v in recent.values())} 条，背景关系共 {sum(len(v['background']) for v in recent.values())} 条。书面论证和 Lean 核验分开标明。",
+            " · ".join(f"[{part}](#{part})" for part in dict.fromkeys(v["section"] for v in recent.values()))]
     for part in dict.fromkeys(v["section"] for v in recent.values()):
         latest.append("## "+part)
         for code,t in recent.items():
