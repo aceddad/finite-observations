@@ -17,6 +17,7 @@ def require(ok, message):
 
 def github_inline_math(text):
     """Protect TeX punctuation from Markdown unescaping in generated cards."""
+    text = re.sub(r"([，。；：！？])(?=\$[^$\s])", r"\1 ", text)
     return re.sub(r"\$([^$\x60\n]*\\[{}|][^$\x60\n]*)\$", r"$`\1`$", text)
 
 

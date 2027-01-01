@@ -26,6 +26,9 @@ def math_markup(path, text):
     # Keep the display math in fenced blocks and protect fragile inline math
     # with GitHub's dollar + code span syntax.
     blocks = re.findall(r"(?ms)^```math\n(.+?)\n```$", text)
+    for block in blocks:
+        expect(r"\operatorname" not in block, (path, "use mathrm for operators on GitHub"))
+    expect(not re.search(r"[，。；：！？]\$[^$\s]", text), (path, "space before inline math"))
     expect(len(blocks) == text.count("```math"), (path, "unclosed math block"))
     for fragment in re.findall(r"\$\$([\s\S]+?)\$\$|\$([^`$\n]+)\$", text):
         expect(not re.search(r"\\[{}|,\\]", "".join(fragment)), (path, "unprotected TeX escape"))
