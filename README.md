@@ -71,6 +71,8 @@ python -IB find.py Y41 --json
 
 引用时请提供[版本和项目名](CITATION.cff)、题号、文件与定理名，例如 `P2 · lean/SharpTV/SharpTV.lean · SharpTV.bestConstant`。若使用前人的结果，请直接引用[原作及相应版本](REFERENCES.md)。
 
-欢迎提交反例、勘误、复算记录或文献定位。项目使用 AI 辅助推导与核验，尚未逐项经过独立同行评议。当前版本未指定再分发或改编许可。
+欢迎提交反例、勘误、复算记录或文献定位。项目使用 AI 辅助推导与核验，尚未逐项经过独立同行评议。
+
+**开源许可**　代码与 Lean 形式化证明采用 [MIT](LICENSES/MIT.txt)。研究笔记、书面证明和索引数据采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)。复用时可参考[适用范围与署名示例](LICENSE)。外部作品沿用原许可。
 
 [贡献指南](CONTRIBUTING.md) · [开放问题](OPEN_PROBLEMS.md) · [研究背景与后续方向](RESEARCH.md) · [机器可读索引](INDEX.json)

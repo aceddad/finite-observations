@@ -1,0 +1,39 @@
+Finite Observations
+Copyright (c) 2026-2027 Finite Observations contributors
+https://github.com/aceddad/finite-observations
+
+The license depends on the material. These licenses cover the project's
+own contributions. They do not offer a choice of license for the same work.
+
+Code and Lean proofs — MIT
+--------------------------
+The MIT License applies to Python scripts, Lean source files, build and
+toolchain configuration, code examples, and the HTML, CSS and JavaScript
+that implement the offline reader. See LICENSES/MIT.txt for the full
+notice and terms.
+
+Research text and data — CC BY 4.0
+----------------------------------
+The project's research notes, Markdown prose, written proofs, diagrams,
+topic and reference catalogues, research metadata, JSON tables and
+verification records are licensed under the Creative Commons Attribution
+4.0 International License, to the extent protected by applicable rights.
+See LICENSES/CC-BY-4.0.txt or https://creativecommons.org/licenses/by/4.0/.
+
+Suggested credit for shared research material:
+"Finite Observations", Finite Observations contributors,
+https://github.com/aceddad/finite-observations, CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+Indicate changes when applicable. A topic ID and version help readers
+locate the source.
+
+Mixed files and external sources
+--------------------------------
+In index.html, the reader implementation is MIT-licensed and the embedded
+research content is CC BY 4.0. In Markdown files, the project's code
+examples are MIT-licensed and the surrounding text is CC BY 4.0.
+
+Third-party works, quotations, dependencies and linked material retain
+their own terms. The project does not license rights it does not own.
+These notices impose no restrictions on use of unprotected facts,
+mathematical ideas or methods.

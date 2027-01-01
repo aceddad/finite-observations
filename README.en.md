@@ -54,6 +54,8 @@ For offline browsing, extract the repository and open `index.html`. The [catalog
 
 ## Citation and contributions
 
-Use [CITATION.cff](CITATION.cff) and include the topic ID, file and declaration, for example `P2 · lean/SharpTV/SharpTV.lean · SharpTV.bestConstant`. Credit the [original sources](REFERENCES.md) for results you use. Corrections and counterexamples are welcome. The project uses AI assistance and has not undergone comprehensive independent peer review. This version does not specify a redistribution or adaptation license.
+Use [CITATION.cff](CITATION.cff) and include the topic ID, file and declaration, for example `P2 · lean/SharpTV/SharpTV.lean · SharpTV.bestConstant`. Credit the [original sources](REFERENCES.md) for results you use. Corrections and counterexamples are welcome. The project uses AI assistance and has not undergone comprehensive independent peer review.
+
+**Licensing**　Code and Lean proofs use the [MIT License](LICENSES/MIT.txt). Research notes, written proofs and catalogue data use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). See [scope and suggested attribution](LICENSE). Third-party works retain their own terms.
 
 [Contributing](CONTRIBUTING.md) · [Open questions](OPEN_PROBLEMS.md) · [Research background](RESEARCH.md)
